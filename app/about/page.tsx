@@ -139,7 +139,7 @@ export default function AboutPage() {
                   Our Mission
                 </div>
                 <p className="text-white text-lg font-semibold leading-snug">
-                  To secure the systems, develop the workforce, and advance the technology capabilities of the organizations that carry out our nation's most important work.
+                  To secure the systems, develop the workforce, and advance the technology capabilities of the organizations that carry out our nation&apos;s most important work.
                 </p>
               </div>
               {[

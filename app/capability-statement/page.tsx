@@ -162,7 +162,7 @@ export default function CapabilityStatementPage() {
               <div className="flex-1 h-px" style={{ backgroundColor: "#e5e7eb" }} />
             </div>
             <p className="text-base text-gray-700 leading-relaxed">
-              Cyfendry Group is a woman-owned, minority-led cybersecurity and technology firm built on the premise that security expertise and workforce readiness must grow together. We embed inside agencies and enterprises to design GRC programs, govern AI risk, and build the internal talent needed to sustain them — drawing on 12+ years of industry expertise and leadership across healthcare, financial services, defense, and industrial sectors. We don't send junior consultants. Every engagement is led by credentialed practitioners.
+              Cyfendry Group is a woman-owned, minority-led cybersecurity and technology firm built on the premise that security expertise and workforce readiness must grow together. We embed inside agencies and enterprises to design GRC programs, govern AI risk, and build the internal talent needed to sustain them — drawing on 12+ years of industry expertise and leadership across healthcare, financial services, defense, and industrial sectors. We don&apos;t send junior consultants. Every engagement is led by credentialed practitioners.
             </p>
           </div>
 
