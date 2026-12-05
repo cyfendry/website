@@ -49,14 +49,9 @@ export default function NaicsPage() {
               </tbody>
             </table>
           </ScrollX>
-          <div className="mt-10 grid gap-8 md:grid-cols-2">
-            <p className="text-sm leading-relaxed text-slate-500">
-              Size standards are set by the SBA for each NAICS code. Current registration details, including the codes listed in SAM.gov, can be confirmed through SAM.gov entity search.
-            </p>
-            <p className="text-sm leading-relaxed text-slate-500">
-              Facility services NAICS codes for our Crestwell Services operating brand are listed on the Crestwell website. <Link href="/about/operating-divisions" className="text-teal-700 underline underline-offset-2 hover:text-navy">Operating divisions</Link>
-            </p>
-          </div>
+          <p className="mt-10 max-w-2xl text-sm leading-relaxed text-slate-500">
+            Size standards are set by the SBA for each NAICS code. Current registration details, including the codes listed in SAM.gov, can be confirmed through SAM.gov entity search.
+          </p>
         </div>
       </section>
       <CtaBand title="Conducting market research?" body="Send us your sources-sought notice or RFI. We respond to requirements that align with our capabilities." primary={{ label: "Procurement Contact", href: "/government-contracting/procurement-contact" }} secondary={{ label: "Capability Statement", href: "/government-contracting/capability-statement" }} />
