@@ -28,13 +28,6 @@ export default function DivisionsPage() {
             <p className="eyebrow mb-3">Commercial cleaning &amp; facility services</p>
             <h2 className="text-2xl font-semibold">{cw.name}</h2>
             <p className="mt-4 leading-relaxed text-slate-600">{cw.description}</p>
-            {cw.url ? (
-              <a href={cw.url} className="link-arrow mt-6" rel="noopener">
-                Visit Crestwell Services <Arrow />
-              </a>
-            ) : (
-              <p className="mt-6 text-sm text-slate-500">Crestwell Services website launching soon.</p>
-            )}
           </article>
         </div>
         <div className="container-site mt-12 max-w-3xl">

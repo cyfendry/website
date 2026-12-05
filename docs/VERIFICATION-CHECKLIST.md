@@ -49,4 +49,3 @@ Each area/service has a `published` flag in `lib/capabilities.ts`. Confirm you c
 - [ ] Configure form delivery env vars in Vercel (see DEPLOYMENT.md). Without them, forms fall back to a pre-filled email.
 
 ## Crestwell link
-- [ ] After Crestwell is deployed, set `NEXT_PUBLIC_CRESTWELL_URL` in this Vercel project to activate the link on /about/operating-divisions.

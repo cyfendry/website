@@ -159,8 +159,6 @@ export const divisions = {
     name: "Crestwell Services",
     description:
       "Crestwell Services is the commercial cleaning and facility services operating brand of Cyfendry Group LLC, serving commercial, construction and public-sector facilities.",
-    /** Set once the verified production URL is live. */
-    url: (process.env.NEXT_PUBLIC_CRESTWELL_URL || null) as string | null,
   },
 };
 

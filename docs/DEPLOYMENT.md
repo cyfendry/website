@@ -14,7 +14,6 @@ This repository stays connected to the **existing** Vercel project and domain. N
 | `RESEND_API_KEY` + `INQUIRY_TO_EMAIL` | One delivery method | Form delivery via Resend |
 | `INQUIRY_FROM_EMAIL` | With Resend | Verified sender, e.g. `Cyfendry Website <web@cyfendry.com>` |
 | `INQUIRY_WEBHOOK_URL` | Alternative | POSTs JSON to a CRM/automation endpoint |
-| `NEXT_PUBLIC_CRESTWELL_URL` | After Crestwell launch | Links About → Operating Divisions |
 | `CAPABILITY_STATEMENT_PREVIEW` | Preview env only | `true` to review the unapproved capability statement |
 
 Do not commit values. `.env.example` lists names only.
