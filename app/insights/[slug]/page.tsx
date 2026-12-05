@@ -31,7 +31,7 @@ export default async function InsightPage({ params }: Props) {
             <p className="eyebrow mb-4">{a.topic}</p>
             <h1 className="type-h1 font-semibold">{a.title}</h1>
             <p className="mt-5 text-xl leading-relaxed text-slate-600">{a.dek}</p>
-            <p className="mt-6 text-sm text-slate-500">Cyfendry Group · {new Date(a.date + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} · {a.readingTime}</p>
+            <p className="mt-6 text-sm text-slate-600">Cyfendry Group · {new Date(a.date + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} · {a.readingTime}</p>
           </div>
         </header>
         <div className="container-site max-w-3xl py-14 text-[17px]">

@@ -33,7 +33,7 @@ export default function ProcurementContactPage() {
               </dl>
             </div>
             <div className="border-t border-navy/15 pt-5 text-sm leading-relaxed text-slate-600">
-              Prime contractors seeking a teaming partner can use the <Link href="/partner-with-us/teaming" className="text-teal hover:underline">teaming inquiry form</Link>.
+              Prime contractors seeking a teaming partner can use the <Link href="/partner-with-us/teaming" className="text-teal-700 underline underline-offset-2 hover:text-navy">teaming inquiry form</Link>.
             </div>
           </aside>
           <div className="bg-mist p-6 sm:p-8 lg:col-span-7 lg:col-start-6">

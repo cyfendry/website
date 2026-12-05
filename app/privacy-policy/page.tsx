@@ -4,7 +4,7 @@ import { company } from "@/lib/company";
 
 export const metadata: Metadata = { title: "Privacy Policy", description: "How Cyfendry Group collects, uses and protects information submitted through this website.", alternates: { canonical: "/privacy-policy" } };
 
-const UPDATED = "December 3, 2026";
+const UPDATED = "December 5, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -19,6 +19,8 @@ export default function PrivacyPage() {
             <li><strong>Technical information.</strong> Our hosting provider may process standard request data such as IP address, browser type and pages requested to deliver and secure the site.</li>
           </ul>
           <p>Please do not submit classified information, Controlled Unclassified Information (CUI), source-selection information or other sensitive data through this website.</p>
+          <h2>Cookies and analytics</h2>
+          <p>This website does not use analytics, advertising or tracking cookies, and it does not load third-party tracking scripts. If that changes, we will ask for your consent first and update this policy.</p>
           <h2>How we use information</h2>
           <ul>
             <li>To respond to your inquiry and communicate about potential business</li>

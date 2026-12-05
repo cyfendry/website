@@ -41,7 +41,7 @@ export default function NaicsPage() {
                     <td className="py-5 pr-6 text-[15px] text-slate-600">{n.supports}</td>
                     <td className="py-5 text-[15px]">
                       {caps.filter((c) => c.naics.includes(n.code)).map((c) => (
-                        <Link key={c.slug} href={`/capabilities/${c.slug}`} className="block text-navy transition-colors hover:text-teal">{c.short}</Link>
+                        <Link key={c.slug} href={`/capabilities/${c.slug}`} className="block py-1 text-navy transition-colors hover:text-teal">{c.short}</Link>
                       ))}
                     </td>
                   </tr>
@@ -54,7 +54,7 @@ export default function NaicsPage() {
               Size standards are set by the SBA for each NAICS code. Current registration details, including the codes listed in SAM.gov, can be confirmed through SAM.gov entity search.
             </p>
             <p className="text-sm leading-relaxed text-slate-500">
-              Facility services NAICS codes for our Crestwell Services operating brand are listed on the Crestwell website. <Link href="/about/operating-divisions" className="text-teal hover:underline">Operating divisions</Link>
+              Facility services NAICS codes for our Crestwell Services operating brand are listed on the Crestwell website. <Link href="/about/operating-divisions" className="text-teal-700 underline underline-offset-2 hover:text-navy">Operating divisions</Link>
             </p>
           </div>
         </div>

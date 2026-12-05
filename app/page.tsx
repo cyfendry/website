@@ -98,7 +98,7 @@ export default function HomePage() {
                   <h3 className="text-2xl font-semibold leading-snug transition-colors group-hover:text-teal md:col-span-5">{c.name}</h3>
                   <div className="md:col-span-6">
                     <p className="leading-relaxed text-slate-600">{c.summary}</p>
-                    <p className="mt-3 text-sm text-slate-500">{c.services.slice(0, 3).map((s) => s.name).join(" · ")}</p>
+                    <p className="mt-3 text-sm text-slate-600">{c.services.slice(0, 3).map((s) => s.name).join(" · ")}</p>
                   </div>
                   <span className="hidden items-start justify-end text-navy transition-colors group-hover:text-teal md:col-span-1 md:flex">
                     <Arrow className="arrow-nudge mt-2 h-5 w-5" />
@@ -184,7 +184,7 @@ export default function HomePage() {
                 <tr>
                   <th scope="row" className="py-3.5 pr-4 font-medium text-slate-500">Procurement contact</th>
                   <td className="py-3.5">
-                    <a href={`mailto:${company.email}`} className="text-teal hover:underline">{company.email}</a>
+                    <a href={`mailto:${company.email}`} className="text-teal-700 underline underline-offset-2 hover:text-navy">{company.email}</a>
                   </td>
                 </tr>
               </tbody>

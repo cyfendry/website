@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { formTypes, type FormType } from "@/lib/forms";
 
@@ -108,8 +109,9 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
         </p>
       )}
       <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-xs text-slate-500">
-          Please do not submit classified, CUI or other sensitive information through this form.
+        <p className="max-w-[52ch] text-xs leading-relaxed text-slate-600">
+          Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our{" "}
+          <Link href="/privacy-policy" className="underline underline-offset-2 transition-colors hover:text-navy">privacy policy</Link>.
         </p>
         <button type="submit" disabled={status === "sending"} className="btn-navy shrink-0">
           {/* Both labels share one grid cell so the button keeps its width while sending. */}

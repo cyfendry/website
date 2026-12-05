@@ -12,6 +12,7 @@ export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const navRef = useRef<HTMLDivElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setOpen(null);
@@ -22,7 +23,10 @@ export default function SiteHeader() {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setOpen(null);
-        setMobileOpen(false);
+        setMobileOpen((was) => {
+          if (was) toggleRef.current?.focus();
+          return false;
+        });
       }
     };
     const onClick = (e: MouseEvent) => {
@@ -110,6 +114,7 @@ export default function SiteHeader() {
           </Link>
           <button
             type="button"
+            ref={toggleRef}
             className="-mr-2 flex h-10 w-10 items-center justify-center rounded-[3px] text-navy transition-colors hover:bg-mist active:bg-navy/[0.06] xl:hidden"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
@@ -130,7 +135,10 @@ export default function SiteHeader() {
 
     </header>
       {mobileOpen && (
-        <div id="mobile-nav" className="fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain border-t border-navy/10 bg-white xl:hidden">
+        <div className="fixed inset-x-0 bottom-0 top-16 z-40 bg-navy/40 xl:hidden" aria-hidden="true" onClick={() => setMobileOpen(false)} />
+      )}
+      {mobileOpen && (
+        <div id="mobile-nav" className="fixed inset-x-0 top-16 z-40 max-h-[calc(100dvh-4rem)] animate-enter overflow-y-auto overscroll-contain border-t border-navy/10 bg-white shadow-float xl:hidden">
           <nav aria-label="Mobile" className="container-site py-4">
             <ul className="divide-y divide-navy/10">
               {navGroups.map((g) => (

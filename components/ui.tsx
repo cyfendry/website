@@ -27,7 +27,7 @@ export function Breadcrumbs({ items, dark = true }: { items: Crumb[]; dark?: boo
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <ol className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs ${dark ? "text-slate-300" : "text-slate-500"}`}>
+      <ol className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-xs ${dark ? "text-slate-300" : "text-slate-600"}`}>
         {all.map((c, i) => (
           <li key={i} className="flex items-center gap-2">
             {c.href && i < all.length - 1 ? (

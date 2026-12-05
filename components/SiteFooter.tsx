@@ -44,13 +44,13 @@ export default function SiteFooter() {
           <dl className="mt-6 space-y-1 text-xs text-slate-300">
             {ids.map((i) => (
               <div key={i.label} className="flex gap-2">
-                <dt className="text-slate-500">{i.label.replace(" (UEI)", "")}:</dt>
+                <dt className="text-slate-400">{i.label.replace(" (UEI)", "")}:</dt>
                 <dd className="font-mono tracking-wide">{i.value}</dd>
               </div>
             ))}
             {naics && (
               <div className="flex gap-2">
-                <dt className="text-slate-500">Primary NAICS:</dt>
+                <dt className="text-slate-400">Primary NAICS:</dt>
                 <dd className="font-mono">{naics.code}</dd>
               </div>
             )}

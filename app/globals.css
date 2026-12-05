@@ -28,7 +28,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 @layer components {
   .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-10; }
   /* Small uppercase label. Reserved for metadata (e.g. an article's topic), not section headings. */
-  .eyebrow { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal; }
+  .eyebrow { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal-700; }
   .eyebrow-dark { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal-300; }
   /* Quiet sub-section heading for sidebars and lists. */
   .subhead { @apply font-display text-base font-semibold text-navy; }
@@ -55,7 +55,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
   .btn-primary:active, .btn-navy:active { box-shadow: inset 0 1px 2px rgba(6,14,34,0.25); }
   .btn-outline { @apply btn border border-navy/25 text-navy hover:border-navy hover:bg-navy hover:text-white; }
   .btn-outline-light { @apply btn border border-white/25 text-white hover:border-white/60 hover:bg-white/[0.06]; }
-  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal transition-colors hover:text-teal-700; }
+  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-navy; }
   .arrow-nudge { transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
 
   .prose-site p { @apply mb-5 leading-relaxed text-slate; }
@@ -65,7 +65,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 
   .field-label { @apply mb-1.5 block text-sm font-medium text-navy; }
   .field {
-    @apply w-full rounded-[3px] border border-navy/20 bg-white px-3.5 py-2.5 text-[15px] text-navy placeholder:text-slate-500 hover:border-navy/35 focus:border-teal focus:outline-none focus:ring-[3px] focus:ring-teal/15;
+    @apply w-full rounded-[3px] border border-navy/50 bg-white px-3.5 py-2.5 text-[15px] text-navy placeholder:text-slate-500 hover:border-navy/70 focus:border-teal focus:outline-none focus:ring-[3px] focus:ring-teal/15;
     transition: border-color 140ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 140ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
   .field:user-invalid { @apply border-red-700/60 focus:ring-red-700/15; }

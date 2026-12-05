@@ -31,6 +31,7 @@ export async function deliverInquiry(opts: {
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${RESEND_API_KEY}`, "Content-Type": "application/json" },
+      signal: AbortSignal.timeout(10_000),
       body: JSON.stringify({
         from: INQUIRY_FROM_EMAIL || `${opts.site} <onboarding@resend.dev>`,
         to: INQUIRY_TO_EMAIL.split(",").map((s) => s.trim()),
@@ -47,6 +48,7 @@ export async function deliverInquiry(opts: {
     const res = await fetch(INQUIRY_WEBHOOK_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
+      signal: AbortSignal.timeout(10_000),
       body: JSON.stringify({ site: opts.site, subject: opts.subject, fields: opts.fields, attachments: opts.attachments?.map((a) => a.filename) }),
     });
     return res.ok ? { ok: true } : { ok: false, reason: "upstream_error" };
