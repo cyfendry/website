@@ -24,56 +24,41 @@ export default function HomePage() {
     <>
       {/* 1. Hero */}
       <section className="relative overflow-hidden bg-navy">
-        <div className="texture-grid absolute inset-0" aria-hidden="true" />
-        <div className="container-site relative grid gap-12 py-16 sm:py-20 lg:grid-cols-12 lg:gap-10 lg:py-28">
-          <div className="lg:col-span-7">
-            <p className="eyebrow-dark mb-5">{company.positioning}</p>
-            <h1 className="text-[2.5rem] font-semibold leading-[1.04] text-white sm:text-6xl lg:text-[4.25rem]">
-              Advancing the mission.
-              <br />
-              <span className="text-teal-300">Securing the future.</span>
-            </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
-              Cyfendry Group provides cybersecurity, information technology, risk management and mission support solutions for government agencies and federal contracting partners.
-            </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href="/capabilities" className="btn-primary">
-                Explore Our Capabilities <Arrow />
-              </Link>
-              <Link href="/government-contracting/capability-statement" className="btn-outline-light">
-                Download Capability Statement
-              </Link>
-            </div>
+        <div className="texture-facet texture-facet-fade absolute inset-0" aria-hidden="true" />
+        <div className="container-site relative py-20 sm:py-24 lg:py-32">
+          <p className="mb-6 text-sm font-medium text-teal-300">{company.positioning}</p>
+          <h1 className="type-display font-semibold text-white">
+            <span className="block">Advancing the mission.</span>
+            <span className="block text-teal-300">Securing the future.</span>
+          </h1>
+          <p className="mt-7 max-w-[56ch] text-lg leading-relaxed text-slate-300 sm:text-xl">
+            Cyfendry Group provides cybersecurity, information technology, risk management and mission support solutions for government agencies and federal contracting partners.
+          </p>
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+            <Link href="/capabilities" className="btn-primary">
+              Explore Our Capabilities <Arrow />
+            </Link>
+            <Link href="/government-contracting/capability-statement" className="btn-outline-light">
+              Download Capability Statement
+            </Link>
           </div>
-          <aside className="lg:col-span-5 lg:pl-6" aria-label="Contracting snapshot">
-            <div className="border border-white/15 bg-navy-900/60 backdrop-blur-sm">
-              <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
-                <span className="eyebrow-dark">Contracting snapshot</span>
-                <span className="font-mono text-[11px] text-slate-400">{company.legalName}</span>
-              </div>
-              <dl className="divide-y divide-white/10">
-                {ids.map((i) => (
-                  <div key={i.label} className="flex items-baseline justify-between gap-4 px-6 py-4">
-                    <dt className="text-sm text-slate-300">{i.label}</dt>
-                    <dd className="font-mono text-base tracking-wider text-white">{i.value}</dd>
-                  </div>
-                ))}
-                {primary && (
-                  <div className="flex items-baseline justify-between gap-4 px-6 py-4">
-                    <dt className="text-sm text-slate-300">Primary NAICS</dt>
-                    <dd className="font-mono text-base text-white">{primary.code}</dd>
-                  </div>
-                )}
-                <div className="flex items-baseline justify-between gap-4 px-6 py-4">
-                  <dt className="text-sm text-slate-300">Headquarters</dt>
-                  <dd className="text-sm text-white">{company.headquarters}</dd>
-                </div>
-              </dl>
-              <Link href="/government-contracting" className="flex items-center justify-between border-t border-white/10 px-6 py-4 text-sm font-semibold text-teal-300 hover:text-white">
-                Government contracting information <Arrow />
+          {(ids.length > 0 || primary) && (
+            <p className="mt-14 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/10 pt-6 text-[13px] text-slate-400">
+              {ids.map((i) => (
+                <span key={i.label}>
+                  {i.label.replace(" (UEI)", "")} <span className="ml-1 font-mono tracking-wide text-white">{i.value}</span>
+                </span>
+              ))}
+              {primary && (
+                <span>
+                  Primary NAICS <span className="ml-1 font-mono text-white">{primary.code}</span>
+                </span>
+              )}
+              <Link href="/government-contracting" className="link-arrow ml-auto !text-[13px] !text-teal-300 hover:!text-white">
+                Contracting information <Arrow className="h-3 w-3" />
               </Link>
-            </div>
-          </aside>
+            </p>
+          )}
         </div>
       </section>
 
@@ -81,8 +66,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-28">
         <div className="container-site grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="eyebrow mb-3">Who we serve</p>
-            <h2 className="text-3xl font-semibold leading-tight sm:text-4xl">A focused partner for government programs and the primes that support them.</h2>
+            <h2 className="type-h2 font-semibold">A focused partner for government programs and the primes that support them.</h2>
           </div>
           <div className="space-y-5 text-lg leading-relaxed text-slate-600 lg:col-span-6 lg:col-start-7">
             <p>
@@ -99,10 +83,10 @@ export default function HomePage() {
       </section>
 
       {/* 3. Core capabilities */}
-      <section className="border-t border-slate-200 bg-mist py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-28">
         <div className="container-site">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <SectionHeading eyebrow="Capabilities" title="Four core capability areas" />
+            <SectionHeading title="Four capability areas" />
             <Link href="/capabilities" className="link-arrow">
               Capabilities overview <Arrow />
             </Link>
@@ -110,15 +94,14 @@ export default function HomePage() {
           <ol className="mt-12 border-t border-navy/15">
             {caps.map((c) => (
               <li key={c.slug} className="border-b border-navy/15">
-                <Link href={`/capabilities/${c.slug}`} className="group grid gap-4 py-8 md:grid-cols-12 md:gap-8">
-                  <span className="font-mono text-sm text-teal md:col-span-1">{c.index}</span>
-                  <h3 className="text-2xl font-semibold leading-snug group-hover:text-teal md:col-span-4">{c.name}</h3>
+                <Link href={`/capabilities/${c.slug}`} className="group grid gap-3 py-8 md:grid-cols-12 md:gap-8">
+                  <h3 className="text-2xl font-semibold leading-snug transition-colors group-hover:text-teal md:col-span-5">{c.name}</h3>
                   <div className="md:col-span-6">
                     <p className="leading-relaxed text-slate-600">{c.summary}</p>
                     <p className="mt-3 text-sm text-slate-500">{c.services.slice(0, 3).map((s) => s.name).join(" · ")}</p>
                   </div>
-                  <span className="hidden items-start justify-end text-navy group-hover:text-teal md:col-span-1 md:flex">
-                    <Arrow className="mt-2 h-5 w-5" />
+                  <span className="hidden items-start justify-end text-navy transition-colors group-hover:text-teal md:col-span-1 md:flex">
+                    <Arrow className="arrow-nudge mt-2 h-5 w-5" />
                   </span>
                 </Link>
               </li>
@@ -130,11 +113,11 @@ export default function HomePage() {
       {/* 4. Markets */}
       <section className="py-20 lg:py-28">
         <div className="container-site">
-          <SectionHeading eyebrow="Markets" title="Markets served" intro="We support government customers directly and as a teaming partner to prime contractors." />
+          <SectionHeading title="Markets served" intro="We support government customers directly and as a teaming partner to prime contractors." />
           <div className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {markets.map((m) => (
-              <Link key={m.slug} href={`/markets/${m.slug}`} className="group border-t-2 border-navy pt-5 hover:border-teal">
-                <h3 className="text-lg font-semibold group-hover:text-teal">{m.name}</h3>
+              <Link key={m.slug} href={`/markets/${m.slug}`} className="group border-t-2 border-navy pt-5 transition-colors hover:border-teal">
+                <h3 className="text-lg font-semibold transition-colors group-hover:text-teal">{m.name}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{m.summary}</p>
               </Link>
             ))}
@@ -143,21 +126,19 @@ export default function HomePage() {
       </section>
 
       {/* 5. Delivery approach */}
-      <section className="relative overflow-hidden bg-navy py-20 lg:py-28">
-        <div className="texture-facet absolute inset-0" aria-hidden="true" />
-        <div className="container-site relative grid gap-12 lg:grid-cols-12">
+      <section className="bg-navy py-20 lg:py-28">
+        <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <SectionHeading dark eyebrow="How we deliver" title="Operational discipline, by design." intro="The qualities contracting officers and primes tell us matter most are the ones we hold ourselves to." />
+            <SectionHeading dark title="Operational discipline, by design." intro="The qualities contracting officers and primes tell us matter most are the ones we hold ourselves to." />
           </div>
-          <div className="grid gap-px bg-white/10 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
-            {differentiators.map((d, i) => (
-              <div key={d.title} className="bg-navy p-7">
-                <span className="font-mono text-xs text-teal-300">0{i + 1}</span>
-                <h3 className="mt-3 text-lg font-semibold text-white">{d.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-slate-300">{d.detail}</p>
+          <dl className="lg:col-span-7 lg:col-start-6">
+            {differentiators.map((d) => (
+              <div key={d.title} className="grid gap-2 border-t border-white/10 py-7 first:border-t-0 first:pt-0 sm:grid-cols-5 sm:gap-8 lg:first:pt-2">
+                <dt className="font-display text-lg font-semibold text-white sm:col-span-2">{d.title}</dt>
+                <dd className="text-[15px] leading-relaxed text-slate-300 sm:col-span-3">{d.detail}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
       </section>
 
@@ -165,7 +146,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-28">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <SectionHeading eyebrow="Government contracting" title="Information for contracting officers" intro="Identifiers, NAICS codes and contacts in one place, with a procurement inquiry form for requirements and RFIs." />
+            <SectionHeading title="Information for contracting officers" intro="Identifiers, NAICS codes and contacts in one place, with a procurement inquiry form for requirements and RFIs." />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href="/government-contracting" className="btn-navy">
                 Contracting overview
@@ -178,9 +159,9 @@ export default function HomePage() {
           <div className="lg:col-span-6 lg:col-start-7">
             <table className="w-full text-left text-[15px]">
               <caption className="sr-only">Company identifiers and NAICS codes</caption>
-              <tbody className="divide-y divide-slate-200 border-y border-slate-200">
+              <tbody className="divide-y divide-navy/10 border-y border-navy/10">
                 <tr>
-                  <th scope="row" className="py-3.5 pr-4 font-medium text-slate-500">Legal name</th>
+                  <th scope="row" className="w-2/5 py-3.5 pr-4 font-medium text-slate-500">Legal name</th>
                   <td className="py-3.5 text-navy">{company.legalName}</td>
                 </tr>
                 {ids.map((i) => (
@@ -213,11 +194,10 @@ export default function HomePage() {
       </section>
 
       {/* 7. Teaming invitation */}
-      <section className="border-y border-slate-200 bg-mist">
+      <section className="border-y border-navy/10 bg-mist">
         <div className="container-site grid lg:grid-cols-2">
           <div className="py-16 lg:py-20 lg:pr-16">
-            <p className="eyebrow mb-3">Partner with us</p>
-            <h2 className="text-3xl font-semibold leading-tight sm:text-4xl">Building teams that win — and perform.</h2>
+            <h2 className="type-h2 font-semibold">Building teams that win — and perform.</h2>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
               We team with prime contractors and complementary firms where our capabilities strengthen the solution. Share an opportunity and we will give you a clear answer on fit.
             </p>
@@ -225,7 +205,7 @@ export default function HomePage() {
               Partner With Us <Arrow />
             </Link>
           </div>
-          <ul className="divide-y divide-slate-200 border-t border-slate-200 lg:border-l lg:border-t-0">
+          <ul className="divide-y divide-navy/10 border-t border-navy/10 lg:border-l lg:border-t-0">
             {[
               ["Teaming opportunities", "/partner-with-us/teaming", "Joint pursuits with defined roles and workshare."],
               ["Subcontracting", "/partner-with-us/subcontracting", "Scoped workstreams under a prime's program management."],
@@ -234,10 +214,10 @@ export default function HomePage() {
               <li key={h}>
                 <Link href={h} className="group flex items-center justify-between gap-6 py-7 lg:px-10">
                   <span>
-                    <span className="block text-lg font-semibold text-navy group-hover:text-teal">{t}</span>
+                    <span className="block text-lg font-semibold text-navy transition-colors group-hover:text-teal">{t}</span>
                     <span className="mt-1 block text-[15px] text-slate-600">{d}</span>
                   </span>
-                  <Arrow className="h-5 w-5 shrink-0 text-navy group-hover:text-teal" />
+                  <Arrow className="arrow-nudge h-5 w-5 shrink-0 text-navy transition-colors group-hover:text-teal" />
                 </Link>
               </li>
             ))}
@@ -250,16 +230,16 @@ export default function HomePage() {
         <section className="py-20 lg:py-28">
           <div className="container-site">
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-              <SectionHeading eyebrow="Insights" title="Perspectives for government programs" />
+              <SectionHeading title="Perspectives for government programs" />
               <Link href="/insights" className="link-arrow">
                 All insights <Arrow />
               </Link>
             </div>
             <div className="mt-12 grid gap-10 md:grid-cols-3">
               {insights.slice(0, 3).map((a) => (
-                <Link key={a.slug} href={`/insights/${a.slug}`} className="group border-t border-slate-300 pt-6">
+                <Link key={a.slug} href={`/insights/${a.slug}`} className="group border-t border-navy/15 pt-6 transition-colors hover:border-navy/40">
                   <span className="eyebrow">{a.topic}</span>
-                  <h3 className="mt-3 text-xl font-semibold leading-snug group-hover:text-teal">{a.title}</h3>
+                  <h3 className="mt-3 text-xl font-semibold leading-snug transition-colors group-hover:text-teal">{a.title}</h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-slate-600">{a.dek}</p>
                   <span className="mt-4 block text-xs text-slate-500">{a.readingTime}</span>
                 </Link>

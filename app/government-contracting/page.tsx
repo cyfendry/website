@@ -23,7 +23,6 @@ export default function ContractingOverview() {
   return (
     <>
       <PageHero
-        eyebrow="Government Contracting"
         title="Contracting with Cyfendry Group"
         intro="Everything a contracting officer, small business specialist or prime contractor needs to identify, evaluate and contact Cyfendry Group."
         crumbs={[{ label: "Government Contracting" }]}
@@ -35,13 +34,13 @@ export default function ContractingOverview() {
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <h2 className="text-3xl font-semibold">At a glance</h2>
+            <h2 className="type-h2 font-semibold">At a glance</h2>
             <p className="mt-4 leading-relaxed text-slate-600">
               {company.legalName} is a {company.stateOfOrganization} limited liability company headquartered in {company.headquarters}. It operates two brands: Cyfendry, for government technology and professional services, and Crestwell Services, a registered DBA for commercial cleaning and facility services. Both operate under the same legal entity and SAM.gov registration.
             </p>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
-            <dl className="divide-y divide-slate-200 border-y border-slate-200 text-[15px]">
+            <dl className="divide-y divide-navy/10 border-y border-navy/10 text-[15px]">
               <Row k="Legal business name" v={company.legalName} />
               <Row k="DBA" v={divisions.crestwell.name} />
               {ids.map((i) => <Row key={i.label} k={i.label} v={i.value} mono />)}
@@ -53,18 +52,22 @@ export default function ContractingOverview() {
         </div>
       </section>
 
-      <section className="border-t border-slate-200 bg-mist py-16 lg:py-20">
+      <section className="border-t border-navy/10 py-16 lg:py-20">
         <div className="container-site">
-          <h2 className="text-3xl font-semibold">Contracting resources</h2>
-          <div className="mt-10 grid gap-px bg-slate-200 md:grid-cols-2 lg:grid-cols-3">
+          <h2 className="type-h2 font-semibold">Contracting resources</h2>
+          <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
             {sections.map((s) => (
-              <Link key={s.href} href={s.href} className="group bg-white p-7">
-                <h3 className="text-lg font-semibold group-hover:text-teal">{s.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{s.body}</p>
-                <span className="link-arrow mt-4">Open <Arrow /></span>
-              </Link>
+              <li key={s.href} className="border-t border-navy/15">
+                <Link href={s.href} className="group flex items-start justify-between gap-6 py-6">
+                  <span>
+                    <span className="block text-lg font-semibold text-navy transition-colors group-hover:text-teal">{s.title}</span>
+                    <span className="mt-1.5 block text-[15px] leading-relaxed text-slate-600">{s.body}</span>
+                  </span>
+                  <Arrow className="arrow-nudge mt-1.5 h-4 w-4 shrink-0 text-navy transition-colors group-hover:text-teal" />
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
@@ -91,9 +94,9 @@ export default function ContractingOverview() {
 
 function Row({ k, v, mono }: { k: string; v: string; mono?: boolean }) {
   return (
-    <div className="grid grid-cols-5 gap-4 py-3.5">
-      <dt className="col-span-2 font-medium text-slate-500">{k}</dt>
-      <dd className={`col-span-3 text-navy ${mono ? "font-mono" : ""}`}>{v}</dd>
+    <div className="grid gap-1 py-3.5 sm:grid-cols-5 sm:gap-4">
+      <dt className="text-sm font-medium text-slate-500 sm:col-span-2 sm:text-[15px]">{k}</dt>
+      <dd className={`text-navy sm:col-span-3 ${mono ? "font-mono" : ""}`}>{v}</dd>
     </div>
   );
 }

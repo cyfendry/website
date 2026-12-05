@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { formTypes, type FormType } from "@/lib/forms";
 
@@ -12,6 +12,14 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState<string>("");
   const [mailto, setMailto] = useState<string>("");
+  const resultRef = useRef<HTMLDivElement>(null);
+  const errorRef = useRef<HTMLParagraphElement>(null);
+
+  // Move focus to the outcome so keyboard and screen-reader users land on it.
+  useEffect(() => {
+    if (status === "sent" || status === "fallback") resultRef.current?.focus();
+    if (status === "error") errorRef.current?.focus();
+  }, [status]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -38,19 +46,23 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
 
   if (status === "sent") {
     return (
-      <div role="status" className="border-l-2 border-teal bg-teal-100/60 p-6">
-        <p className="font-display text-lg font-semibold text-navy">Thank you — your inquiry has been received.</p>
-        <p className="mt-2 text-sm text-slate-600">A member of the Cyfendry team will be in touch shortly.</p>
+      <div ref={resultRef} tabIndex={-1} role="status" className="animate-fade-up py-4 outline-none">
+        <svg viewBox="0 0 40 40" className="h-10 w-10 text-teal" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" strokeOpacity="0.25" strokeWidth="1.5" />
+          <path d="M13 20.5l4.5 4.5 9.5-10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="24" className="animate-draw" />
+        </svg>
+        <p className="mt-5 font-display text-xl font-semibold text-navy">Thank you. Your inquiry has been received.</p>
+        <p className="mt-2 max-w-[48ch] text-[15px] leading-relaxed text-slate-600">A member of the Cyfendry team will be in touch shortly.</p>
       </div>
     );
   }
 
   if (status === "fallback") {
     return (
-      <div role="alert" className="border-l-2 border-navy bg-mist p-6">
-        <p className="font-display text-lg font-semibold text-navy">We couldn&apos;t submit the form automatically.</p>
-        <p className="mt-2 text-sm text-slate-600">Your details are ready to send by email — nothing has been lost.</p>
-        <a href={mailto} className="btn-navy mt-4">
+      <div ref={resultRef} tabIndex={-1} role="alert" className="animate-fade-up py-4 outline-none">
+        <p className="font-display text-xl font-semibold text-navy">We couldn&apos;t submit the form automatically.</p>
+        <p className="mt-2 max-w-[48ch] text-[15px] leading-relaxed text-slate-600">Your details are ready to send by email. Nothing has been lost.</p>
+        <a href={mailto} className="btn-navy mt-5">
           Send by email to {fallbackEmail}
         </a>
       </div>
@@ -58,7 +70,7 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2" noValidate={false}>
+    <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2" aria-busy={status === "sending"}>
       {title && <h2 className="text-2xl font-semibold sm:col-span-2">{title}</h2>}
       <div className="hidden" aria-hidden="true">
         <label>
@@ -91,7 +103,7 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
         );
       })}
       {error && (
-        <p role="alert" className="text-sm font-medium text-red-700 sm:col-span-2">
+        <p ref={errorRef} tabIndex={-1} role="alert" className="animate-fade-up text-sm font-medium text-red-700 outline-none sm:col-span-2">
           {error}
         </p>
       )}
@@ -99,8 +111,18 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
         <p className="text-xs text-slate-500">
           Please do not submit classified, CUI or other sensitive information through this form.
         </p>
-        <button type="submit" disabled={status === "sending"} className="btn-navy shrink-0 disabled:opacity-60">
-          {status === "sending" ? "Sending…" : def.submitLabel}
+        <button type="submit" disabled={status === "sending"} className="btn-navy shrink-0">
+          {/* Both labels share one grid cell so the button keeps its width while sending. */}
+          <span className="grid">
+            <span className={`col-start-1 row-start-1 transition-opacity duration-fast ${status === "sending" ? "opacity-0" : ""}`}>{def.submitLabel}</span>
+            <span className={`col-start-1 row-start-1 inline-flex items-center justify-center gap-2 transition-opacity duration-fast ${status === "sending" ? "" : "opacity-0"}`} aria-hidden={status !== "sending"}>
+              <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 animate-spin" aria-hidden="true">
+                <circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" strokeOpacity="0.3" strokeWidth="1.6" />
+                <path d="M8 1.5a6.5 6.5 0 0 1 6.5 6.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+              </svg>
+              Sending
+            </span>
+          </span>
         </button>
       </div>
     </form>

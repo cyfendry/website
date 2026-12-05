@@ -24,17 +24,17 @@ export default function IdentifiersPage() {
   ];
   return (
     <>
-      <PageHero eyebrow="Government Contracting" title="Company identifiers" intro="Identifiers for Cyfendry Group LLC, the legal entity behind the Cyfendry and Crestwell Services brands." crumbs={[{ label: "Government Contracting", href: "/government-contracting" }, { label: "Company Identifiers" }]} />
+      <PageHero title="Company identifiers" intro="Identifiers for Cyfendry Group LLC, the legal entity behind the Cyfendry and Crestwell Services brands." crumbs={[{ label: "Government Contracting", href: "/government-contracting" }, { label: "Company Identifiers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <table className="w-full text-left">
               <caption className="sr-only">Cyfendry Group LLC identifiers</caption>
-              <tbody className="divide-y divide-slate-200 border-y border-slate-200">
+              <tbody className="block divide-y divide-navy/10 border-y border-navy/10 sm:table-row-group">
                 {rows.map(([k, v, note, mono]) => (
-                  <tr key={k} className="align-top">
-                    <th scope="row" className="w-1/3 py-5 pr-6 text-sm font-medium text-slate-500">{k}</th>
-                    <td className="py-5">
+                  <tr key={k} className="block align-top sm:table-row">
+                    <th scope="row" className="block pb-1 pt-5 text-sm font-medium text-slate-500 sm:table-cell sm:w-1/3 sm:py-5 sm:pr-6">{k}</th>
+                    <td className="block pb-5 sm:table-cell sm:py-5">
                       <div className={`text-lg text-navy ${mono ? "font-mono tracking-wider" : "font-semibold"}`}>{v}</div>
                       {note && <p className="mt-1 text-sm text-slate-500">{note}</p>}
                     </td>
@@ -44,8 +44,8 @@ export default function IdentifiersPage() {
             </table>
           </div>
           <aside className="lg:col-span-3 lg:col-start-10">
-            <div className="border-l-2 border-teal bg-mist p-6 text-[15px] leading-relaxed text-slate-600">
-              <h2 className="eyebrow mb-3">One entity, two brands</h2>
+            <div className="border-t border-navy/15 pt-6 text-[15px] leading-relaxed text-slate-600">
+              <h2 className="subhead mb-3">One entity, two brands</h2>
               <p>Cyfendry and Crestwell Services share a single legal entity, UEI and CAGE code. Awards to either brand are made to {company.legalName}.</p>
               <Link href="/about/operating-divisions" className="link-arrow mt-4">Operating divisions</Link>
             </div>

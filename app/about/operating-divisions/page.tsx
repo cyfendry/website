@@ -13,9 +13,9 @@ export default function DivisionsPage() {
   const cw = divisions.crestwell;
   return (
     <>
-      <PageHero eyebrow="About" title="Operating divisions" intro={`${company.legalName} operates two distinct brands, each focused on its own customers and services.`} crumbs={[{ label: "About", href: "/about" }, { label: "Operating Divisions" }]} />
+      <PageHero title="Operating divisions" intro={`${company.legalName} operates two distinct brands, each focused on its own customers and services.`} crumbs={[{ label: "About", href: "/about" }, { label: "Operating Divisions" }]} />
       <section className="py-16 lg:py-20">
-        <div className="container-site grid gap-px bg-slate-200 md:grid-cols-2">
+        <div className="container-site grid gap-px bg-navy/10 md:grid-cols-2">
           <article className="bg-white p-8 lg:p-10">
             <p className="eyebrow mb-3">Government technology &amp; professional services</p>
             <h2 className="text-2xl font-semibold">Cyfendry</h2>

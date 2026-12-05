@@ -12,17 +12,17 @@ export const metadata: Metadata = {
 export default function CareersPage() {
   return (
     <>
-      <PageHero eyebrow="Careers" title="Do mission-focused work with a disciplined team" intro="Cyfendry staffs government programs with practitioners who take pride in rigorous, standards-based work. Join our talent network to be considered for current and upcoming requirements." crumbs={[{ label: "Careers" }]} />
+      <PageHero title="Do mission-focused work with a disciplined team" intro="Cyfendry staffs government programs with practitioners who take pride in rigorous, standards-based work. Join our talent network to be considered for current and upcoming requirements." crumbs={[{ label: "Careers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <h2 className="text-3xl font-semibold">How we hire</h2>
+            <h2 className="type-h2 font-semibold">How we hire</h2>
             <p className="mt-4 leading-relaxed text-slate-600">
               Many of our positions are tied to specific contracts and proposals. When we pursue a requirement, we identify qualified candidates for its labor categories — often before the award. Joining our talent network ensures you are considered when a matching role arises.
             </p>
-            <h3 className="eyebrow mb-4 mt-10">Disciplines we recruit</h3>
+            <h3 className="subhead mb-4 mt-10">Disciplines we recruit</h3>
             <CheckList items={["Cybersecurity, RMF and security control assessment", "Governance, risk and compliance", "IT program and project management", "Cloud governance and IT controls", "AI governance and data governance", "Technical writing, policy and process improvement"]} />
-            <h3 className="eyebrow mb-4 mt-10">What we look for</h3>
+            <h3 className="subhead mb-4 mt-10">What we look for</h3>
             <CheckList items={["Relevant professional credentials and verifiable experience", "Ability to meet contract requirements, including any clearance or suitability requirements", "Clear written communication", "Commitment to accuracy and accountability"]} />
             <p className="mt-10 text-sm leading-relaxed text-slate-500">
               {company.legalName} is an equal opportunity employer. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other protected characteristic.

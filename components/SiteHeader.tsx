@@ -43,7 +43,8 @@ export default function SiteHeader() {
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
+    <>
+    <header className="sticky top-0 z-50 border-b border-navy/10 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-navy focus:px-3 focus:py-2 focus:text-sm focus:text-white">
         Skip to main content
       </a>
@@ -65,20 +66,20 @@ export default function SiteHeader() {
                 }`}
               >
                 {g.label}
-                <svg viewBox="0 0 12 12" className={`h-2.5 w-2.5 transition-transform ${open === g.label ? "rotate-180" : ""}`} aria-hidden="true">
+                <svg viewBox="0 0 12 12" className={`h-2.5 w-2.5 opacity-70 transition-transform duration-base ${open === g.label ? "rotate-180" : ""}`} aria-hidden="true">
                   <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
                 </svg>
               </button>
               {open === g.label && (
                 <div className="absolute left-0 top-full pt-2">
-                  <div className="w-[22rem] rounded-[4px] border border-slate-200 bg-white p-2 shadow-[0_18px_40px_-12px_rgba(10,22,51,0.25)]">
+                  <div className="w-[22rem] origin-top animate-enter rounded-[4px] bg-white p-2 shadow-float">
                     <p className="px-3 pb-2 pt-2 text-xs text-slate-500">{g.intro}</p>
                     <ul>
                       {g.items.map((item) => (
                         <li key={item.href}>
                           <Link
                             href={item.href}
-                            className={`block rounded-[3px] px-3 py-2 text-sm transition-colors hover:bg-mist ${
+                            className={`block rounded-[3px] px-3 py-2 text-sm transition-colors duration-fast hover:bg-mist active:bg-navy/[0.06] ${
                               pathname === item.href ? "font-semibold text-teal" : "text-navy"
                             }`}
                           >
@@ -109,27 +110,29 @@ export default function SiteHeader() {
           </Link>
           <button
             type="button"
-            className="flex h-10 w-10 items-center justify-center rounded-[3px] text-navy xl:hidden"
+            className="-mr-2 flex h-10 w-10 items-center justify-center rounded-[3px] text-navy transition-colors hover:bg-mist active:bg-navy/[0.06] xl:hidden"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
-            <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
-              {mobileOpen ? (
-                <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="1.8" fill="none" />
-              ) : (
+            <span className="relative h-6 w-6" aria-hidden="true">
+              <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "rotate-90 scale-75 opacity-0" : "opacity-100"}`}>
                 <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="1.8" fill="none" />
-              )}
-            </svg>
+              </svg>
+              <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "opacity-100" : "-rotate-90 scale-75 opacity-0"}`}>
+                <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="1.8" fill="none" />
+              </svg>
+            </span>
           </button>
         </div>
       </div>
 
+    </header>
       {mobileOpen && (
-        <div id="mobile-nav" className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto border-t border-slate-200 bg-white xl:hidden">
+        <div id="mobile-nav" className="fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain border-t border-navy/10 bg-white xl:hidden">
           <nav aria-label="Mobile" className="container-site py-4">
-            <ul className="divide-y divide-slate-200">
+            <ul className="divide-y divide-navy/10">
               {navGroups.map((g) => (
                 <li key={g.label}>
                   <button
@@ -139,19 +142,25 @@ export default function SiteHeader() {
                     onClick={() => setMobileGroup(mobileGroup === g.label ? null : g.label)}
                   >
                     {g.label}
-                    <span className="text-xl font-light text-teal" aria-hidden="true">{mobileGroup === g.label ? "−" : "+"}</span>
+                    <svg viewBox="0 0 16 16" className="h-4 w-4 text-teal" aria-hidden="true">
+                      <path d="M2 8h12" stroke="currentColor" strokeWidth="1.6" />
+                      <path d="M8 2v12" stroke="currentColor" strokeWidth="1.6" className={`origin-center transition-transform duration-base ${mobileGroup === g.label ? "scale-y-0" : ""}`} />
+                    </svg>
                   </button>
-                  {mobileGroup === g.label && (
-                    <ul className="pb-3">
+                  <div className="collapse-grid" data-open={mobileGroup === g.label}
+                    // Closed groups stay in the DOM so they can animate, but are removed from tab order and the accessibility tree.
+                    ref={(el) => { if (el) (el as HTMLElement & { inert: boolean }).inert = mobileGroup !== g.label; }}
+                  >
+                    <ul className={`pb-3 transition-opacity duration-base ${mobileGroup === g.label ? "opacity-100" : "opacity-0"}`}>
                       {g.items.map((item) => (
                         <li key={item.href}>
-                          <Link href={item.href} className="block py-2 pl-3 text-[15px] text-slate">
+                          <Link href={item.href} className={`block py-2 pl-3 text-[15px] transition-colors active:text-teal ${pathname === item.href ? "font-semibold text-teal" : "text-slate"}`}>
                             {item.label}
                           </Link>
                         </li>
                       ))}
                     </ul>
-                  )}
+                  </div>
                 </li>
               ))}
               {utilityLinks.map((l) => (
@@ -168,6 +177,6 @@ export default function SiteHeader() {
           </nav>
         </div>
       )}
-    </header>
+    </>
   );
 }

@@ -15,7 +15,6 @@ export default function CapabilityStatementPage() {
   return (
     <>
       <PageHero
-        eyebrow="Government Contracting"
         title="Capability statement"
         intro="A one-page summary of Cyfendry Group's competencies, differentiators, NAICS codes, identifiers and contracting contact — formatted for market research files and teaming discussions."
         crumbs={[{ label: "Government Contracting", href: "/government-contracting" }, { label: "Capability Statement" }]}
@@ -29,7 +28,7 @@ export default function CapabilityStatementPage() {
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <h2 className="text-3xl font-semibold">What it includes</h2>
+            <h2 className="type-h2 font-semibold">What it includes</h2>
             <div className="mt-6">
               <CheckList items={["Corporate overview", "Core competencies across four capability areas", "Differentiators", "NAICS codes, with primary code identified", "UEI, CAGE code, legal name and DBA", "Contracting contact information", "Verified past performance, where available"]} />
             </div>
@@ -43,7 +42,7 @@ export default function CapabilityStatementPage() {
                 <h2 className="text-2xl font-semibold">Download</h2>
                 <p className="mt-3 text-slate-600">Open the capability statement and use your browser&apos;s Print → Save as PDF to keep a copy.</p>
                 <Link href="/government-contracting/capability-statement/document" className="btn-navy mt-6">Open capability statement <Arrow /></Link>
-                <hr className="my-8 border-slate-200" />
+                <hr className="my-8 border-navy/10" />
                 <InquiryForm type="capability" fallbackEmail={procurementEmail()} title="Request a tailored version" />
               </>
             ) : (

@@ -31,7 +31,7 @@ export function Breadcrumbs({ items, dark = true }: { items: Crumb[]; dark?: boo
         {all.map((c, i) => (
           <li key={i} className="flex items-center gap-2">
             {c.href && i < all.length - 1 ? (
-              <Link href={c.href} className={dark ? "hover:text-white" : "hover:text-navy"}>
+              <Link href={c.href} className={`transition-colors ${dark ? "hover:text-white" : "hover:text-navy"}`}>
                 {c.label}
               </Link>
             ) : (
@@ -45,29 +45,27 @@ export function Breadcrumbs({ items, dark = true }: { items: Crumb[]; dark?: boo
   );
 }
 
-/** Compact interior hero. Navy with a fine grid texture. */
+/**
+ * Interior page hero. The breadcrumb already says where you are, so there is
+ * no eyebrow label above the title.
+ */
 export function PageHero({
-  eyebrow,
   title,
   intro,
   crumbs,
   children,
 }: {
-  eyebrow?: string;
   title: string;
   intro?: string;
   crumbs: Crumb[];
   children?: ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden bg-navy">
-      <div className="texture-grid absolute inset-0" aria-hidden="true" />
-      <div className="absolute inset-y-0 right-0 hidden w-1/3 border-l border-white/5 lg:block" aria-hidden="true" />
-      <div className="container-site relative py-14 sm:py-16 lg:py-20">
+    <section className="bg-navy">
+      <div className="container-site py-14 sm:py-16 lg:pb-20 lg:pt-16">
         <Breadcrumbs items={crumbs} />
-        {eyebrow && <p className="eyebrow-dark mb-4">{eyebrow}</p>}
-        <h1 className="max-w-4xl text-[2.1rem] font-semibold leading-[1.08] text-white sm:text-5xl">{title}</h1>
-        {intro && <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-300">{intro}</p>}
+        <h1 className="type-h1 max-w-[22ch] font-semibold text-white">{title}</h1>
+        {intro && <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-slate-300">{intro}</p>}
         {children && <div className="mt-8 flex flex-col gap-3 sm:flex-row">{children}</div>}
       </div>
     </section>
@@ -75,13 +73,11 @@ export function PageHero({
 }
 
 export function SectionHeading({
-  eyebrow,
   title,
   intro,
   dark = false,
   className = "",
 }: {
-  eyebrow?: string;
   title: string;
   intro?: string;
   dark?: boolean;
@@ -89,16 +85,15 @@ export function SectionHeading({
 }) {
   return (
     <div className={`max-w-3xl ${className}`}>
-      {eyebrow && <p className={dark ? "eyebrow-dark mb-3" : "eyebrow mb-3"}>{eyebrow}</p>}
-      <h2 className={`text-3xl font-semibold leading-tight sm:text-4xl ${dark ? "text-white" : ""}`}>{title}</h2>
-      {intro && <p className={`mt-4 text-lg leading-relaxed ${dark ? "text-slate-300" : "text-slate-600"}`}>{intro}</p>}
+      <h2 className={`type-h2 font-semibold ${dark ? "text-white" : ""}`}>{title}</h2>
+      {intro && <p className={`mt-4 max-w-[60ch] text-lg leading-relaxed ${dark ? "text-slate-300" : "text-slate-600"}`}>{intro}</p>}
     </div>
   );
 }
 
 export function CtaBand({
   title = "Discuss a requirement with Cyfendry.",
-  body = "Contracting officers, program managers and prime contractors can reach our team directly. We aim to respond to procurement inquiries within two business days.",
+  body = "Contracting officers, program managers and prime contractors can reach our team directly.",
   primary = { label: "Contact Us", href: "/contact" },
   secondary = { label: "Partner With Us", href: "/partner-with-us" },
 }: {
@@ -108,11 +103,10 @@ export function CtaBand({
   secondary?: { label: string; href: string } | null;
 }) {
   return (
-    <section className="relative overflow-hidden bg-navy">
-      <div className="texture-facet absolute inset-0" aria-hidden="true" />
-      <div className="container-site relative grid gap-8 py-16 lg:grid-cols-12 lg:items-center lg:py-20">
+    <section className="bg-navy">
+      <div className="container-site grid gap-8 py-16 lg:grid-cols-12 lg:items-center lg:py-20">
         <div className="lg:col-span-7">
-          <h2 className="text-3xl font-semibold leading-tight text-white sm:text-4xl">{title}</h2>
+          <h2 className="type-h2 font-semibold text-white">{title}</h2>
           <p className="mt-4 max-w-2xl text-slate-300">{body}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row lg:col-span-5 lg:justify-end">
@@ -132,9 +126,9 @@ export function CtaBand({
 
 export function LinkCard({ href, title, body, meta }: { href: string; title: string; body: string; meta?: string }) {
   return (
-    <Link href={href} className="group flex h-full flex-col border-t-2 border-navy bg-white pt-6 transition-colors hover:border-teal">
+    <Link href={href} className="group flex h-full flex-col border-t-2 border-navy pt-6 transition-colors hover:border-teal">
       {meta && <span className="eyebrow mb-3">{meta}</span>}
-      <h3 className="text-xl font-semibold leading-snug group-hover:text-teal">{title}</h3>
+      <h3 className="text-xl font-semibold leading-snug transition-colors group-hover:text-teal">{title}</h3>
       <p className="mt-3 flex-1 text-[15px] leading-relaxed text-slate-600">{body}</p>
       <span className="link-arrow mt-5">
         Learn more <Arrow />

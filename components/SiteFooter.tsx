@@ -34,7 +34,7 @@ export default function SiteFooter() {
   const ids = publishedIdentifiers();
   const naics = primaryNaics();
   return (
-    <footer className="bg-navy text-slate-300">
+    <footer className="border-t border-white/10 bg-navy text-slate-300">
       <div className="container-site grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} className="h-11 w-auto" />
@@ -56,10 +56,10 @@ export default function SiteFooter() {
             )}
           </dl>
         </div>
-        <div className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:col-span-8">
           {columns.map((col) => (
             <div key={col.title}>
-              <h2 className="eyebrow-dark mb-4 font-sans">{col.title}</h2>
+              <h2 className="mb-4 font-sans text-sm font-semibold text-white">{col.title}</h2>
               <ul className="space-y-2.5 text-sm">
                 {col.links.map((l) => (
                   <li key={l.href}>
@@ -79,13 +79,13 @@ export default function SiteFooter() {
             Always <span className="text-teal-300">mission-ready.</span>
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <a href={`mailto:${company.email}`} className="hover:text-white">{company.email}</a>
-            <a href={company.phoneHref} className="hover:text-white">{company.phone}</a>
+            <a href={`mailto:${company.email}`} className="transition-colors hover:text-white">{company.email}</a>
+            <a href={company.phoneHref} className="transition-colors hover:text-white">{company.phone}</a>
             <span>{company.headquarters}</span>
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
-            <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link>
-            <Link href="/accessibility" className="hover:text-white">Accessibility</Link>
+            <Link href="/privacy-policy" className="transition-colors hover:text-white">Privacy Policy</Link>
+            <Link href="/accessibility" className="transition-colors hover:text-white">Accessibility</Link>
             <span>© {new Date().getFullYear()} {company.legalName}</span>
           </div>
         </div>

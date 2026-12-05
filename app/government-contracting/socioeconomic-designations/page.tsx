@@ -17,10 +17,10 @@ export default function DesignationsPage() {
   if (!list.length) notFound();
   return (
     <>
-      <PageHero eyebrow="Government Contracting" title="Socioeconomic designations" intro="Designations below are listed only where current supporting documentation is on file." crumbs={[{ label: "Government Contracting", href: "/government-contracting" }, { label: "Socioeconomic Designations" }]} />
+      <PageHero title="Socioeconomic designations" intro="Designations below are listed only where current supporting documentation is on file." crumbs={[{ label: "Government Contracting", href: "/government-contracting" }, { label: "Socioeconomic Designations" }]} />
       <section className="py-16">
         <div className="container-site">
-          <ul className="divide-y divide-slate-200 border-y border-slate-200">
+          <ul className="divide-y divide-navy/10 border-y border-navy/10">
             {list.map((d) => (
               <li key={d.name} className="grid gap-2 py-6 md:grid-cols-12">
                 <h2 className="text-xl font-semibold md:col-span-5">{d.name}</h2>

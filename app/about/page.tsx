@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="About" title="Built for the mission." intro="Cyfendry Group is a government technology and professional services company focused on cybersecurity, information technology, AI governance and mission support." crumbs={[{ label: "About" }]} />
+      <PageHero title="Built for the mission." intro="Cyfendry Group is a government technology and professional services company focused on cybersecurity, information technology, AI governance and mission support." crumbs={[{ label: "About" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="prose-site lg:col-span-7">
@@ -28,7 +28,7 @@ export default function AboutPage() {
             </p>
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
-            <dl className="divide-y divide-slate-200 border-y border-slate-200 text-[15px]">
+            <dl className="divide-y divide-navy/10 border-y border-navy/10 text-[15px]">
               {[
                 ["Legal entity", company.legalName],
                 ["Headquarters", company.headquarters],
@@ -37,7 +37,7 @@ export default function AboutPage() {
                 ["Tagline", company.tagline],
               ].map(([k, v]) => (
                 <div key={k} className="py-3.5">
-                  <dt className="text-xs uppercase tracking-wider text-slate-500">{k}</dt>
+                  <dt className="text-sm text-slate-500">{k}</dt>
                   <dd className="mt-1 font-semibold text-navy">{v}</dd>
                 </div>
               ))}
@@ -45,14 +45,13 @@ export default function AboutPage() {
           </aside>
         </div>
       </section>
-      <section className="border-t border-slate-200 bg-mist py-16 lg:py-20">
+      <section className="border-t border-navy/10 bg-mist py-16 lg:py-20">
         <div className="container-site">
-          <h2 className="text-3xl font-semibold">What we do</h2>
+          <h2 className="type-h2 font-semibold">What we do</h2>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
             {publishedCapabilities().map((c) => (
-              <Link key={c.slug} href={`/capabilities/${c.slug}`} className="group border-t-2 border-navy pt-5 hover:border-teal">
-                <span className="font-mono text-xs text-teal">{c.index}</span>
-                <h3 className="mt-2 text-lg font-semibold group-hover:text-teal">{c.name}</h3>
+              <Link key={c.slug} href={`/capabilities/${c.slug}`} className="group border-t-2 border-navy pt-5 transition-colors hover:border-teal">
+                <h3 className="text-lg font-semibold transition-colors group-hover:text-teal">{c.name}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{c.summary}</p>
               </Link>
             ))}
@@ -60,14 +59,14 @@ export default function AboutPage() {
         </div>
       </section>
       <section className="py-16 lg:py-20">
-        <div className="container-site grid gap-px bg-slate-200 md:grid-cols-3">
+        <div className="container-site grid gap-x-10 gap-y-2 md:grid-cols-3">
           {[
             ["/about/leadership", "Leadership", "How engagements are led and how we keep individual credentials distinct from company qualifications."],
             ["/about/mission-vision-values", "Mission, Vision & Values", "The principles that guide how we work with government customers and partners."],
             ["/about/operating-divisions", "Operating Divisions", "Cyfendry Group LLC operates the Cyfendry and Crestwell Services brands."],
           ].map(([href, t, d]) => (
-            <Link key={href} href={href} className="group bg-white p-8">
-              <h2 className="text-xl font-semibold group-hover:text-teal">{t}</h2>
+            <Link key={href} href={href} className="group border-t border-navy/15 py-6 transition-colors hover:border-navy/40">
+              <h2 className="text-xl font-semibold transition-colors group-hover:text-teal">{t}</h2>
               <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{d}</p>
               <span className="link-arrow mt-4">Read more <Arrow /></span>
             </Link>

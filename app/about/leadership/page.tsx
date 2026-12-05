@@ -12,7 +12,7 @@ export default function LeadershipPage() {
   const leaders = publishedLeaders();
   return (
     <>
-      <PageHero eyebrow="About" title="Leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement — from the accuracy of a proposal to the quality of the final deliverable." crumbs={[{ label: "About", href: "/about" }, { label: "Leadership" }]} />
+      <PageHero title="Leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement — from the accuracy of a proposal to the quality of the final deliverable." crumbs={[{ label: "About", href: "/about" }, { label: "Leadership" }]} />
 
       {leaders.length > 0 && (
         <section className="py-16 lg:py-20">
@@ -33,10 +33,10 @@ export default function LeadershipPage() {
         </section>
       )}
 
-      <section className={leaders.length ? "border-t border-slate-200 bg-mist py-16 lg:py-20" : "py-16 lg:py-20"}>
+      <section className={leaders.length ? "border-t border-navy/10 bg-mist py-16 lg:py-20" : "py-16 lg:py-20"}>
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <h2 className="text-3xl font-semibold">How leadership is involved in delivery</h2>
+            <h2 className="type-h2 font-semibold">How leadership is involved in delivery</h2>
             <p className="mt-4 leading-relaxed text-slate-600">
               Every engagement has a named Cyfendry lead who is accountable to the customer for scope, schedule, quality and communication. Leads are practitioners in the relevant discipline, not account managers.
             </p>
@@ -53,8 +53,8 @@ export default function LeadershipPage() {
             </div>
           </div>
           <div className="lg:col-span-5 lg:col-start-8">
-            <div className="border-l-2 border-teal bg-white p-7 shadow-sm">
-              <h2 className="eyebrow mb-3">Individual credentials vs. company certifications</h2>
+            <div className="bg-white p-7 ring-1 ring-navy/10">
+              <h2 className="subhead mb-3">Individual credentials vs. company certifications</h2>
               <p className="leading-relaxed text-slate-600">
                 Professional credentials such as CISSP or PMP are earned by individuals, not companies. Cyfendry presents them as the qualifications of the people who hold them and never as certifications of the firm. Company-level designations are listed separately on our contracting pages, and only when verified.
               </p>
@@ -63,7 +63,7 @@ export default function LeadershipPage() {
                   <p className="mt-5 text-sm font-semibold text-navy">Credentials held by members of the Cyfendry team</p>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {teamCredentials.items.map((c) => (
-                      <li key={c} className="border border-slate-300 px-2.5 py-1 font-mono text-xs text-navy">{c}</li>
+                      <li key={c} className="border border-navy/15 px-2.5 py-1 font-mono text-xs text-navy">{c}</li>
                     ))}
                   </ul>
                 </>

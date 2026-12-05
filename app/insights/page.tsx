@@ -14,10 +14,10 @@ const fmt = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US"
 export default function InsightsPage() {
   return (
     <>
-      <PageHero eyebrow="Insights" title="Perspectives for government programs" intro="Practical guidance on security, risk, AI governance and contracting for program offices and partners." crumbs={[{ label: "Insights" }]} />
+      <PageHero title="Perspectives for government programs" intro="Practical guidance on security, risk, AI governance and contracting for program offices and partners." crumbs={[{ label: "Insights" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site">
-          <ul className="divide-y divide-slate-200 border-y border-slate-200">
+          <ul className="divide-y divide-navy/10 border-y border-navy/10">
             {insights.map((a) => (
               <li key={a.slug}>
                 <Link href={`/insights/${a.slug}`} className="group grid gap-3 py-8 md:grid-cols-12">

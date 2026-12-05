@@ -13,24 +13,24 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Contact Cyfendry Group" intro="We welcome inquiries from contracting officers, program managers, procurement teams, prime contractors and prospective teaming partners." crumbs={[{ label: "Contact" }]} />
+      <PageHero title="Contact Cyfendry Group" intro="We welcome inquiries from contracting officers, program managers, procurement teams, prime contractors and prospective teaming partners." crumbs={[{ label: "Contact" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <aside className="space-y-8 lg:col-span-4">
             <div>
-              <h2 className="eyebrow mb-3">Email</h2>
+              <h2 className="mb-1.5 text-sm font-medium text-slate-500">Email</h2>
               <a href={`mailto:${company.email}`} className="text-lg font-semibold text-navy hover:text-teal">{company.email}</a>
             </div>
             <div>
-              <h2 className="eyebrow mb-3">Phone</h2>
+              <h2 className="mb-1.5 text-sm font-medium text-slate-500">Phone</h2>
               <a href={company.phoneHref} className="text-lg font-semibold text-navy hover:text-teal">{company.phone}</a>
             </div>
             <div>
-              <h2 className="eyebrow mb-3">Headquarters</h2>
+              <h2 className="mb-1.5 text-sm font-medium text-slate-500">Headquarters</h2>
               <p className="text-lg text-navy">{company.headquarters}</p>
             </div>
-            <div className="border-t border-slate-200 pt-6">
-              <h2 className="eyebrow mb-3">Direct routes</h2>
+            <div className="border-t border-navy/10 pt-6">
+              <h2 className="mb-1.5 text-sm font-medium text-slate-500">Direct routes</h2>
               <ul className="space-y-2 text-[15px]">
                 <li><Link href="/government-contracting/procurement-contact" className="text-navy hover:text-teal">Procurement inquiries &amp; RFIs</Link></li>
                 <li><Link href="/partner-with-us/teaming" className="text-navy hover:text-teal">Teaming opportunities</Link></li>
@@ -38,7 +38,7 @@ export default function ContactPage() {
                 <li><Link href="/careers" className="text-navy hover:text-teal">Careers</Link></li>
               </ul>
             </div>
-            <dl className="space-y-1 border-t border-slate-200 pt-6 text-sm">
+            <dl className="space-y-1 border-t border-navy/10 pt-6 text-sm">
               {publishedIdentifiers().map((i) => (
                 <div key={i.label} className="flex gap-2"><dt className="text-slate-500">{i.label}:</dt><dd className="font-mono text-navy">{i.value}</dd></div>
               ))}

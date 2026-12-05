@@ -25,7 +25,7 @@ export default async function MarketPage({ params }: Props) {
 
   return (
     <>
-      <PageHero eyebrow="Markets" title={m.name} intro={m.summary} crumbs={[{ label: "Markets", href: "/markets" }, { label: m.name }]}>
+      <PageHero title={m.name} intro={m.summary} crumbs={[{ label: "Markets", href: "/markets" }, { label: m.name }]}>
         <Link href={isPrime ? "/partner-with-us/teaming" : "/government-contracting/procurement-contact"} className="btn-primary">
           {isPrime ? "Discuss a teaming opportunity" : "Procurement inquiry"} <Arrow />
         </Link>
@@ -36,21 +36,20 @@ export default async function MarketPage({ params }: Props) {
             {m.intro.map((p) => <p key={p} className="!text-lg">{p}</p>)}
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
-            <div className="border-l-2 border-teal bg-mist p-6">
-              <h2 className="eyebrow mb-4">Requirements we account for</h2>
+            <div className="border-t border-navy/15 pt-6">
+              <h2 className="subhead mb-4">Requirements we account for</h2>
               <CheckList items={m.considerations} />
             </div>
           </aside>
         </div>
       </section>
-      <section className="border-t border-slate-200 bg-mist py-16 lg:py-20">
+      <section className="border-t border-navy/10 bg-mist py-16 lg:py-20">
         <div className="container-site">
-          <h2 className="text-3xl font-semibold">{isPrime ? "What primes need from partners" : "Common priorities"}</h2>
+          <h2 className="type-h2 font-semibold">{isPrime ? "What primes need from partners" : "Common priorities"}</h2>
           <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
-            {m.priorities.map((p, i) => (
+            {m.priorities.map((p) => (
               <div key={p.title} className="border-t border-navy/20 pt-5">
-                <span className="font-mono text-xs text-teal">0{i + 1}</span>
-                <h3 className="mt-2 text-lg font-semibold">{p.title}</h3>
+                <h3 className="text-lg font-semibold">{p.title}</h3>
                 <p className="mt-2 leading-relaxed text-slate-600">{p.detail}</p>
               </div>
             ))}
@@ -59,14 +58,14 @@ export default async function MarketPage({ params }: Props) {
       </section>
       <section className="py-16 lg:py-20">
         <div className="container-site">
-          <h2 className="text-3xl font-semibold">How Cyfendry supports {isPrime ? "prime contractors" : `${m.name.toLowerCase()} customers`}</h2>
-          <ul className="mt-10 divide-y divide-slate-200 border-y border-slate-200">
+          <h2 className="type-h2 font-semibold">How Cyfendry supports {isPrime ? "prime contractors" : `${m.name.toLowerCase()} customers`}</h2>
+          <ul className="mt-10 divide-y divide-navy/10 border-y border-navy/10">
             {m.howWeHelp.map((h) => {
               const cap = capLink(h.capability);
               return (
                 <li key={h.capability} className="grid gap-2 py-6 md:grid-cols-12">
                   <h3 className="text-lg font-semibold md:col-span-4">
-                    {cap ? <Link href={`/capabilities/${cap.slug}`} className="hover:text-teal">{h.capability}</Link> : h.capability}
+                    {cap ? <Link href={`/capabilities/${cap.slug}`} className="transition-colors hover:text-teal">{h.capability}</Link> : h.capability}
                   </h3>
                   <p className="leading-relaxed text-slate-600 md:col-span-8">{h.detail}</p>
                 </li>

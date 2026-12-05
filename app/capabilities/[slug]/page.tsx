@@ -27,7 +27,7 @@ export default async function CapabilityPage({ params }: Props) {
 
   return (
     <>
-      <PageHero eyebrow={`Capability ${c.index}`} title={c.name} intro={c.summary} crumbs={[{ label: "Capabilities", href: "/capabilities" }, { label: c.short }]}>
+      <PageHero title={c.name} intro={c.summary} crumbs={[{ label: "Capabilities", href: "/capabilities" }, { label: c.short }]}>
         <Link href="/contact" className="btn-primary">Discuss a requirement <Arrow /></Link>
         <Link href="/government-contracting/capability-statement" className="btn-outline-light">Capability Statement</Link>
       </PageHero>
@@ -38,20 +38,20 @@ export default async function CapabilityPage({ params }: Props) {
             {c.intro.map((p) => <p key={p} className="!text-lg">{p}</p>)}
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
-            <div className="border-l-2 border-teal bg-mist p-6">
-              <h2 className="eyebrow mb-4">Outcomes we work toward</h2>
+            <div className="border-t border-navy/15 pt-6">
+              <h2 className="subhead mb-4">Outcomes we work toward</h2>
               <CheckList items={c.outcomes} />
             </div>
           </aside>
         </div>
       </section>
 
-      <section className="border-t border-slate-200 py-16 lg:py-20">
+      <section className="border-t border-navy/10 py-16 lg:py-20">
         <div className="container-site">
-          <h2 className="text-3xl font-semibold">Areas of support</h2>
+          <h2 className="type-h2 font-semibold">Areas of support</h2>
           <dl className="mt-10 grid gap-x-12 md:grid-cols-2">
             {c.services.filter((s) => s.published !== false).map((s) => (
-              <div key={s.name} className="border-t border-slate-200 py-6">
+              <div key={s.name} className="border-t border-navy/10 py-6">
                 <dt className="text-lg font-semibold text-navy">{s.name}</dt>
                 <dd className="mt-2 leading-relaxed text-slate-600">{s.detail}</dd>
               </div>
@@ -60,16 +60,14 @@ export default async function CapabilityPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-navy py-16 lg:py-20">
-        <div className="texture-grid absolute inset-0" aria-hidden="true" />
-        <div className="container-site relative">
-          <p className="eyebrow-dark mb-3">Approach</p>
-          <h2 className="text-3xl font-semibold text-white">How we deliver</h2>
-          <ol className="mt-10 grid gap-px bg-white/10 md:grid-cols-3">
+      <section className="bg-navy py-16 lg:py-20">
+        <div className="container-site">
+          <h2 className="type-h2 font-semibold text-white">How we deliver</h2>
+          <ol className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-3">
             {c.approach.map((a, i) => (
-              <li key={a.title} className="bg-navy p-7">
-                <span className="font-mono text-xs text-teal-300">0{i + 1}</span>
-                <h3 className="mt-3 text-lg font-semibold text-white">{a.title}</h3>
+              <li key={a.title} className="border-t border-white/15 pt-6">
+                <span className="font-mono text-xs text-teal-300" aria-hidden="true">Step {i + 1}</span>
+                <h3 className="mt-2 text-lg font-semibold text-white">{a.title}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-slate-300">{a.detail}</p>
               </li>
             ))}
@@ -80,15 +78,15 @@ export default async function CapabilityPage({ params }: Props) {
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 md:grid-cols-3">
           <div>
-            <h2 className="eyebrow mb-4">Frameworks &amp; standards</h2>
+            <h2 className="subhead mb-4">Frameworks &amp; standards</h2>
             <CheckList items={c.frameworks} />
           </div>
           <div>
-            <h2 className="eyebrow mb-4">Typical deliverables</h2>
+            <h2 className="subhead mb-4">Typical deliverables</h2>
             <CheckList items={c.deliverables} />
           </div>
           <div>
-            <h2 className="eyebrow mb-4">Related NAICS codes</h2>
+            <h2 className="subhead mb-4">Related NAICS codes</h2>
             <ul className="space-y-3">
               {codes.map((n) => (
                 <li key={n.code} className="text-[15px]">
@@ -96,7 +94,7 @@ export default async function CapabilityPage({ params }: Props) {
                 </li>
               ))}
             </ul>
-            <h2 className="eyebrow mb-4 mt-8">Markets</h2>
+            <h2 className="subhead mb-4 mt-8">Markets</h2>
             <ul className="space-y-2 text-[15px]">
               {markets.map((m) => (
                 <li key={m.slug}><Link href={`/markets/${m.slug}`} className="text-navy hover:text-teal">{m.name}</Link></li>
@@ -106,14 +104,14 @@ export default async function CapabilityPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="border-t border-slate-200 bg-mist py-14">
+      <section className="border-t border-navy/10 py-14">
         <div className="container-site">
-          <h2 className="eyebrow mb-6">Other capability areas</h2>
+          <h2 className="subhead mb-6">Other capability areas</h2>
           <div className="grid gap-6 md:grid-cols-3">
             {others.map((o) => (
               <Link key={o.slug} href={`/capabilities/${o.slug}`} className="group flex items-center justify-between border-t border-navy/20 pt-4">
-                <span className="font-semibold text-navy group-hover:text-teal">{o.name}</span>
-                <Arrow className="h-4 w-4 text-navy group-hover:text-teal" />
+                <span className="font-semibold text-navy transition-colors group-hover:text-teal">{o.name}</span>
+                <Arrow className="arrow-nudge h-4 w-4 text-navy transition-colors group-hover:text-teal" />
               </Link>
             ))}
           </div>
