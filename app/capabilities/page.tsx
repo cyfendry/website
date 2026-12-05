@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero, SectionHeading } from "@/components/ui";
-import { publishedCapabilities } from "@/lib/capabilities";
+import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
 
 export const metadata: Metadata = {
   title: "Capabilities",
@@ -32,7 +32,7 @@ export default function CapabilitiesPage() {
               <div className="lg:col-span-6 lg:col-start-7">
                 <h3 className="subhead mb-4">Areas of support</h3>
                 <ul className="grid gap-x-8 sm:grid-cols-2">
-                  {c.services.map((s) => (
+                  {publishedServices(c).map((s) => (
                     <li key={s.name} className="border-b border-navy/10 py-3 text-[15px] text-navy">{s.name}</li>
                   ))}
                 </ul>

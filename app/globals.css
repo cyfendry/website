@@ -91,7 +91,8 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 }
 
 @media print {
-  header, footer, .no-print { display: none !important; }
+  /* Hide only the site chrome; article and document headers must still print. */
+  .no-print { display: none !important; }
   body { background: white !important; }
   main { padding: 0 !important; }
 }

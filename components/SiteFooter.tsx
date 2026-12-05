@@ -34,7 +34,7 @@ export default function SiteFooter() {
   const ids = publishedIdentifiers();
   const naics = primaryNaics();
   return (
-    <footer className="border-t border-white/10 bg-navy text-slate-300">
+    <footer className="no-print border-t border-white/10 bg-navy text-slate-300">
       <div className="container-site grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} className="h-11 w-auto" />

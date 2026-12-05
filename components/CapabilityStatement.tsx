@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import { publishedCapabilities } from "@/lib/capabilities";
+import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
 import {
   capabilityStatement,
   company,
@@ -68,7 +68,7 @@ export default function CapabilityStatement() {
                 <div key={c.slug}>
                   <h3 className="font-display text-[11.5px] font-semibold text-navy">{c.name}</h3>
                   <ul className="mt-1 space-y-0.5">
-                    {c.services.slice(0, 5).map((s) => (
+                    {publishedServices(c).slice(0, 5).map((s) => (
                       <li key={s.name} className="flex gap-1.5">
                         <span className="mt-[5px] h-1 w-1 shrink-0 bg-teal" />
                         {s.name}

@@ -156,4 +156,6 @@ export const capabilities: Capability[] = [
 ];
 
 export const publishedCapabilities = () => capabilities.filter((c) => c.published);
+/** Services shown publicly for a capability: anything marked `published: false` stays hidden everywhere. */
+export const publishedServices = (c: { services: { name: string; published?: boolean }[] }) => c.services.filter((s) => s.published !== false);
 export const getCapability = (slug: string) => publishedCapabilities().find((c) => c.slug === slug);

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Arrow, CtaBand, SectionHeading } from "@/components/ui";
-import { publishedCapabilities } from "@/lib/capabilities";
+import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
 import { markets } from "@/lib/markets";
 import { insights } from "@/lib/insights";
 import { company, publishedIdentifiers, publishedNaics, primaryNaics } from "@/lib/company";
@@ -98,7 +98,7 @@ export default function HomePage() {
                   <h3 className="text-2xl font-semibold leading-snug transition-colors group-hover:text-teal md:col-span-5">{c.name}</h3>
                   <div className="md:col-span-6">
                     <p className="leading-relaxed text-slate-600">{c.summary}</p>
-                    <p className="mt-3 text-sm text-slate-600">{c.services.slice(0, 3).map((s) => s.name).join(" · ")}</p>
+                    <p className="mt-3 text-sm text-slate-600">{publishedServices(c).slice(0, 3).map((s) => s.name).join(" · ")}</p>
                   </div>
                   <span className="hidden items-start justify-end text-navy transition-colors group-hover:text-teal md:col-span-1 md:flex">
                     <Arrow className="arrow-nudge mt-2 h-5 w-5" />
