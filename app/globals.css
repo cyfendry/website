@@ -3,10 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --navy: #0a1633;
-  --teal: #007f79;
-  --mist: #f4f6f8;
-  --slate: #334155;
+  --carbon: #101010;
+  --teal: #008f83;
+  --teal-700: #00736a;
+  --chalk: #f5f3ef;
+  --graphite: #2e2e2e;
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
@@ -16,11 +17,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 }
 
 body {
-  @apply bg-white text-slate font-sans antialiased;
+  @apply bg-white text-graphite font-sans antialiased;
   text-rendering: optimizeLegibility;
 }
 
-h1, h2, h3, h4 { @apply font-display text-navy; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2, h3, h4 { @apply font-display text-carbon; letter-spacing: -0.02em; text-wrap: balance; }
 p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 
 :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 2px; }
@@ -29,16 +30,19 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
   .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-10; }
   /* Small uppercase label. Reserved for metadata (e.g. an article's topic), not section headings. */
   .eyebrow { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal-700; }
-  .eyebrow-dark { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal-300; }
+  .eyebrow-dark { @apply text-[0.7rem] font-semibold uppercase tracking-eyebrow text-teal-400; }
   /* Quiet sub-section heading for sidebars and lists. */
-  .subhead { @apply font-display text-base font-semibold text-navy; }
-  .lede { @apply text-lg leading-relaxed text-slate-600 sm:text-xl; }
-  .rule { @apply h-px w-full bg-navy/10; }
+  .subhead { @apply font-display text-base font-semibold text-carbon; }
+  .lede { @apply text-lg leading-relaxed text-graphite-600 sm:text-xl; }
+  .rule { @apply h-px w-full bg-carbon/10; }
 
   /* Fluid display sizes: scale with the viewport instead of jumping at breakpoints. */
-  .type-display { font-size: clamp(2.5rem, 1.55rem + 3.9vw, 4.25rem); line-height: 1.03; letter-spacing: -0.028em; }
+  /* Hero statement: large, tight, confident. */
+  .type-hero { font-size: clamp(3rem, 1.4rem + 6.6vw, 7rem); line-height: 0.96; letter-spacing: -0.04em; }
+  .type-display { font-size: clamp(2.5rem, 1.4rem + 4.4vw, 5rem); line-height: 1.0; letter-spacing: -0.034em; }
   .type-h1 { font-size: clamp(2.125rem, 1.7rem + 1.8vw, 3.125rem); line-height: 1.06; letter-spacing: -0.024em; }
-  .type-h2 { font-size: clamp(1.75rem, 1.45rem + 1.2vw, 2.375rem); line-height: 1.12; }
+  .type-h2 { font-size: clamp(1.875rem, 1.4rem + 1.9vw, 3rem); line-height: 1.06; letter-spacing: -0.028em; }
+  .type-h3 { font-size: clamp(1.375rem, 1.2rem + 0.7vw, 1.875rem); line-height: 1.15; letter-spacing: -0.02em; }
 
   .btn {
     @apply relative inline-flex select-none items-center justify-center gap-2 rounded-[3px] px-5 py-3 text-sm font-semibold;
@@ -48,24 +52,25 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
   }
   .btn:active { transform: translateY(1px); }
   .btn:disabled, .btn[aria-disabled="true"] { @apply cursor-not-allowed opacity-70; transform: none; }
-  .btn svg, .link-arrow svg { transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .btn:hover svg, .link-arrow:hover svg, .group:hover .link-arrow svg, .group:hover .arrow-nudge { transform: translateX(2px); }
-  .btn-primary { @apply btn bg-teal text-white hover:bg-teal-700; box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 1px 2px rgba(6,14,34,0.18); }
-  .btn-navy { @apply btn bg-navy text-white hover:bg-navy-700; box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 1px 2px rgba(6,14,34,0.2); }
-  .btn-primary:active, .btn-navy:active { box-shadow: inset 0 1px 2px rgba(6,14,34,0.25); }
-  .btn-outline { @apply btn border border-navy/25 text-navy hover:border-navy hover:bg-navy hover:text-white; }
+  .btn svg, .link-arrow svg, .link-arrow-dark svg { transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .btn:hover svg, .link-arrow:hover svg, .link-arrow-dark:hover svg, .group:hover .link-arrow svg, .group:hover .link-arrow-dark svg, .group:hover .arrow-nudge { transform: translateX(2px); }
+  .btn-primary { @apply btn bg-teal-700 text-white hover:bg-teal-800; box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 1px 2px rgba(0,0,0,0.18); }
+  .btn-carbon { @apply btn bg-carbon text-white hover:bg-carbon-600; box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 1px 2px rgba(0,0,0,0.2); }
+  .btn-primary:active, .btn-carbon:active { box-shadow: inset 0 1px 2px rgba(0,0,0,0.25); }
+  .btn-outline { @apply btn border border-carbon/25 text-carbon hover:border-carbon hover:bg-carbon hover:text-white; }
   .btn-outline-light { @apply btn border border-white/25 text-white hover:border-white/60 hover:bg-white/[0.06]; }
-  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-navy; }
+  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-carbon; }
+  .link-arrow-dark { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-400 transition-colors hover:text-white; }
   .arrow-nudge { transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
 
-  .prose-site p { @apply mb-5 leading-relaxed text-slate; }
+  .prose-site p { @apply mb-5 leading-relaxed text-graphite; }
   .prose-site h2 { @apply mb-4 mt-10 text-2xl font-semibold; }
   .prose-site ul { @apply mb-6 space-y-2 pl-5; list-style: square; }
   .prose-site li { @apply leading-relaxed marker:text-teal; }
 
-  .field-label { @apply mb-1.5 block text-sm font-medium text-navy; }
+  .field-label { @apply mb-1.5 block text-sm font-medium text-carbon; }
   .field {
-    @apply w-full rounded-[3px] border border-navy/50 bg-white px-3.5 py-2.5 text-[15px] text-navy placeholder:text-slate-500 hover:border-navy/70 focus:border-teal focus:outline-none focus:ring-[3px] focus:ring-teal/15;
+    @apply w-full rounded-[3px] border border-carbon/50 bg-white px-3.5 py-2.5 text-[15px] text-carbon placeholder:text-graphite-500 hover:border-carbon/70 focus:border-teal focus:outline-none focus:ring-[3px] focus:ring-teal/15;
     transition: border-color 140ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 140ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
   .field:user-invalid { @apply border-red-700/60 focus:ring-red-700/15; }

@@ -1,0 +1,115 @@
+# Cyfendry brand system
+
+The single source for colors, type, motion and approved assets. Use it on the website, in proposals and in AI design tools such as Claude and Muse. One identity covers commercial and public-sector work.
+
+Status: **proposed, pending approval.** The existing logo (`public/brand/cyfendry-logo-*.png`) is unchanged and remains the approved logo.
+
+## Color
+
+| Token | Hex | Use |
+|---|---|---|
+| Carbon | `#101010` | Immersive heroes, editorial sections, header, footer |
+| Chalk | `#F5F3EF` | Reading sections, quiet backgrounds |
+| Signature Teal | `#008F83` | Accent, interactive color, occasional full-teal band |
+| White | `#FFFFFF` | Reading sections |
+
+Tonal steps (Tailwind names in `tailwind.config.ts`):
+
+- **Teal:** 800 `#005A53`, 700 `#00736A`, 400 `#2FB3A6`, 300 `#6CCBC0`, 100 `#DDEFEC`
+- **Carbon:** 900 `#0A0A0A`, 800 `#161616`, 700 `#1F1F1F`, 600 `#2B2B2B`
+- **Chalk:** 200 `#EBE8E2`, 300 `#DCD8D0`
+- **Graphite (neutral text and borders):** DEFAULT `#2E2E2E`, 600 `#4D4D4D`, 500 `#6B6B6B`, 400 `#8F8F8F`, 300 `#BDBDBD`, 200 `#E3E1DC`
+
+No purple, lime, bright blue or gradients between hues.
+
+### Contrast rules (WCAG 2.2 AA)
+
+| Pair | Ratio | Allowed for |
+|---|---|---|
+| Teal `#008F83` on white | 3.99:1 | Large text (24px+, or 19px+ bold), icons and borders only |
+| Teal `#008F83` on chalk | about 3.6:1 | Large text and UI only |
+| Teal-700 `#00736A` on white | about 5.7:1 | Links, small text, filled buttons with white text |
+| Teal-700 on chalk | about 5.2:1 | Links and small text |
+| Carbon text on teal `#008F83` | 4.77:1 | Buttons and copy on the full-teal band |
+| Teal-400 `#2FB3A6` on carbon | about 7.4:1 | Links and accents on dark |
+| Graphite-500 `#6B6B6B` on chalk | about 4.8:1 | Smallest secondary text allowed on chalk |
+
+Automated axe checks across all 35 pages report 0 violations.
+
+## Typography
+
+- **Display:** Inter Tight 500, 600 and 700. Headlines are set tight (-0.03em to -0.04em) and large.
+- **Body:** Inter.
+
+Why this pairing:
+
+- Both fonts are already loaded through `next/font`, so changing nothing here costs no performance and no layout shift.
+- Inter Tight's narrow, even forms hold up at 7rem hero sizes.
+
+Alternatives reviewed:
+
+- Manrope is softer and rounder, and reads friendlier than the positioning calls for.
+- Space Grotesk's quirky details date quickly and suit a startup more than an advisory firm.
+
+### Scale
+
+`.type-hero`, `.type-display`, `.type-h1`, `.type-h2` and `.type-h3` live in `app/globals.css`. All sizes are fluid `clamp()` values.
+
+## Layout and composition
+
+- Alternate dark and light sections; the site is never all dark.
+- Use asymmetric 12-column layouts and large headlines.
+- Use thin rules (`border-carbon/15`) instead of cards.
+- No eyebrows, pills, glassmorphism, gradient blobs or icon grids.
+- No statistics, testimonials or client logos unless verified.
+
+## Motion
+
+- Easing `cubic-bezier(0.2, 0.7, 0.2, 1)`; durations 140, 180 and 240ms.
+- Everything respects `prefers-reduced-motion`.
+
+## The Cyfendry Intelligence Mesh
+
+The signature graphic is the hero animation. Its source:
+
+| File | Role |
+|---|---|
+| `components/mesh/scene.ts` | Framework-free Three.js scene |
+| `components/mesh/IntelligenceMesh.tsx` | React wrapper |
+| `components/mesh/MeshFallback.tsx` | Static SVG |
+| `components/mesh/glsl.ts` | Noise shader |
+
+It evolves the Revoya hero (`LiquidBlob.tsx`): the same Three.js and simplex-noise approach, turned from a glass sphere into an open filament sheet.
+
+What it draws:
+
+- Two layered sheets of fine strands, with sparse cross filaments.
+- A slow fold.
+- A light pulse that travels the sheet.
+- Restrained luminous intersections.
+- Depth fade and an edge vignette.
+
+How it behaves:
+
+- One periodic phase drives all motion, so the 64-second loop is exact.
+- **Loading:** it loads after the page is idle. The headline and calls to action never wait for it.
+- **Pausing:** it pauses when offscreen and when the tab is hidden. A pause/play button is provided.
+- **Cursor:** a subtle cursor response on fine pointers only.
+- **Quality:** a lighter tier on small or low-power devices. The pixel ratio is capped at 1.5 and drops to 1 if frames run slow.
+- **Fallbacks:** reduced motion renders one still frame. Without WebGL, the static SVG stays in place.
+
+To reuse it: `<IntelligenceMesh />` inside a `relative` container, or `createMesh(canvas, opts)` outside React.
+
+## Approved asset library
+
+| Asset | Location | Status |
+|---|---|---|
+| Logo, color and light PNG | `public/brand/` | Approved (current) |
+| Logo concepts A, B and C | `docs/brand/logo-concepts/` | For review, not approved |
+| Mesh (live and static) | `components/mesh/` | Proposed |
+| Intersection graphic | `components/Intersection.tsx` | Proposed |
+| Color and type tokens | `tailwind.config.ts`, `app/globals.css` | Proposed |
+
+Photography: none is in use yet. Approved sources and subjects are pending a decision. Do not use stock "people pointing at screens" images.
+
+LinkedIn, Instagram and templates extend from this system only after the identity is approved.

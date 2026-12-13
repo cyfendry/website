@@ -10,20 +10,20 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap
 const display = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap", weight: ["500", "600", "700"] });
 
 const description =
-  "Cyfendry Group provides cybersecurity, information technology, risk management, AI governance and mission support solutions for government agencies and federal contracting partners.";
+  "Cyfendry is a technology and professional services firm bringing together cybersecurity, governance, artificial intelligence and modernization for commercial and public-sector organizations.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cyfendry Group | Government Technology, Cybersecurity & Mission Support", template: "%s | Cyfendry Group" },
+  title: { default: "Cyfendry | Technology, Security & Intelligence", template: "%s | Cyfendry" },
   description,
-  applicationName: "Cyfendry Group",
+  applicationName: "Cyfendry",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: "Cyfendry Group", locale: "en_US", url: SITE_URL, title: "Cyfendry Group — Always mission-ready.", description },
-  twitter: { card: "summary_large_image", title: "Cyfendry Group — Always mission-ready.", description },
+  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry — Progress without compromise.", description },
+  twitter: { card: "summary_large_image", title: "Cyfendry — Progress without compromise.", description },
   robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = { themeColor: "#0A1633" };
+export const viewport: Viewport = { themeColor: "#101010" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const ids = publishedIdentifiers();

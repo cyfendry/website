@@ -1,62 +1,41 @@
 import { publishedCapabilities } from "./capabilities";
-import { markets } from "./markets";
-import { partnerPaths } from "./partners";
-import { publishedDesignations } from "./company";
 
 export type NavItem = { label: string; href: string; description?: string };
 export type NavGroup = { label: string; href: string; intro: string; items: NavItem[] };
+export type NavLink = { label: string; href: string };
 
 export const navGroups: NavGroup[] = [
   {
-    label: "Capabilities",
+    label: "What We Do",
     href: "/capabilities",
-    intro: "Four capability areas supporting government missions.",
-    items: [
-      { label: "Capabilities Overview", href: "/capabilities" },
-      ...publishedCapabilities().map((c) => ({ label: c.short, href: `/capabilities/${c.slug}`, description: c.summary })),
-    ],
+    intro: "Four capabilities at the intersection of technology, security and intelligence.",
+    items: publishedCapabilities().map((c) => ({ label: c.name, href: `/capabilities/${c.slug}`, description: c.statement })),
   },
   {
-    label: "Markets",
+    label: "Who We Serve",
     href: "/markets",
-    intro: "Who we support and how.",
-    items: [{ label: "Markets Overview", href: "/markets" }, ...markets.map((m) => ({ label: m.name, href: `/markets/${m.slug}`, description: m.summary }))],
-  },
-  {
-    label: "Government Contracting",
-    href: "/government-contracting",
-    intro: "Identifiers, NAICS codes and procurement contacts.",
+    intro: "One firm serving commercial organizations, government and the partners who support them.",
     items: [
-      { label: "Contracting Overview", href: "/government-contracting" },
-      { label: "Company Identifiers", href: "/government-contracting/company-identifiers" },
-      { label: "NAICS Codes", href: "/government-contracting/naics-codes" },
-      ...(publishedDesignations().length
-        ? [{ label: "Socioeconomic Designations", href: "/government-contracting/socioeconomic-designations" }]
-        : []),
-      { label: "Capability Statement", href: "/government-contracting/capability-statement" },
-      { label: "Procurement Contact", href: "/government-contracting/procurement-contact" },
+      { label: "Commercial & Enterprise", href: "/markets/commercial-enterprise", description: "Security, governance and AI for growing companies and enterprises." },
+      { label: "Public Sector", href: "/public-sector", description: "Federal, state and local contracting, identifiers and mission support." },
+      { label: "Prime Contractors & Partners", href: "/markets/prime-contractors", description: "Teaming, subcontracting and strategic partnerships." },
     ],
   },
   {
-    label: "About",
+    label: "About Us",
     href: "/about",
-    intro: "Who we are and how we operate.",
+    intro: "Who we are, who leads the firm and how we build capability.",
     items: [
-      { label: "Company Overview", href: "/about" },
+      { label: "Our Company", href: "/about", description: "Cyfendry Group LLC and how we work." },
       { label: "Leadership", href: "/about/leadership" },
-      { label: "Mission, Vision & Values", href: "/about/mission-vision-values" },
-      { label: "Operating Divisions", href: "/about/operating-divisions" },
+      { label: "Cyfendry Academy", href: "/academy", description: "Workforce development and professional education." },
+      { label: "Partnerships", href: "/partner-with-us" },
     ],
-  },
-  {
-    label: "Partner With Us",
-    href: "/partner-with-us",
-    intro: "Teaming, subcontracting and strategic partnerships.",
-    items: [{ label: "Partnering Overview", href: "/partner-with-us" }, ...partnerPaths.map((p) => ({ label: p.name, href: `/partner-with-us/${p.slug}`, description: p.summary }))],
   },
 ];
 
-export const utilityLinks: NavItem[] = [
-  { label: "Insights", href: "/insights" },
-  { label: "Careers", href: "/careers" },
-];
+/** Plain top-level links shown after the groups. */
+export const utilityLinks: NavLink[] = [{ label: "Insights", href: "/insights" }];
+
+/** Order of the desktop navigation: groups and links interleaved as the IA specifies. */
+export const navOrder: string[] = ["What We Do", "Who We Serve", "Insights", "About Us"];

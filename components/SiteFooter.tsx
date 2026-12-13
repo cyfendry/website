@@ -1,29 +1,38 @@
 import Image from "next/image";
 import Link from "next/link";
-import { company, publishedIdentifiers, primaryNaics } from "@/lib/company";
+import { company, socialProfiles } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
 
 const columns = [
   {
-    title: "Capabilities",
-    links: publishedCapabilities().map((c) => ({ label: c.short, href: `/capabilities/${c.slug}` })),
+    title: "What We Do",
+    links: publishedCapabilities().map((c) => ({ label: c.name, href: `/capabilities/${c.slug}` })),
   },
   {
-    title: "Contracting",
+    title: "Who We Serve",
     links: [
-      { label: "Contracting Overview", href: "/government-contracting" },
-      { label: "Company Identifiers", href: "/government-contracting/company-identifiers" },
-      { label: "NAICS Codes", href: "/government-contracting/naics-codes" },
+      { label: "Commercial & Enterprise", href: "/markets/commercial-enterprise" },
+      { label: "Public Sector", href: "/public-sector" },
+      { label: "Prime Contractors & Partners", href: "/markets/prime-contractors" },
+    ],
+  },
+  {
+    title: "Public Sector",
+    links: [
+      { label: "Contracting Information", href: "/public-sector" },
+      { label: "Mission Support", href: "/public-sector/mission-support" },
       { label: "Capability Statement", href: "/government-contracting/capability-statement" },
-      { label: "Partner With Us", href: "/partner-with-us" },
+      { label: "Procurement Contact", href: "/government-contracting/procurement-contact" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About", href: "/about" },
+      { label: "About Us", href: "/about" },
       { label: "Leadership", href: "/about/leadership" },
+      { label: "Cyfendry Academy", href: "/academy" },
       { label: "Insights", href: "/insights" },
+      { label: "Partnerships", href: "/partner-with-us" },
       { label: "Careers", href: "/careers" },
       { label: "Contact", href: "/contact" },
     ],
@@ -31,32 +40,28 @@ const columns = [
 ];
 
 export default function SiteFooter() {
-  const ids = publishedIdentifiers();
-  const naics = primaryNaics();
   return (
-    <footer className="no-print border-t border-white/10 bg-navy text-slate-300">
+    <footer className="no-print border-t border-white/10 bg-carbon text-graphite-300">
       <div className="container-site grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} className="h-11 w-auto" />
-          <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate-300">
-            Cybersecurity, information technology, AI governance and mission support for government agencies and federal contracting partners.
+          <p className="mt-6 max-w-xs font-display text-2xl font-semibold leading-tight tracking-tight text-white">
+            Progress without compromise.
           </p>
-          <dl className="mt-6 space-y-1 text-xs text-slate-300">
-            {ids.map((i) => (
-              <div key={i.label} className="flex gap-2">
-                <dt className="text-slate-400">{i.label.replace(" (UEI)", "")}:</dt>
-                <dd className="font-mono tracking-wide">{i.value}</dd>
-              </div>
-            ))}
-            {naics && (
-              <div className="flex gap-2">
-                <dt className="text-slate-400">Primary NAICS:</dt>
-                <dd className="font-mono">{naics.code}</dd>
-              </div>
-            )}
-          </dl>
+          <p className="mt-4 max-w-xs text-sm leading-relaxed text-graphite-300">
+            Technology, security and intelligence for commercial and public-sector organizations.
+          </p>
+          {socialProfiles.length > 0 && (
+            <ul className="mt-6 flex gap-5 text-sm">
+              {socialProfiles.map((p) => (
+                <li key={p.href}>
+                  <a href={p.href} rel="me noopener" target="_blank" className="transition-colors hover:text-white">{p.label}</a>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:col-span-8">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 lg:col-span-8">
           {columns.map((col) => (
             <div key={col.title}>
               <h2 className="mb-4 font-sans text-sm font-semibold text-white">{col.title}</h2>
@@ -74,10 +79,7 @@ export default function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="container-site flex flex-col gap-4 py-6 text-xs text-slate-400 md:flex-row md:items-center md:justify-between">
-          <p className="font-display text-base font-semibold tracking-tight text-white">
-            Always <span className="text-teal-300">mission-ready.</span>
-          </p>
+        <div className="container-site flex flex-col gap-4 py-6 text-xs text-graphite-400 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <a href={`mailto:${company.email}`} className="transition-colors hover:text-white">{company.email}</a>
             <a href={company.phoneHref} className="transition-colors hover:text-white">{company.phone}</a>

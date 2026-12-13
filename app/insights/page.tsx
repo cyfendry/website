@@ -17,17 +17,17 @@ export default function InsightsPage() {
       <PageHero title="Perspectives for government programs" intro="Practical guidance on security, risk, AI governance and contracting for program offices and partners." crumbs={[{ label: "Insights" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site">
-          <ul className="divide-y divide-navy/10 border-y border-navy/10">
+          <ul className="divide-y divide-carbon/10 border-y border-carbon/10">
             {insights.map((a) => (
               <li key={a.slug}>
                 <Link href={`/insights/${a.slug}`} className="group grid gap-3 py-8 md:grid-cols-12">
                   <div className="md:col-span-3">
                     <span className="eyebrow">{a.topic}</span>
-                    <p className="mt-2 text-sm text-slate-500">{fmt(a.date)} · {a.readingTime}</p>
+                    <p className="mt-2 text-sm text-graphite-500">{fmt(a.date)} · {a.readingTime}</p>
                   </div>
                   <div className="md:col-span-8">
-                    <h2 className="text-2xl font-semibold leading-snug group-hover:text-teal">{a.title}</h2>
-                    <p className="mt-2 leading-relaxed text-slate-600">{a.dek}</p>
+                    <h2 className="text-2xl font-semibold leading-snug group-hover:text-teal-700">{a.title}</h2>
+                    <p className="mt-2 leading-relaxed text-graphite-600">{a.dek}</p>
                   </div>
                 </Link>
               </li>

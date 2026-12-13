@@ -19,9 +19,9 @@ export default function CapabilityStatementDocument() {
   const preview = process.env.CAPABILITY_STATEMENT_PREVIEW === "true";
   if (!capabilityStatement.approved && !preview) notFound();
   return (
-    <div className="bg-slate-200 py-10 print:bg-white print:py-0">
+    <div className="bg-graphite-200 py-10 print:bg-white print:py-0">
       <div className="no-print mx-auto mb-6 flex max-w-[8.5in] items-center justify-between px-2">
-        <p className="text-sm text-slate-600">{capabilityStatement.approved ? "Use Print → Save as PDF to download." : "Internal preview — not yet approved for publication."}</p>
+        <p className="text-sm text-graphite-600">{capabilityStatement.approved ? "Use Print → Save as PDF to download." : "Internal preview — not yet approved for publication."}</p>
         <PrintButton />
       </div>
       <CapabilityStatement />

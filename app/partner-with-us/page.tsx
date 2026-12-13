@@ -20,17 +20,17 @@ export default function PartnerPage() {
         crumbs={[{ label: "Partner With Us" }]}
       />
       <section className="py-16 lg:py-20">
-        <div className="container-site grid gap-px bg-navy/10 md:grid-cols-3">
+        <div className="container-site grid gap-px bg-carbon/10 md:grid-cols-3">
           {partnerPaths.map((p) => (
             <Link key={p.slug} href={`/partner-with-us/${p.slug}`} className="group flex flex-col bg-white p-8">
-              <h2 className="text-2xl font-semibold group-hover:text-teal">{p.name}</h2>
-              <p className="mt-3 flex-1 leading-relaxed text-slate-600">{p.summary}</p>
+              <h2 className="text-2xl font-semibold group-hover:text-teal-700">{p.name}</h2>
+              <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{p.summary}</p>
               <span className="link-arrow mt-6">Learn more <Arrow /></span>
             </Link>
           ))}
         </div>
       </section>
-      <section className="border-t border-navy/10 bg-mist py-16 lg:py-20">
+      <section className="border-t border-carbon/10 bg-chalk py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <h2 className="type-h2 font-semibold">What partners can expect</h2>

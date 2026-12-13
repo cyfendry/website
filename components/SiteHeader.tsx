@@ -4,7 +4,18 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { navGroups, utilityLinks } from "@/lib/nav";
+import { navGroups, navOrder, utilityLinks, type NavGroup, type NavLink } from "@/lib/nav";
+
+type Entry = { kind: "group"; group: NavGroup } | { kind: "link"; link: NavLink };
+
+const entries: Entry[] = navOrder
+  .map((label): Entry | null => {
+    const group = navGroups.find((g) => g.label === label);
+    if (group) return { kind: "group", group };
+    const link = utilityLinks.find((l) => l.label === label);
+    return link ? { kind: "link", link } : null;
+  })
+  .filter((e): e is Entry => e !== null);
 
 export default function SiteHeader() {
   const pathname = usePathname();
@@ -45,143 +56,170 @@ export default function SiteHeader() {
   }, [mobileOpen]);
 
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + "/");
+  const groupActive = (g: NavGroup) => isActive(g.href) || g.items.some((i) => isActive(i.href));
+  const openGroup = navGroups.find((g) => g.label === open);
 
   return (
     <>
-    <header className="no-print sticky top-0 z-50 border-b border-navy/10 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-navy focus:px-3 focus:py-2 focus:text-sm focus:text-white">
-        Skip to main content
-      </a>
-      <div className="container-site flex h-16 items-center justify-between gap-6 lg:h-[72px]">
-        <Link href="/" className="flex shrink-0 items-center" aria-label="Cyfendry Group — home">
-          <Image src="/brand/cyfendry-logo-color.png" alt="Cyfendry" width={425} height={240} priority className="h-11 w-auto lg:h-12" />
-        </Link>
-
-        <nav ref={navRef} aria-label="Primary" className="hidden items-center gap-0.5 xl:flex">
-          {navGroups.map((g) => (
-            <div key={g.label} className="relative" onMouseEnter={() => setOpen(g.label)} onMouseLeave={() => setOpen(null)}>
-              <button
-                type="button"
-                aria-expanded={open === g.label}
-                aria-haspopup="true"
-                onClick={() => setOpen(open === g.label ? null : g.label)}
-                className={`flex items-center gap-1 rounded-[3px] px-3 py-2 text-[13.5px] font-medium transition-colors ${
-                  isActive(g.href) ? "text-teal" : "text-navy hover:text-teal"
-                }`}
-              >
-                {g.label}
-                <svg viewBox="0 0 12 12" className={`h-2.5 w-2.5 opacity-70 transition-transform duration-base ${open === g.label ? "rotate-180" : ""}`} aria-hidden="true">
-                  <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                </svg>
-              </button>
-              {open === g.label && (
-                <div className="absolute left-0 top-full pt-2">
-                  <div className="w-[22rem] origin-top animate-enter rounded-[4px] bg-white p-2 shadow-float">
-                    <p className="px-3 pb-2 pt-2 text-xs text-slate-500">{g.intro}</p>
-                    <ul>
-                      {g.items.map((item) => (
-                        <li key={item.href}>
-                          <Link
-                            href={item.href}
-                            className={`block rounded-[3px] px-3 py-2 text-sm transition-colors duration-fast hover:bg-mist active:bg-navy/[0.06] ${
-                              pathname === item.href ? "font-semibold text-teal" : "text-navy"
-                            }`}
-                          >
-                            {item.label}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              )}
-            </div>
-          ))}
-          {utilityLinks.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={`rounded-[3px] px-3 py-2 text-[13.5px] font-medium transition-colors ${isActive(l.href) ? "text-teal" : "text-navy hover:text-teal"}`}
-            >
-              {l.label}
+      <header className="no-print sticky top-0 z-50 border-b border-white/10 bg-carbon">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-carbon">
+          Skip to main content
+        </a>
+        <div ref={navRef} onMouseLeave={() => setOpen(null)}>
+          <div className="container-site flex h-16 items-center justify-between gap-6 lg:h-[72px]">
+            <Link href="/" className="flex shrink-0 items-center" aria-label="Cyfendry — home">
+              <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} priority className="h-10 w-auto lg:h-11" />
             </Link>
-          ))}
-        </nav>
 
-        <div className="flex items-center gap-3">
-          <Link href="/contact" className="btn-navy hidden px-4 py-2.5 text-[13px] sm:inline-flex">
-            Contact
-          </Link>
-          <button
-            type="button"
-            ref={toggleRef}
-            className="-mr-2 flex h-10 w-10 items-center justify-center rounded-[3px] text-navy transition-colors hover:bg-mist active:bg-navy/[0.06] xl:hidden"
-            aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-nav"
-            onClick={() => setMobileOpen(!mobileOpen)}
-          >
-            <span className="relative h-6 w-6" aria-hidden="true">
-              <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "rotate-90 scale-75 opacity-0" : "opacity-100"}`}>
-                <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" strokeWidth="1.8" fill="none" />
-              </svg>
-              <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "opacity-100" : "-rotate-90 scale-75 opacity-0"}`}>
-                <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="1.8" fill="none" />
-              </svg>
-            </span>
-          </button>
-        </div>
-      </div>
-
-    </header>
-      {mobileOpen && (
-        <div className="fixed inset-x-0 bottom-0 top-16 z-40 bg-navy/40 xl:hidden" aria-hidden="true" onClick={() => setMobileOpen(false)} />
-      )}
-      {mobileOpen && (
-        <div id="mobile-nav" className="fixed inset-x-0 top-16 z-40 max-h-[calc(100dvh-4rem)] animate-enter overflow-y-auto overscroll-contain border-t border-navy/10 bg-white shadow-float xl:hidden">
-          <nav aria-label="Mobile" className="container-site py-4">
-            <ul className="divide-y divide-navy/10">
-              {navGroups.map((g) => (
-                <li key={g.label}>
+            <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
+              {entries.map((e) =>
+                e.kind === "group" ? (
                   <button
+                    key={e.group.label}
                     type="button"
-                    className="flex w-full items-center justify-between py-4 text-left text-base font-semibold text-navy"
-                    aria-expanded={mobileGroup === g.label}
-                    onClick={() => setMobileGroup(mobileGroup === g.label ? null : g.label)}
+                    aria-expanded={open === e.group.label}
+                    aria-controls="nav-panel"
+                    onMouseEnter={() => setOpen(e.group.label)}
+                    onClick={() => setOpen(open === e.group.label ? null : e.group.label)}
+                    className={`flex items-center gap-1.5 px-3 py-2 text-[14px] font-medium transition-colors ${
+                      open === e.group.label || groupActive(e.group) ? "text-white" : "text-white/70 hover:text-white"
+                    }`}
                   >
-                    {g.label}
-                    <svg viewBox="0 0 16 16" className="h-4 w-4 text-teal" aria-hidden="true">
-                      <path d="M2 8h12" stroke="currentColor" strokeWidth="1.6" />
-                      <path d="M8 2v12" stroke="currentColor" strokeWidth="1.6" className={`origin-center transition-transform duration-base ${mobileGroup === g.label ? "scale-y-0" : ""}`} />
+                    {e.group.label}
+                    <svg viewBox="0 0 12 12" className={`h-2.5 w-2.5 opacity-70 transition-transform duration-base ${open === e.group.label ? "rotate-180" : ""}`} aria-hidden="true">
+                      <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
                     </svg>
                   </button>
-                  <div className="collapse-grid" data-open={mobileGroup === g.label}
-                    // Closed groups stay in the DOM so they can animate, but are removed from tab order and the accessibility tree.
-                    ref={(el) => { if (el) (el as HTMLElement & { inert: boolean }).inert = mobileGroup !== g.label; }}
+                ) : (
+                  <Link
+                    key={e.link.href}
+                    href={e.link.href}
+                    onMouseEnter={() => setOpen(null)}
+                    aria-current={isActive(e.link.href) ? "page" : undefined}
+                    className={`px-3 py-2 text-[14px] font-medium transition-colors ${isActive(e.link.href) ? "text-white" : "text-white/70 hover:text-white"}`}
                   >
-                    <ul className={`pb-3 transition-opacity duration-base ${mobileGroup === g.label ? "opacity-100" : "opacity-0"}`}>
-                      {g.items.map((item) => (
-                        <li key={item.href}>
-                          <Link href={item.href} className={`block py-2 pl-3 text-[15px] transition-colors active:text-teal ${pathname === item.href ? "font-semibold text-teal" : "text-slate"}`}>
-                            {item.label}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </li>
-              ))}
-              {utilityLinks.map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className="block py-4 text-base font-semibold text-navy">
-                    {l.label}
+                    {e.link.label}
                   </Link>
-                </li>
-              ))}
+                ),
+              )}
+            </nav>
+
+            <div className="flex items-center gap-3">
+              <Link href="/contact" className="btn hidden bg-teal px-4 py-2.5 text-[13px] text-carbon hover:bg-teal-400 sm:inline-flex">
+                Contact
+              </Link>
+              <button
+                type="button"
+                ref={toggleRef}
+                className="-mr-2 flex h-10 w-10 items-center justify-center text-white lg:hidden"
+                aria-label={mobileOpen ? "Close menu" : "Open menu"}
+                aria-expanded={mobileOpen}
+                aria-controls="mobile-nav"
+                onClick={() => setMobileOpen(!mobileOpen)}
+              >
+                <span className="relative h-6 w-6" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "rotate-90 scale-75 opacity-0" : "opacity-100"}`}>
+                    <path d="M4 8h16M4 16h16" stroke="currentColor" strokeWidth="1.6" fill="none" />
+                  </svg>
+                  <svg viewBox="0 0 24 24" className={`absolute inset-0 h-6 w-6 transition duration-base ${mobileOpen ? "opacity-100" : "-rotate-90 scale-75 opacity-0"}`}>
+                    <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="1.6" fill="none" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          {/* Desktop editorial panel */}
+          {openGroup && (
+            <div id="nav-panel" className="absolute inset-x-0 top-full hidden animate-enter border-b border-white/10 bg-carbon lg:block">
+              <div className="container-site grid grid-cols-12 gap-10 py-12">
+                <div className="col-span-4">
+                  <p className="font-display text-2xl font-semibold leading-tight text-white">{openGroup.intro}</p>
+                  <Link href={openGroup.href} className="link-arrow-dark mt-6">
+                    {openGroup.label === "About Us" ? "About Cyfendry" : `${openGroup.label} overview`}
+                    <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
+                  </Link>
+                </div>
+                <ul className="col-span-7 col-start-6 grid grid-cols-2 gap-x-10">
+                  {openGroup.items.map((item) => (
+                    <li key={item.href} className="border-t border-white/10">
+                      <Link href={item.href} className="group block py-5" aria-current={pathname === item.href ? "page" : undefined}>
+                        <span className={`block text-[17px] font-semibold transition-colors ${pathname === item.href ? "text-teal-400" : "text-white group-hover:text-teal-400"}`}>
+                          {item.label}
+                        </span>
+                        {item.description && <span className="mt-1 block text-sm leading-relaxed text-graphite-300">{item.description}</span>}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          )}
+        </div>
+      </header>
+
+      {/* Mobile full-screen menu */}
+      {mobileOpen && (
+        <div id="mobile-nav" className="fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain bg-carbon lg:hidden">
+          <nav aria-label="Mobile" className="container-site flex min-h-full flex-col pb-10 pt-6">
+            <ul className="border-b border-white/10">
+              {entries.map((e) =>
+                e.kind === "group" ? (
+                  <li key={e.group.label} className="border-t border-white/10">
+                    <button
+                      type="button"
+                      className="flex w-full items-center justify-between py-5 text-left font-display text-2xl font-semibold text-white"
+                      aria-expanded={mobileGroup === e.group.label}
+                      onClick={() => setMobileGroup(mobileGroup === e.group.label ? null : e.group.label)}
+                    >
+                      {e.group.label}
+                      <svg viewBox="0 0 16 16" className="h-4 w-4 text-teal-400" aria-hidden="true">
+                        <path d="M2 8h12" stroke="currentColor" strokeWidth="1.6" />
+                        <path d="M8 2v12" stroke="currentColor" strokeWidth="1.6" className={`origin-center transition-transform duration-base ${mobileGroup === e.group.label ? "scale-y-0" : ""}`} />
+                      </svg>
+                    </button>
+                    <div
+                      className="collapse-grid"
+                      data-open={mobileGroup === e.group.label}
+                      // Closed groups stay mounted to animate, but leave the tab order and accessibility tree.
+                      ref={(el) => {
+                        if (el) (el as HTMLElement & { inert: boolean }).inert = mobileGroup !== e.group.label;
+                      }}
+                    >
+                      <ul className={`pb-4 transition-opacity duration-base ${mobileGroup === e.group.label ? "opacity-100" : "opacity-0"}`}>
+                        {[{ label: "Overview", href: e.group.href }, ...e.group.items]
+                          .filter((item, i, all) => all.findIndex((x) => x.href === item.href) === i)
+                          .map((item) => (
+                            <li key={item.href}>
+                              <Link
+                                href={item.href}
+                                aria-current={pathname === item.href ? "page" : undefined}
+                                className={`block py-2.5 text-[17px] ${pathname === item.href ? "font-semibold text-teal-400" : "text-graphite-300"}`}
+                              >
+                                {item.label}
+                              </Link>
+                            </li>
+                          ))}
+                      </ul>
+                    </div>
+                  </li>
+                ) : (
+                  <li key={e.link.href} className="border-t border-white/10">
+                    <Link href={e.link.href} className="block py-5 font-display text-2xl font-semibold text-white">
+                      {e.link.label}
+                    </Link>
+                  </li>
+                ),
+              )}
             </ul>
-            <Link href="/contact" className="btn-navy mt-6 w-full">
-              Contact Cyfendry
-            </Link>
+            <div className="mt-auto grid gap-3 pt-10">
+              <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
+                Connect with us
+              </Link>
+              <Link href="/public-sector" className="btn-outline-light">
+                Public Sector contracting
+              </Link>
+            </div>
           </nav>
         </div>
       )}

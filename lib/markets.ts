@@ -11,12 +11,38 @@ export type Market = {
   priorities: { title: string; detail: string }[];
   howWeHelp: { capability: string; detail: string }[];
   considerations: string[];
+  /** Grouping for the "Who we serve" navigation. */
+  sector: "commercial" | "public" | "partners";
 };
 
 export const markets: Market[] = [
   {
+    slug: "commercial-enterprise",
+    name: "Commercial & Enterprise",
+    sector: "commercial",
+    summary: "Growing companies and established enterprises adopting new technology under rising security, compliance and AI expectations.",
+    intro: [
+      "Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and proportionate to their size, without building a large internal function first.",
+      "Cyfendry works with leadership, security and technology teams to put the right governance and controls in place, prepare for audits and customer reviews, and adopt AI with oversight they can stand behind.",
+    ],
+    priorities: [
+      { title: "Customer and investor due diligence", detail: "Answering security questionnaires and reviews with evidence, not assurances." },
+      { title: "Audit and certification readiness", detail: "Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks." },
+      { title: "Responsible AI adoption", detail: "Using AI assistants, agents and automation with clear policy, oversight and security." },
+      { title: "Senior expertise without a full-time hire", detail: "Fractional GRC and AI governance leadership while the internal team grows." },
+    ],
+    howWeHelp: [
+      { capability: "Governance, Risk & Compliance", detail: "GRC program design, compliance readiness and fractional GRC leadership." },
+      { capability: "Artificial Intelligence & Data", detail: "AI readiness, governance program build, agents and automation, vendor AI risk." },
+      { capability: "Cybersecurity & Assurance", detail: "Security program and AI security assessments, third-party risk." },
+      { capability: "Technology & Modernization", detail: "Cloud governance, process improvement and automation." },
+    ],
+    considerations: ["Customer contract security terms", "State privacy laws", "EU AI Act obligations where applicable", "Cyber insurance requirements"],
+  },
+  {
     slug: "federal-civilian",
     name: "Federal Civilian",
+    sector: "public",
     summary: "Cabinet-level departments, independent agencies and their program offices.",
     intro: [
       "Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and growing expectations for responsible AI use. Program offices need partners who can produce compliant work products quickly and who understand how federal acquisition and oversight function.",
@@ -29,16 +55,17 @@ export const markets: Market[] = [
       { title: "Audit readiness", detail: "Responding to IG and GAO reviews with organized evidence and tracked corrective actions." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity, Risk & Compliance", detail: "RMF support, control assessments, POA&M management and continuous monitoring." },
-      { capability: "AI & Data Governance", detail: "AI governance frameworks, use-case risk assessments and inventory support." },
-      { capability: "IT & Modernization", detail: "Cloud governance, IT controls and program support for modernization efforts." },
-      { capability: "Professional & Mission Support", detail: "Program management, policy development and process improvement." },
+      { capability: "Cybersecurity & Assurance", detail: "RMF support, control assessments, POA&M management and continuous monitoring." },
+      { capability: "Artificial Intelligence & Data", detail: "AI governance frameworks, use-case risk assessments and inventory support." },
+      { capability: "Technology & Modernization", detail: "Cloud governance, IT controls and program support for modernization efforts." },
+      { capability: "Mission Support", detail: "Program management, policy development and process improvement." },
     ],
     considerations: ["Small business set-aside and subcontracting goals", "Section 508 accessibility requirements", "Privacy Act and PIA obligations", "Agency-specific security overlays"],
   },
   {
     slug: "defense-national-security",
     name: "Defense & National Security",
+    sector: "public",
     summary: "Defense components, national security organizations and the industrial base that supports them.",
     intro: [
       "Defense and national security programs operate under stringent requirements for cybersecurity, supply chain integrity and controlled information. Prime contractors and program offices need partners who can work within the DoD RMF, CMMC and DFARS environment without extensive ramp-up.",
@@ -51,15 +78,16 @@ export const markets: Market[] = [
       { title: "AI assurance", detail: "Applying governance and testing discipline to AI-enabled capabilities." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity, Risk & Compliance", detail: "NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support." },
-      { capability: "AI & Data Governance", detail: "AI risk assessments and governance documentation for AI-enabled programs." },
-      { capability: "Professional & Mission Support", detail: "Program management and technical documentation for defense programs." },
+      { capability: "Cybersecurity & Assurance", detail: "NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support." },
+      { capability: "Artificial Intelligence & Data", detail: "AI risk assessments and governance documentation for AI-enabled programs." },
+      { capability: "Mission Support", detail: "Program management and technical documentation for defense programs." },
     ],
     considerations: ["DFARS 252.204-7012 / -7019 / -7020", "CMMC program requirements", "Facility and personnel clearance requirements", "Controlled Unclassified Information handling"],
   },
   {
     slug: "state-local-government",
     name: "State & Local Government",
+    sector: "public",
     summary: "State agencies, counties, municipalities and public authorities.",
     intro: [
       "State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.",
@@ -72,15 +100,16 @@ export const markets: Market[] = [
       { title: "AI policy", detail: "Setting acceptable-use and review policies as staff adopt AI tools." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity, Risk & Compliance", detail: "Program assessments against NIST CSF 2.0, policy development and vendor risk management." },
-      { capability: "AI & Data Governance", detail: "AI acceptable-use policies, inventories and data governance." },
-      { capability: "Professional & Mission Support", detail: "Policy and procedure development, process improvement and training." },
+      { capability: "Cybersecurity & Assurance", detail: "Program assessments against NIST CSF 2.0, policy development and vendor risk management." },
+      { capability: "Artificial Intelligence & Data", detail: "AI acceptable-use policies, inventories and data governance." },
+      { capability: "Mission Support", detail: "Policy and procedure development, process improvement and training." },
     ],
     considerations: ["State procurement and cooperative purchasing rules", "Texas DIR and TX-RAMP requirements where applicable", "Federal grant security conditions", "Public records and transparency obligations"],
   },
   {
     slug: "prime-contractors",
-    name: "Prime Contractors",
+    name: "Prime Contractors & Partners",
+    sector: "partners",
     summary: "Large and mid-tier primes seeking qualified small business subcontractors and teaming partners.",
     intro: [
       "Prime contractors need small business partners who strengthen a proposal, meet subcontracting plan goals and then perform without creating management overhead. Cyfendry is structured to be that partner: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
@@ -101,4 +130,5 @@ export const markets: Market[] = [
   },
 ];
 
+export const publicMarkets = () => markets.filter((m) => m.sector === "public");
 export const getMarket = (slug: string) => markets.find((m) => m.slug === slug);

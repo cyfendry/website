@@ -15,8 +15,10 @@ export const company = {
   brand: "Cyfendry Group",
   shortName: "Cyfendry",
   legalName: "Cyfendry Group LLC",
-  tagline: "Always mission-ready.",
-  positioning: "Government Technology, Cybersecurity & Mission Support",
+  tagline: "Progress without compromise.",
+  positioning: "Technology, Security & Intelligence",
+  // Used on the government capability statement.
+  publicSectorPositioning: "Cybersecurity, Governance, AI & Mission Support",
   stateOfOrganization: "Texas",
   headquarters: "Dallas, Texas",
   email: "info@cyfendry.com",
@@ -168,3 +170,9 @@ export const primaryNaics = () => naicsCodes.find((n) => n.primary && n.publishe
 export const publishedDesignations = () => designations.filter((d) => d.published && d.evidence);
 export const publishedLeaders = () => leadership.filter((l) => l.published);
 export const procurementEmail = () => company.procurementEmail ?? company.email;
+
+/**
+ * Official social profiles. Left empty until confirmed: Revoya's LinkedIn is not Cyfendry's.
+ * Add entries like { label: "LinkedIn", href: "https://www.linkedin.com/company/..." }.
+ */
+export const socialProfiles: { label: string; href: string }[] = [];

@@ -25,7 +25,7 @@ export default function AccessibilityPage() {
           <h2>Known limitations</h2>
           <p>The printable capability statement is designed as a single-page visual document. An accessible text version of its content is available throughout this website and on request.</p>
           <h2>Feedback</h2>
-          <p>If you encounter a barrier on this website, please contact us at <a href={`mailto:${company.email}`} className="text-teal underline">{company.email}</a> or {company.phone}. Describe the page and the problem, and we will respond and provide the information in an accessible format.</p>
+          <p>If you encounter a barrier on this website, please contact us at <a href={`mailto:${company.email}`} className="text-teal-700 underline">{company.email}</a> or {company.phone}. Describe the page and the problem, and we will respond and provide the information in an accessible format.</p>
         </div>
       </section>
     </>

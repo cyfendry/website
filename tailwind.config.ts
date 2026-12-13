@@ -5,10 +5,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: { DEFAULT: "#0A1633", 900: "#060E22", 800: "#0A1633", 700: "#13224A", 600: "#1E3160" },
-        teal: { DEFAULT: "#007F79", 700: "#00655F", 600: "#007F79", 300: "#5CC3BC", 100: "#E3F2F1" },
-        mist: "#F4F6F8",
-        slate: { DEFAULT: "#334155", 600: "#475569", 500: "#64748B", 300: "#CBD5E1", 200: "#E2E8F0" },
+        // Cyfendry brand palette. Tonal steps only; see docs/brand/tokens.md for contrast pairs.
+        carbon: { DEFAULT: "#101010", 900: "#0A0A0A", 800: "#161616", 700: "#1F1F1F", 600: "#2B2B2B" },
+        chalk: { DEFAULT: "#F5F3EF", 200: "#EBE8E2", 300: "#DCD8D0" },
+        // #008F83 is the signature. Use teal-700 for text and filled buttons on light grounds (AA);
+        // teal-400 for text on carbon.
+        teal: { DEFAULT: "#008F83", 800: "#005A53", 700: "#00736A", 600: "#008F83", 400: "#2FB3A6", 300: "#6CCBC0", 100: "#DDEFEC" },
+        graphite: { DEFAULT: "#2E2E2E", 600: "#4D4D4D", 500: "#6B6B6B", 400: "#8F8F8F", 300: "#BDBDBD", 200: "#E3E1DC" },
       },
       fontFamily: {
         sans: ["var(--font-body)", "system-ui", "sans-serif"],
@@ -21,8 +24,8 @@ const config: Config = {
       transitionDuration: { DEFAULT: "180ms", fast: "140ms", base: "180ms", slow: "240ms" },
       boxShadow: {
         // Layered elevation, used only where something floats above content.
-        float: "0 0 0 1px rgba(10,22,51,0.06), 0 2px 4px -1px rgba(10,22,51,0.06), 0 16px 32px -12px rgba(10,22,51,0.22)",
-        raise: "0 0 0 1px rgba(10,22,51,0.06), 0 1px 2px rgba(10,22,51,0.05), 0 8px 20px -12px rgba(10,22,51,0.18)",
+        float: "0 0 0 1px rgba(16,16,16,0.06), 0 2px 4px -1px rgba(16,16,16,0.06), 0 16px 32px -12px rgba(16,16,16,0.22)",
+        raise: "0 0 0 1px rgba(16,16,16,0.06), 0 1px 2px rgba(16,16,16,0.05), 0 8px 20px -12px rgba(16,16,16,0.18)",
       },
       keyframes: {
         enter: { from: { opacity: "0", transform: "translateY(-4px)" }, to: { opacity: "1", transform: "none" } },

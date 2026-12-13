@@ -4,9 +4,15 @@
 // Permanent (308) redirects preserve any existing search equity.
 const legacyRedirects = [
   ["/services", "/capabilities"],
-  ["/workforce", "/capabilities/professional-mission-support"],
-  ["/government", "/government-contracting"],
+  ["/workforce", "/academy"],
+  ["/government", "/public-sector"],
   ["/capability-statement", "/government-contracting/capability-statement"],
+  // Corporate repositioning (keep in sync with capabilityRedirects in lib/capabilities.ts).
+  ["/government-contracting", "/public-sector"],
+  ["/capabilities/cybersecurity-risk-compliance", "/capabilities/cybersecurity-assurance"],
+  ["/capabilities/it-modernization", "/capabilities/technology-modernization"],
+  ["/capabilities/ai-data-governance", "/capabilities/ai-data"],
+  ["/capabilities/professional-mission-support", "/public-sector/mission-support"],
 ];
 
 const securityHeaders = [

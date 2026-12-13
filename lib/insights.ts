@@ -18,7 +18,7 @@ export const insights: Insight[] = [
     slug: "preparing-for-rmf-assessment",
     title: "Preparing a system for RMF assessment: what program offices can do early",
     dek: "Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.",
-    topic: "Cybersecurity, Risk & Compliance",
+    topic: "Cybersecurity & Assurance",
     date: "2026-12-03",
     readingTime: "6 min read",
     body: [
@@ -43,7 +43,7 @@ export const insights: Insight[] = [
     slug: "applying-nist-ai-rmf-in-government",
     title: "Applying the NIST AI Risk Management Framework to government AI use cases",
     dek: "The AI RMF gives agencies a common structure — Govern, Map, Measure, Manage. Here is how to turn it into an operating process.",
-    topic: "AI & Data Governance",
+    topic: "AI & Data",
     date: "2026-12-03",
     readingTime: "7 min read",
     body: [
