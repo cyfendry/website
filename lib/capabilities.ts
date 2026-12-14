@@ -34,9 +34,9 @@ export const capabilities: Capability[] = [
     index: "01",
     name: "Cybersecurity & Assurance",
     short: "Cybersecurity & Assurance",
-    statement: "Security that holds up to scrutiny.",
+    statement: "Know where your security stands, and show it.",
     summary:
-      "Independent assessment, assurance and program support that gives leaders an evidence-based view of security risk, and a realistic plan to reduce it.",
+      "Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.",
     intro: [
       "Security programs are judged on evidence: documented controls, current assessments, tracked weaknesses and decisions made by the right person at the right time. Cyfendry works alongside the people accountable for that evidence, from security leaders and system owners to program offices.",
       "We work within your existing governance model and tooling, and align to the frameworks you already answer to rather than introducing parallel processes.",
@@ -71,9 +71,9 @@ export const capabilities: Capability[] = [
     index: "02",
     name: "Governance, Risk & Compliance",
     short: "Governance, Risk & Compliance",
-    statement: "Governance that keeps pace with the business.",
+    statement: "One control set for every framework you answer to.",
     summary:
-      "Programs, policies and leadership that turn regulatory and framework requirements into clear decisions, and evidence an auditor can trust.",
+      "Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.",
     intro: [
       "Compliance is most expensive when it is reactive. Cyfendry helps organizations build governance that is proportionate to their risk: clear decision rights, controls that map to more than one framework, and reporting leadership can act on.",
       "Where you need senior judgment without a full-time hire, we provide fractional GRC leadership that works inside your team and hands over a program your people can run.",
@@ -92,13 +92,13 @@ export const capabilities: Capability[] = [
       { name: "Fractional GRC leadership", detail: "Part-time senior leadership that owns your GRC program, reports to leadership and builds internal capability." },
     ],
     approach: [
-      { title: "Map once, comply many times", detail: "A single control set mapped to each framework you answer to, so evidence is collected once." },
+      { title: "One control set", detail: "Controls are mapped to each framework you answer to, and evidence is collected once where the requirements genuinely overlap." },
       { title: "Proportionate controls", detail: "Control depth scales with risk, so governance supports the business instead of slowing it." },
       { title: "Build capability in-house", detail: "Every engagement leaves documented processes and trained owners behind." },
     ],
     frameworks: ["NIST CSF 2.0", "ISO/IEC 27001", "SOC 2", "NIST SP 800-53", "CMMC", "GAO Green Book", "OMB Circular A-123"],
     deliverables: ["GRC charters and operating models", "Control frameworks and cross-framework mappings", "Risk registers and treatment plans", "Audit readiness assessments", "Policy and procedure sets", "Leadership and board risk reporting"],
-    outcomes: ["Audits that are prepared for, not scrambled for", "Risk decisions made by the right people", "A compliance program the team can sustain"],
+    outcomes: ["Audits prepared for well before fieldwork", "Risk decisions made by the right people", "A compliance program the team can sustain"],
     naics: ["541611", "541690"],
     published: true,
   },
@@ -107,9 +107,9 @@ export const capabilities: Capability[] = [
     index: "03",
     name: "Artificial Intelligence & Data",
     short: "AI & Data",
-    statement: "Put AI to work, with the governance to stand behind it.",
+    statement: "Adopt AI with the oversight already in place.",
     summary:
-      "Strategy, governance, security and implementation support for organizations adopting AI, in proportion to the risk each use carries.",
+      "Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.",
     intro: [
       "Most organizations are already using AI, often faster than their governance can follow. Cyfendry helps leaders decide where AI belongs, put the right oversight in place, and implement it in a way they can explain to customers, regulators and their own people.",
       "We are vendor-neutral. We do not resell AI products, and our assessments are not tied to any platform.",
@@ -146,9 +146,9 @@ export const capabilities: Capability[] = [
     index: "04",
     name: "Technology & Modernization",
     short: "Technology & Modernization",
-    statement: "Modernize without losing control.",
+    statement: "Modernize with security already in the plan.",
     summary:
-      "Planning, governance and delivery support that keeps modernization on schedule, within policy and secure by design.",
+      "Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.",
     intro: [
       "Modernization succeeds or fails on governance as much as technology. Cyfendry supports leaders and technical teams with the planning, controls and delivery discipline needed to move to the cloud, replace legacy systems and adopt new tools.",
       "Our role is to strengthen your program: clarifying requirements, managing dependencies and building security and compliance into the plan rather than adding them at the end.",

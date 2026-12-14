@@ -25,7 +25,7 @@ export default function PublicSectorPage() {
 
       <section className="py-20 lg:py-28">
         <div className="container-site">
-          <h2 className="type-h2 max-w-[22ch] font-semibold">Government capabilities</h2>
+          <h2 className="type-h2 max-w-[22ch] font-semibold">What we do for government</h2>
           <ul className="mt-12 grid gap-x-12 md:grid-cols-2">
             {[...publishedCapabilities().map((c) => ({ href: `/capabilities/${c.slug}`, name: c.name, body: c.publicSector })), { href: "/public-sector/mission-support", name: missionSupport.name, body: missionSupport.summary }].map((c) => (
               <li key={c.href} className="border-t border-carbon/15">

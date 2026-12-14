@@ -6,7 +6,7 @@ import { missionSupport as m } from "@/lib/public-sector";
 
 export const metadata: Metadata = {
   title: "Mission Support",
-  description: `${m.summary} Program management, process improvement, documentation and training for public-sector programs.`,
+  description: m.summary,
   alternates: { canonical: "/public-sector/mission-support" },
 };
 

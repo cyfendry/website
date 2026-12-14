@@ -38,7 +38,7 @@ export const partnerPaths: PartnerPath[] = [
     summary: "Performing scoped workstreams under a prime contractor's program management.",
     intro: [
       "Many requirements are best served by a prime contractor supported by specialist firms. Cyfendry performs subcontracts in cybersecurity, risk and compliance, AI and data governance, IT program support and professional services.",
-      "We operate to the prime's processes — timekeeping, reporting, quality management and security requirements — so that subcontracted work integrates cleanly into the program.",
+      "We work to the prime's processes for timekeeping, reporting, quality and security, so subcontracted work fits cleanly into the program.",
     ],
     whatWeBring: [
       { title: "Defined scope delivery", detail: "Workstreams with clear deliverables and acceptance criteria." },
@@ -59,7 +59,7 @@ export const partnerPaths: PartnerPath[] = [
     name: "Strategic Partnerships",
     summary: "Longer-term relationships with firms whose capabilities complement ours.",
     intro: [
-      "Some of the most effective government teams are built over time. Cyfendry is interested in strategic relationships with firms — large and small — whose capabilities complement our own, so that together we can address broader requirements than either could alone.",
+      "Strong teams are usually built over several pursuits. Cyfendry looks for long-term relationships with firms whose capabilities complement ours, so that together we can take on broader requirements than either could alone.",
       "These relationships may include recurring teaming on agency portfolios or joint capability development. Any formal program participation is pursued in accordance with the applicable program rules.",
     ],
     whatWeBring: [

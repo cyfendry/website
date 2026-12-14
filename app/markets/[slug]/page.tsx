@@ -29,7 +29,7 @@ export default async function MarketPage({ params }: Props) {
     <>
       <PageHero title={m.name} intro={m.summary} crumbs={m.sector === "public" ? [{ label: "Public Sector", href: "/public-sector" }, { label: m.name }] : [{ label: "Who We Serve", href: "/markets" }, { label: m.name }]}>
         <Link href={isPrime ? "/partner-with-us/teaming" : isCommercial ? "/contact" : "/government-contracting/procurement-contact"} className="btn bg-teal text-carbon hover:bg-teal-400">
-          {isPrime ? "Discuss a teaming opportunity" : isCommercial ? "Connect with us" : "Procurement inquiry"} <Arrow />
+          {isPrime ? "Discuss a teaming opportunity" : isCommercial ? "Talk to us" : "Procurement inquiry"} <Arrow />
         </Link>
       </PageHero>
       <section className="py-16 lg:py-20">

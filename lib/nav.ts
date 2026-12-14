@@ -8,7 +8,7 @@ export const navGroups: NavGroup[] = [
   {
     label: "What We Do",
     href: "/capabilities",
-    intro: "Four capabilities at the intersection of technology, security and intelligence.",
+    intro: "Cybersecurity, governance, AI and modernization, delivered by one team.",
     items: publishedCapabilities().map((c) => ({ label: c.name, href: `/capabilities/${c.slug}`, description: c.statement })),
   },
   {

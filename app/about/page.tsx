@@ -14,17 +14,17 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero title="Our company" intro="Cyfendry is a technology and professional services firm at the intersection of technology, intelligence, security and trust." crumbs={[{ label: "About" }]} />
+      <PageHero title="Our company" intro="Cyfendry is a technology firm working across cybersecurity, governance, AI and modernization for commercial companies and public-sector agencies." crumbs={[{ label: "About" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="prose-site lg:col-span-7">
             <p className="!text-xl !leading-relaxed !text-carbon">
-              Cyfendry was founded on a simple belief: organizations should not have to choose between moving forward and staying secure. Progress without compromise.
+              Cyfendry was founded on a practical observation: the conflict between speed and security usually comes from decisions made too late. Security added after launch, or AI policy written after the tools are in use, costs more and protects less. We work early, while those decisions are still inexpensive to get right.
             </p>
             <p>
-              We work with commercial organizations and with federal, state and local government, directly and alongside prime contractors and technology partners. The questions are similar in both worlds: how to adopt new technology, govern it with evidence and protect what matters. </p>
+              We work with commercial organizations and with federal, state and local government, directly and alongside prime contractors and technology partners. The questions are similar in both: is this system secure, who owns the risk, and can we show it? </p>
             <p>
-              We keep our scope deliberate. Cyfendry concentrates on four capabilities, delivers them through practitioners with relevant professional credentials, and describes what we do accurately, including where a requirement falls outside it. </p>
+              We keep our scope deliberate. Cyfendry concentrates on four practices, staffs them with credentialed practitioners, and says plainly when a requirement falls outside them. </p>
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
             <dl className="divide-y divide-carbon/10 border-y border-carbon/10 text-[15px]">
@@ -60,9 +60,9 @@ export default function AboutPage() {
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-x-10 gap-y-2 md:grid-cols-2">
           {[
-            ["/about/leadership", "Leadership", "How engagements are led and how we keep individual credentials distinct from company qualifications."],
-            ["/academy", "Cyfendry Academy", "Workforce development, professional education and corporate training."],
-            ["/about/mission-vision-values", "Mission, Vision & Values", "The principles that guide how we work with clients and partners."],
+            ["/about/leadership", "Leadership", "Who leads Cyfendry and how leadership stays involved in client work."],
+            ["/academy", "Cyfendry Academy", "Training in AI agents, AI governance and professional certifications."],
+            ["/about/mission-vision-values", "Mission, Vision & Values", "What we are working toward and the standards we hold ourselves to."],
           ].map(([href, t, d]) => (
             <Link key={href} href={href} className="group border-t border-carbon/15 py-6 transition-colors hover:border-carbon/40">
               <h2 className="text-xl font-semibold transition-colors group-hover:text-teal-700">{t}</h2>

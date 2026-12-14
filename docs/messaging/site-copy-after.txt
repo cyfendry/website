@@ -1,0 +1,1307 @@
+
+===== /
+TITLE: Cyfendry | Cybersecurity, Governance, AI & Modernization
+META: Cyfendry secures, governs and modernizes the systems organizations run on, including AI, for commercial companies and public-sector agencies.
+h1: Technology decisions that hold up.
+p: Cyfendry secures, governs and modernizes the systems organizations run on, including AI. Our work is built for the people who will check it: customers, auditors, regulators and boards.
+a[cta]: Talk to us
+h2: Most technology risk is decided early.
+p: Expensive problems rarely start in the audit. They start when a system goes live without a clear owner, when AI tools spread faster than the policy that covers them, or when security is added after the architecture is fixed.
+p: Cyfendry works at those early decision points. We plan security, governance, AI and modernization together, so the controls exist before anyone asks for the evidence.
+dt: Evidence
+dd: Findings tied to controls, owners and artifacts.
+dt: Proportion
+dd: Oversight scaled to the risk of each system.
+dt: One program
+dd: Security, governance and AI planned together.
+dt: Handover
+dd: Documented processes your team can run.
+h2: What we do
+p: Four practices run by one team, so the security, governance and AI work on a system is planned together.
+p: 01 / Cybersecurity & Assurance
+h3: Know where your security stands, and show it.
+p: Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.
+li: Security program assessment
+li: Security control assessment
+li: Authorization and RMF support
+li: AI security assessment
+a[cta]: Explore Cybersecurity & Assurance
+p: 02 / Governance, Risk & Compliance
+h3: One control set for every framework you answer to.
+p: Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.
+li: GRC program design
+li: Compliance readiness
+li: Technology risk management
+li: IT controls and audit readiness
+a[cta]: Explore Governance, Risk & Compliance
+p: 03 / Artificial Intelligence & Data
+h3: Adopt AI with the oversight already in place.
+p: Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.
+li: AI strategy and readiness assessment
+li: AI governance program build
+li: Governed AI adoption
+li: AI agents and automation
+a[cta]: Artificial Intelligence & Data
+p: 04 / Technology & Modernization
+h3: Modernize with security already in the plan.
+p: Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.
+li: Modernization roadmaps
+li: Cloud governance
+li: Technology program and project management
+li: Implementation oversight
+a[cta]: Explore Technology & Modernization
+h2: Who we serve
+h3: Commercial
+p: Companies facing harder questions from customers, investors and regulators about security, data and AI. We prepare them for SOC 2 and ISO audits, help them answer due diligence with evidence and put AI policy in place before adoption spreads.
+h3: Public Sector
+p: Federal, state and local agencies and the prime contractors that support them. We work on authorization, AI governance, modernization oversight and program support, directly or as part of a prime-led team.
+p: Working with a prime contractor or technology partner? Explore teaming and partnerships
+h2: Insights
+a[cta]: All insights
+p: Cybersecurity & Assurance · December 3, 2026
+h3: Preparing a system for RMF assessment: what program offices can do early
+p: Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.
+li: AI & Data Applying the NIST AI Risk Management Framework to government AI use cases
+p: AI & Data
+h3: Applying the NIST AI Risk Management Framework to government AI use cases
+h2: Cyfendry Academy
+p: Our training practice teaches teams to build and supervise AI agents, run AI governance, prepare for CISSP, CISM, CISA and CDPSE, and work within their own policies and systems. Courses draw on the same frameworks we use in client work.
+a[cta]: About Cyfendry Academy
+h2: Tell us what needs to hold up.
+a[cta]: See what we do
+
+===== /capabilities
+TITLE: What We Do | Cyfendry
+META: Cyfendry's four capabilities: Cybersecurity & Assurance; Governance, Risk & Compliance; Artificial Intelligence & Data; and Technology & Modernization, for commercial and public-sector organizations.
+li: Home /
+li: What We Do
+h1: What we do
+p: Cybersecurity, governance, AI and modernization, delivered by one team so the work on each system is planned together.
+p: 01
+h2: Cybersecurity & Assurance
+p: Know where your security stands, and show it.
+p: Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.
+a[cta]: Explore Cybersecurity & Assurance
+h3: What we deliver
+li: Security program assessment
+li: Security control assessment
+li: Authorization and RMF support
+li: AI security assessment
+li: Cloud security governance
+li: Third-party and supply chain risk
+li: Continuous monitoring
+li: Security policy and documentation
+p: Reference frameworks: NIST CSF 2.0, NIST SP 800-53 / 53A, NIST RMF (SP 800-37), NIST SP 800-171 and CMMC
+p: 02
+h2: Governance, Risk & Compliance
+p: One control set for every framework you answer to.
+p: Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.
+a[cta]: Explore Governance, Risk & Compliance
+li: GRC program design
+li: Compliance readiness
+li: Technology risk management
+li: IT controls and audit readiness
+li: Policy and procedure development
+li: Third-party risk management
+li: Fractional GRC leadership
+p: Reference frameworks: NIST CSF 2.0, ISO/IEC 27001, SOC 2, NIST SP 800-53
+p: 03
+h2: Artificial Intelligence & Data
+p: Adopt AI with the oversight already in place.
+p: Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.
+a[cta]: Explore AI & Data
+li: AI strategy and readiness assessment
+li: AI governance program build
+li: Governed AI adoption
+li: AI agents and automation
+li: Responsible AI and use-case risk assessment
+li: Vendor AI risk assessment
+li: Managed AI governance
+li: Fractional AI governance leadership
+li: Data governance
+p: Reference frameworks: NIST AI RMF 1.0, NIST AI 600-1 (Generative AI Profile), ISO/IEC 42001, ISO/IEC 23894
+p: 04
+h2: Technology & Modernization
+p: Modernize with security already in the plan.
+p: Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.
+a[cta]: Explore Technology & Modernization
+li: Modernization roadmaps
+li: Cloud governance
+li: Technology program and project management
+li: Implementation oversight
+li: Process improvement and automation
+li: IT service management
+li: Systems integration support
+p: Reference frameworks: ITIL 4 practices, FedRAMP, NIST cloud guidance (SP 800-145, 800-210), Section 508
+h2: If it isn't listed, we will tell you.
+p: These are the services we deliver today. If your requirement falls outside them, we will say so at the start rather than stretch the scope to fit.
+a[cta]: Information for public-sector buyers
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /capabilities/cybersecurity-assurance
+TITLE: Cybersecurity & Assurance | Cyfendry
+META: Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.
+li: Home /
+li: What We Do /
+li: Cybersecurity & Assurance
+h1: Cybersecurity & Assurance
+p: Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.
+p: Know where your security stands, and show it.
+p: Security programs are judged on evidence: documented controls, current assessments, tracked weaknesses and decisions made by the right person at the right time. Cyfendry works alongside the people accountable for that evidence, from security leaders and system owners to program offices.
+p: We work within your existing governance model and tooling, and align to the frameworks you already answer to rather than introducing parallel processes.
+h2: For commercial organizations
+p: For companies preparing for customer security reviews, SOC 2 or ISO/IEC 27001, or simply wanting an honest view of where they stand.
+a[cta]: Commercial & Enterprise
+h2: For the public sector
+p: For agencies and contractors working through the Risk Management Framework, FedRAMP, CMMC and continuous monitoring obligations.
+a[cta]: Public Sector
+h2: What we deliver
+li: 01 Security program assessment A structured review of your security program against a recognized framework, with prioritized findings and a remediation roadmap.
+h3: Security program assessment
+p: A structured review of your security program against a recognized framework, with prioritized findings and a remediation roadmap.
+li: 02 Security control assessment Independent and internal testing of controls using NIST SP 800-53A procedures or the equivalent for your framework, with clear evidence trails.
+h3: Security control assessment
+p: Independent and internal testing of controls using NIST SP 800-53A procedures or the equivalent for your framework, with clear evidence trails.
+li: 03 Authorization and RMF support Support across the NIST SP 800-37 steps, from categorization and control selection to authorization packages and ongoing monitoring.
+h3: Authorization and RMF support
+p: Support across the NIST SP 800-37 steps, from categorization and control selection to authorization packages and ongoing monitoring.
+li: 04 AI security assessment Review of AI-enabled systems for prompt injection, data leakage, access and model supply-chain risk, referencing the OWASP Top 10 for LLM Applications.
+h3: AI security assessment
+p: Review of AI-enabled systems for prompt injection, data leakage, access and model supply-chain risk, referencing the OWASP Top 10 for LLM Applications.
+li: 05 Cloud security governance Shared-responsibility mapping, configuration baselines and control inheritance for cloud services.
+h3: Cloud security governance
+p: Shared-responsibility mapping, configuration baselines and control inheritance for cloud services.
+li: 06 Third-party and supply chain risk Supplier security due diligence, questionnaires, evidence review and ongoing monitoring.
+h3: Third-party and supply chain risk
+p: Supplier security due diligence, questionnaires, evidence review and ongoing monitoring.
+li: 07 Continuous monitoring Monitoring strategy, control cadences, metrics and reporting that keep assurance current between audits.
+h3: Continuous monitoring
+p: Monitoring strategy, control cadences, metrics and reporting that keep assurance current between audits.
+li: 08 Security policy and documentation Policies, standards, system security plans and POA&Ms written to be enforceable and auditable.
+h3: Security policy and documentation
+p: Policies, standards, system security plans and POA&Ms written to be enforceable and auditable.
+h2: How we work
+li: 01 Start from the boundary We confirm scope, system boundaries and inherited controls first, so effort goes where risk actually sits.
+h3: Start from the boundary
+p: We confirm scope, system boundaries and inherited controls first, so effort goes where risk actually sits.
+li: 02 Evidence before opinion Findings reference specific controls, procedures and artifacts, written for assessors, auditors and executives alike.
+h3: Evidence before opinion
+p: Findings reference specific controls, procedures and artifacts, written for assessors, auditors and executives alike.
+li: 03 Remediation you can sustain Corrective actions are scoped to realistic milestones, owners and resources, not aspirational dates.
+h3: Remediation you can sustain
+p: Corrective actions are scoped to realistic milestones, owners and resources, not aspirational dates.
+h2: Frameworks and standards
+li: NIST CSF 2.0
+li: NIST SP 800-53 / 53A
+li: NIST RMF (SP 800-37)
+li: NIST SP 800-171 and CMMC
+li: FedRAMP
+li: ISO/IEC 27001
+li: SOC 2
+li: OWASP Top 10 for LLM Applications
+h2: Typical deliverables
+li: Security assessment reports
+li: Remediation roadmaps and POA&Ms
+li: System security plans
+li: Policy and standards sets
+li: Third-party risk assessments
+li: Continuous monitoring plans
+h2: What we work toward
+li: A defensible view of security risk
+li: Less time spent responding to audit requests
+li: Clear ownership of open weaknesses
+h2: More of what we do
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /capabilities/governance-risk-compliance
+TITLE: Governance, Risk & Compliance | Cyfendry
+META: Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.
+li: Home /
+li: What We Do /
+li: Governance, Risk & Compliance
+h1: Governance, Risk & Compliance
+p: Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.
+p: One control set for every framework you answer to.
+p: Compliance is most expensive when it is reactive. Cyfendry helps organizations build governance that is proportionate to their risk: clear decision rights, controls that map to more than one framework, and reporting leadership can act on.
+p: Where you need senior judgment without a full-time hire, we provide fractional GRC leadership that works inside your team and hands over a program your people can run.
+h2: For commercial organizations
+p: For growing companies facing their first audits, customer due diligence or board-level risk reporting.
+a[cta]: Commercial & Enterprise
+h2: For the public sector
+p: For agencies and contractors managing internal control, audit readiness and overlapping federal requirements.
+a[cta]: Public Sector
+h2: What we deliver
+li: 01 GRC program design Governance charters, risk appetite, control frameworks and operating rhythms sized to your organization.
+h3: GRC program design
+p: Governance charters, risk appetite, control frameworks and operating rhythms sized to your organization.
+li: 02 Compliance readiness Gap assessment and readiness work for SOC 2, ISO/IEC 27001, NIST and CMMC, with one control set mapped across frameworks.
+h3: Compliance readiness
+p: Gap assessment and readiness work for SOC 2, ISO/IEC 27001, NIST and CMMC, with one control set mapped across frameworks.
+li: 03 Technology risk management Risk identification, registers, treatment plans and reporting for technology and information risk.
+h3: Technology risk management
+p: Risk identification, registers, treatment plans and reporting for technology and information risk.
+li: 04 IT controls and audit readiness IT general controls design and testing, access and change reviews, and organized evidence for auditors.
+h3: IT controls and audit readiness
+p: IT general controls design and testing, access and change reviews, and organized evidence for auditors.
+li: 05 Policy and procedure development Policies and procedures written to be followed and audited, and kept consistent as requirements change.
+h3: Policy and procedure development
+p: Policies and procedures written to be followed and audited, and kept consistent as requirements change.
+li: 06 Third-party risk management Vendor tiering, due diligence and ongoing oversight proportionate to each vendor's access and impact.
+h3: Third-party risk management
+p: Vendor tiering, due diligence and ongoing oversight proportionate to each vendor's access and impact.
+li: 07 Fractional GRC leadership Part-time senior leadership that owns your GRC program, reports to leadership and builds internal capability.
+h3: Fractional GRC leadership
+p: Part-time senior leadership that owns your GRC program, reports to leadership and builds internal capability.
+h2: How we work
+li: 01 One control set Controls are mapped to each framework you answer to, and evidence is collected once where the requirements genuinely overlap.
+h3: One control set
+p: Controls are mapped to each framework you answer to, and evidence is collected once where the requirements genuinely overlap.
+li: 02 Proportionate controls Control depth scales with risk, so governance supports the business instead of slowing it.
+h3: Proportionate controls
+p: Control depth scales with risk, so governance supports the business instead of slowing it.
+li: 03 Build capability in-house Every engagement leaves documented processes and trained owners behind.
+h3: Build capability in-house
+p: Every engagement leaves documented processes and trained owners behind.
+h2: Frameworks and standards
+li: NIST CSF 2.0
+li: ISO/IEC 27001
+li: SOC 2
+li: NIST SP 800-53
+li: CMMC
+li: GAO Green Book
+li: OMB Circular A-123
+h2: Typical deliverables
+li: GRC charters and operating models
+li: Control frameworks and cross-framework mappings
+li: Risk registers and treatment plans
+li: Audit readiness assessments
+li: Policy and procedure sets
+li: Leadership and board risk reporting
+h2: What we work toward
+li: Audits prepared for well before fieldwork
+li: Risk decisions made by the right people
+li: A compliance program the team can sustain
+h2: More of what we do
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /capabilities/ai-data
+TITLE: Artificial Intelligence & Data | Cyfendry
+META: Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.
+li: Home /
+li: What We Do /
+li: Artificial Intelligence & Data
+h1: Artificial Intelligence & Data
+p: Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.
+p: Adopt AI with the oversight already in place.
+p: Most organizations are already using AI, often faster than their governance can follow. Cyfendry helps leaders decide where AI belongs, put the right oversight in place, and implement it in a way they can explain to customers, regulators and their own people.
+p: We are vendor-neutral. We do not resell AI products, and our assessments are not tied to any platform.
+h2: For commercial organizations
+p: For companies adopting AI assistants, agents and automation, and for those preparing for ISO/IEC 42001 or EU AI Act obligations.
+a[cta]: Commercial & Enterprise
+h2: For the public sector
+p: For agencies standing up AI inventories, use-case risk reviews and governance aligned to federal AI policy.
+a[cta]: Public Sector
+h2: What we deliver
+li: 01 AI strategy and readiness assessment Where AI can help, what is already in use, and what governance, data and skills need to be in place first.
+h3: AI strategy and readiness assessment
+p: Where AI can help, what is already in use, and what governance, data and skills need to be in place first.
+li: 02 AI governance program build Policies, roles, intake and review processes structured around the NIST AI RMF and ISO/IEC 42001.
+h3: AI governance program build
+p: Policies, roles, intake and review processes structured around the NIST AI RMF and ISO/IEC 42001.
+li: 03 Governed AI adoption A structured rollout of approved AI tools with usage policy, training and monitoring.
+h3: Governed AI adoption
+p: A structured rollout of approved AI tools with usage policy, training and monitoring.
+li: 04 AI agents and automation Design and implementation of AI agents and automated workflows with human oversight, access controls and audit trails built in.
+h3: AI agents and automation
+p: Design and implementation of AI agents and automated workflows with human oversight, access controls and audit trails built in.
+li: 05 Responsible AI and use-case risk assessment Assessment of performance, bias, privacy, security and impact for individual AI use cases, with documented mitigations.
+h3: Responsible AI and use-case risk assessment
+p: Assessment of performance, bias, privacy, security and impact for individual AI use cases, with documented mitigations.
+li: 06 Vendor AI risk assessment Due diligence on AI products and providers: documentation, data use terms, testing evidence and ongoing monitoring.
+h3: Vendor AI risk assessment
+p: Due diligence on AI products and providers: documentation, data use terms, testing evidence and ongoing monitoring.
+li: 07 Managed AI governance Ongoing operation of your AI governance program: inventory, reviews, monitoring and reporting.
+h3: Managed AI governance
+p: Ongoing operation of your AI governance program: inventory, reviews, monitoring and reporting.
+li: 08 Fractional AI governance leadership A part-time senior lead who owns AI governance and reports to leadership while your team builds capability.
+h3: Fractional AI governance leadership
+p: A part-time senior lead who owns AI governance and reports to leadership while your team builds capability.
+li: 09 Data governance Data ownership, quality, classification and lifecycle practices that analytics and AI depend on.
+h3: Data governance
+p: Data ownership, quality, classification and lifecycle practices that analytics and AI depend on.
+h2: How we work
+li: 01 Inventory first Governance starts with an accurate picture of where AI is used, by whom and with what data.
+h3: Inventory first
+p: Governance starts with an accurate picture of where AI is used, by whom and with what data.
+li: 02 Oversight in proportion Review depth scales with the impact of each use, so low-risk adoption is not slowed down.
+h3: Oversight in proportion
+p: Review depth scales with the impact of each use, so low-risk adoption is not slowed down.
+li: 03 Documented decisions Approvals, conditions and exceptions are recorded so they can be explained later.
+h3: Documented decisions
+p: Approvals, conditions and exceptions are recorded so they can be explained later.
+h2: Frameworks and standards
+li: NIST AI RMF 1.0
+li: NIST AI 600-1 (Generative AI Profile)
+li: ISO/IEC 42001
+li: ISO/IEC 23894
+li: EU AI Act (readiness)
+li: Applicable OMB AI memoranda
+li: OWASP Top 10 for LLM Applications
+h2: Typical deliverables
+li: AI readiness assessments
+li: AI governance policies and charters
+li: AI use-case inventories
+li: Use-case and vendor risk assessments
+li: Agent and automation designs
+li: Data governance operating models
+h2: What we work toward
+li: AI adoption leadership can explain and defend
+li: Faster, consistent review of new use cases
+li: Clear accountability for AI-enabled systems
+p: Cyfendry provides advisory and implementation support. We do not certify AI systems or provide legal advice.
+h2: More of what we do
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /capabilities/technology-modernization
+TITLE: Technology & Modernization | Cyfendry
+META: Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.
+li: Home /
+li: What We Do /
+li: Technology & Modernization
+h1: Technology & Modernization
+p: Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.
+p: Modernize with security already in the plan.
+p: Modernization succeeds or fails on governance as much as technology. Cyfendry supports leaders and technical teams with the planning, controls and delivery discipline needed to move to the cloud, replace legacy systems and adopt new tools.
+p: Our role is to strengthen your program: clarifying requirements, managing dependencies and building security and compliance into the plan rather than adding them at the end.
+h2: For commercial organizations
+p: For organizations moving to the cloud, consolidating systems or automating manual processes.
+a[cta]: Commercial & Enterprise
+h2: For the public sector
+p: For program offices modernizing legacy systems under FedRAMP, Section 508 and agency architecture standards.
+a[cta]: Public Sector
+h2: What we deliver
+li: 01 Modernization roadmaps Current-state assessment, target architecture options and a sequenced, funded transition plan.
+h3: Modernization roadmaps
+p: Current-state assessment, target architecture options and a sequenced, funded transition plan.
+li: 02 Cloud governance Cloud operating models, landing-zone guardrails, cost and access governance.
+h3: Cloud governance
+p: Cloud operating models, landing-zone guardrails, cost and access governance.
+li: 03 Technology program and project management Schedules, risks, dependencies and status reporting for technical programs.
+h3: Technology program and project management
+p: Schedules, risks, dependencies and status reporting for technical programs.
+li: 04 Implementation oversight Requirements definition, vendor coordination, testing and go-live readiness reviews.
+h3: Implementation oversight
+p: Requirements definition, vendor coordination, testing and go-live readiness reviews.
+li: 05 Process improvement and automation Mapping and redesigning manual processes, then automating the steps that benefit.
+h3: Process improvement and automation
+p: Mapping and redesigning manual processes, then automating the steps that benefit.
+li: 06 IT service management Service catalog, incident, problem and change processes aligned to ITIL practices.
+h3: IT service management
+p: Service catalog, incident, problem and change processes aligned to ITIL practices.
+li: 07 Systems integration support Interface requirements, integration planning and coordination across vendors and system owners.
+h3: Systems integration support
+p: Interface requirements, integration planning and coordination across vendors and system owners.
+h2: How we work
+li: 01 Plan against policy Plans account for security, privacy, records and accessibility requirements from the outset.
+h3: Plan against policy
+p: Plans account for security, privacy, records and accessibility requirements from the outset.
+li: 02 Transparent reporting Schedules, risks and decisions are tracked in your tools and visible to leadership.
+h3: Transparent reporting
+p: Schedules, risks and decisions are tracked in your tools and visible to leadership.
+li: 03 Security as a design input Control requirements are captured alongside functional requirements, so they are tested, not retrofitted.
+h3: Security as a design input
+p: Control requirements are captured alongside functional requirements, so they are tested, not retrofitted.
+h2: Frameworks and standards
+li: ITIL 4 practices
+li: FedRAMP
+li: NIST cloud guidance (SP 800-145, 800-210)
+li: Section 508
+li: PMI practices
+h2: Typical deliverables
+li: Modernization roadmaps
+li: Cloud governance models
+li: Integrated schedules and risk logs
+li: Process maps and automation designs
+li: Service management documentation
+li: Go-live readiness assessments
+h2: What we work toward
+li: Predictable modernization milestones
+li: Cloud adoption within an approved control baseline
+li: Fewer late-stage security findings
+h2: More of what we do
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets
+TITLE: Who We Serve | Cyfendry
+META: Cyfendry serves commercial and enterprise organizations, federal civilian agencies, defense and national security organizations, state and local governments, and prime contractors.
+li: Home /
+li: Who We Serve
+h1: Who we serve
+p: Commercial companies and government agencies answer to different rules, but they bring us similar questions: is this system secure, who owns the risk, and can we show it? We shape the work to the requirements each market carries.
+h2: Public Sector contracting
+p: Cybersecurity, governance, AI and mission support for federal, state and local agencies.
+h2: Commercial & Enterprise
+p: Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and sized to the business.
+h2: Federal Civilian
+p: Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and growing expectations for responsible AI use. Program offices need partners who can produce compliant work products quickly and who understand how federal acquisition and oversight function.
+h2: Defense & National Security
+p: Defense and national security programs operate under stringent requirements for cybersecurity, supply chain integrity and controlled information. Prime contractors and program offices need partners who can work within the DoD RMF, CMMC and DFARS environment without extensive ramp-up.
+h2: State & Local Government
+p: State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.
+h2: Prime Contractors & Partners
+p: Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry works that way: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets/commercial-enterprise
+TITLE: Commercial & Enterprise | Cyfendry
+META: Growing companies and established enterprises adopting new technology under rising security, compliance and AI expectations. How Cyfendry supports commercial & enterprise requirements.
+li: Home /
+li: Who We Serve /
+li: Commercial & Enterprise
+h1: Commercial & Enterprise
+p: Growing companies and established enterprises adopting new technology under rising security, compliance and AI expectations.
+p: Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and sized to the business.
+p: Cyfendry works with leadership, security and technology teams to put the right governance and controls in place, prepare for audits and customer reviews, and adopt AI with oversight they can stand behind.
+h2: Requirements we account for
+li: Customer contract security terms
+li: State privacy laws
+li: EU AI Act obligations where applicable
+li: Cyber insurance requirements
+h2: Common priorities
+h3: Customer and investor due diligence
+p: Answering security questionnaires and reviews with evidence, not assurances.
+h3: Audit and certification readiness
+p: Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks.
+h3: Responsible AI adoption
+p: Using AI assistants, agents and automation with clear policy, oversight and security.
+h3: Fractional leadership
+p: A part-time GRC or AI governance lead while the internal team is built.
+h2: How Cyfendry supports commercial organizations
+li: Governance, Risk & Compliance GRC program design, compliance readiness and fractional GRC leadership.
+h3: Governance, Risk & Compliance
+p: GRC program design, compliance readiness and fractional GRC leadership.
+li: Artificial Intelligence & Data AI readiness, governance program build, agents and automation, vendor AI risk.
+h3: Artificial Intelligence & Data
+p: AI readiness, governance program build, agents and automation, vendor AI risk.
+li: Cybersecurity & Assurance Security program and AI security assessments, third-party risk.
+h3: Cybersecurity & Assurance
+p: Security program and AI security assessments, third-party risk.
+li: Technology & Modernization Cloud governance, process improvement and automation.
+h3: Technology & Modernization
+p: Cloud governance, process improvement and automation.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets/federal-civilian
+TITLE: Federal Civilian | Cyfendry
+META: Cabinet-level departments, independent agencies and their program offices. How Cyfendry supports federal civilian requirements.
+li: Home /
+li: Public Sector /
+li: Federal Civilian
+h1: Federal Civilian
+p: Cabinet-level departments, independent agencies and their program offices.
+p: Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and growing expectations for responsible AI use. Program offices need partners who can produce compliant work products quickly and who understand how federal acquisition and oversight function.
+p: Cyfendry supports civilian programs directly and as a subcontractor to prime contractors.
+h2: Requirements we account for
+li: FISMA and OMB reporting requirements
+li: Section 508 accessibility requirements
+li: Privacy Act and PIA obligations
+li: Agency-specific security overlays
+h2: Common priorities
+h3: FISMA and authorization workload
+p: Maintaining current authorizations across large system portfolios with limited federal staff.
+h3: Responsible AI adoption
+p: Standing up AI governance, inventories and risk reviews in line with federal policy.
+h3: Modernization oversight
+p: Moving legacy systems to approved cloud services while maintaining security baselines.
+h3: Audit readiness
+p: Responding to IG and GAO reviews with organized evidence and tracked corrective actions.
+h2: How Cyfendry supports federal civilian customers
+li: Cybersecurity & Assurance RMF support, control assessments, POA&M management and continuous monitoring.
+h3: Cybersecurity & Assurance
+p: RMF support, control assessments, POA&M management and continuous monitoring.
+li: Artificial Intelligence & Data AI governance frameworks, use-case risk assessments and inventory support.
+h3: Artificial Intelligence & Data
+p: AI governance frameworks, use-case risk assessments and inventory support.
+li: Technology & Modernization Cloud governance, IT controls and program support for modernization efforts.
+h3: Technology & Modernization
+p: Cloud governance, IT controls and program support for modernization efforts.
+li: Mission Support Program management, policy development and process improvement.
+h3: Mission Support
+p: Program management, policy development and process improvement.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets/defense-national-security
+TITLE: Defense & National Security | Cyfendry
+META: Defense components, national security organizations and the industrial base that supports them. How Cyfendry supports defense & national security requirements.
+li: Home /
+li: Public Sector /
+li: Defense & National Security
+h1: Defense & National Security
+p: Defense components, national security organizations and the industrial base that supports them.
+p: Defense and national security programs operate under stringent requirements for cybersecurity, supply chain integrity and controlled information. Prime contractors and program offices need partners who can work within the DoD RMF, CMMC and DFARS environment without extensive ramp-up.
+p: Cyfendry provides compliance, risk and program support to defense programs and to companies in the defense industrial base. Engagements requiring personnel security clearances are pursued only where the required clearances are held or can be obtained in accordance with contract requirements.
+h2: Requirements we account for
+li: DFARS 252.204-7012 / -7019 / -7020
+li: CMMC program requirements
+li: Facility and personnel clearance requirements
+li: Controlled Unclassified Information handling
+h2: Common priorities
+h3: CMMC and DFARS readiness
+p: Protecting Controlled Unclassified Information to NIST SP 800-171 and preparing for CMMC assessment.
+h3: DoD RMF execution
+p: Moving systems through categorization, assessment and authorization efficiently.
+h3: Supply chain risk
+p: Assessing and monitoring supplier security posture across multi-tier programs.
+h3: AI assurance
+p: Applying governance and testing discipline to AI-enabled capabilities.
+h2: How Cyfendry supports defense & national security customers
+li: Cybersecurity & Assurance NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support.
+h3: Cybersecurity & Assurance
+p: NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support.
+li: Artificial Intelligence & Data AI risk assessments and governance documentation for AI-enabled programs.
+h3: Artificial Intelligence & Data
+p: AI risk assessments and governance documentation for AI-enabled programs.
+li: Mission Support Program management and technical documentation for defense programs.
+h3: Mission Support
+p: Program management and technical documentation for defense programs.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets/state-local-government
+TITLE: State & Local Government | Cyfendry
+META: State agencies, counties, municipalities and public authorities. How Cyfendry supports state & local government requirements.
+li: Home /
+li: Public Sector /
+li: State & Local Government
+h1: State & Local Government
+p: State agencies, counties, municipalities and public authorities.
+p: State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.
+p: Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance, including in Texas, where Cyfendry is headquartered.
+h2: Requirements we account for
+li: State procurement and cooperative purchasing rules
+li: Texas DIR and TX-RAMP requirements where applicable
+li: Federal grant security conditions
+li: Public records and transparency obligations
+h2: Common priorities
+h3: Security program maturity
+p: Building a documented, measurable security program with limited staff.
+h3: Statutory compliance
+p: Meeting state security, training and reporting requirements and federal grant conditions.
+h3: Vendor and cloud risk
+p: Managing the security of hosted services and technology vendors.
+h3: AI policy
+p: Setting acceptable-use and review policies as staff adopt AI tools.
+h2: How Cyfendry supports state & local government customers
+li: Cybersecurity & Assurance Program assessments against NIST CSF 2.0, policy development and vendor risk management.
+h3: Cybersecurity & Assurance
+p: Program assessments against NIST CSF 2.0, policy development and vendor risk management.
+li: Artificial Intelligence & Data AI acceptable-use policies, inventories and data governance.
+h3: Artificial Intelligence & Data
+p: AI acceptable-use policies, inventories and data governance.
+li: Mission Support Policy and procedure development, process improvement and training.
+h3: Mission Support
+p: Policy and procedure development, process improvement and training.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /markets/prime-contractors
+TITLE: Prime Contractors & Partners | Cyfendry
+META: Prime contractors seeking specialist partners in security, governance and AI. How Cyfendry supports prime contractors & partners requirements.
+li: Home /
+li: Who We Serve /
+li: Prime Contractors & Partners
+h1: Prime Contractors & Partners
+p: Prime contractors seeking specialist partners in security, governance and AI.
+p: Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry works that way: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.
+p: We pursue teaming arrangements where our capabilities fit the requirement, and we are candid when they do not.
+h2: Requirements we account for
+li: FAR 52.219-14 limitations on subcontracting
+li: Flow-down of FAR/DFARS clauses
+li: Teaming agreements and NDAs
+li: Key personnel and resume requirements
+h2: What primes need from partners
+h3: A stronger technical approach
+p: Partners whose expertise strengthens the solution, not just the team chart.
+h3: Specialized depth
+p: Targeted expertise in RMF, compliance, AI governance and program support.
+h3: Low-friction performance
+p: Subcontractors who meet reporting, timekeeping and quality requirements without intervention.
+h3: Proposal support
+p: Responsive input on technical volumes, resumes and pricing during capture.
+h2: How Cyfendry supports prime contractors
+li: Teaming Contributions to capture and proposal development with defined workshare.
+h3: Teaming
+p: Contributions to capture and proposal development with defined workshare.
+li: Subcontract performance Delivery of scoped workstreams under the prime's program management.
+h3: Subcontract performance
+p: Delivery of scoped workstreams under the prime's program management.
+li: Specialized surge support Focused support on compliance, assessment and governance tasks.
+h3: Specialized surge support
+p: Focused support on compliance, assessment and governance tasks.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /public-sector
+TITLE: Public Sector & Government Contracting | Cyfendry
+META: Cybersecurity, governance, AI and mission support for federal, state and local government, delivered directly and with prime contractors.
+li: Home /
+li: Public Sector
+h1: Public Sector
+p: Cybersecurity, governance, AI and mission support for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors.
+a[cta]: Procurement inquiry
+a[cta]: Teaming inquiry
+h2: What we do for government
+li: Cybersecurity & Assurance For agencies and contractors working through the Risk Management Framework, FedRAMP, CMMC and continuous monitoring obligations.
+li: Governance, Risk & Compliance For agencies and contractors managing internal control, audit readiness and overlapping federal requirements.
+li: Artificial Intelligence & Data For agencies standing up AI inventories, use-case risk reviews and governance aligned to federal AI policy.
+li: Technology & Modernization For program offices modernizing legacy systems under FedRAMP, Section 508 and agency architecture standards.
+li: Mission Support Program management, process improvement, documentation and training that help public-sector programs run to plan.
+h2: Federal, state and local
+h3: Federal Civilian
+p: Cabinet-level departments, independent agencies and their program offices.
+h3: Defense & National Security
+p: Defense components, national security organizations and the industrial base that supports them.
+h3: State & Local Government
+p: State agencies, counties, municipalities and public authorities.
+p: Prime contractor? Teaming and subcontracting
+h2: How we engage
+p: We respond to sources-sought notices, RFIs and solicitations that align with our capabilities, and we welcome briefings with program offices. We pursue work directly and as part of prime-led teams.
+h2: Working with prime contractors
+p: We join prime-led teams where our expertise in security, governance and AI strengthens the solution, with clear roles and workshare agreed before submission.
+h2: Have a requirement or sources-sought notice?
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Send a procurement inquiry
+
+===== /public-sector/mission-support
+TITLE: Mission Support | Cyfendry
+META: Program management, process improvement, documentation and training that help public-sector programs run to plan.
+li: Home /
+li: Public Sector /
+li: Mission Support
+h1: Mission support
+p: Program management, process improvement, documentation and training that help public-sector programs run to plan.
+p: Public-sector programs depend on steady execution: plans that are followed, processes that are written down and staff trained for the work in front of them. Cyfendry supports the program office and the teams it relies on.
+p: Where a contract calls for training, we deliver it as contract-specific professional development tied to the customer's systems, policies and roles.
+h2: What we work toward
+li: Consistent program execution
+li: Documented, repeatable processes
+li: Staff prepared for program-specific responsibilities
+h2: What we deliver
+li: 01 Program and project management Planning, scheduling, risk management, status reporting and governance support for program offices.
+h3: Program and project management
+p: Planning, scheduling, risk management, status reporting and governance support for program offices.
+li: 02 Business process improvement Current-state analysis, process redesign and implementation support focused on measurable improvement.
+h3: Business process improvement
+p: Current-state analysis, process redesign and implementation support focused on measurable improvement.
+li: 03 Technical documentation Standard operating procedures, system documentation, user guides and knowledge bases written in plain language.
+h3: Technical documentation
+p: Standard operating procedures, system documentation, user guides and knowledge bases written in plain language.
+li: 04 Risk and compliance support Internal control reviews, compliance tracking and audit-response coordination.
+h3: Risk and compliance support
+p: Internal control reviews, compliance tracking and audit-response coordination.
+li: 05 Policy and procedure development Drafting, coordination and maintenance of directives, policies and procedures.
+h3: Policy and procedure development
+p: Drafting, coordination and maintenance of directives, policies and procedures.
+li: 06 Workforce and organizational support Role definitions, competency frameworks, onboarding programs and organizational change support.
+h3: Workforce and organizational support
+p: Role definitions, competency frameworks, onboarding programs and organizational change support.
+li: 07 Contract-specific training and professional development Training designed for a specific program, system or regulatory requirement, delivered to government or contractor staff.
+h3: Contract-specific training and professional development
+p: Training designed for a specific program, system or regulatory requirement, delivered to government or contractor staff.
+h2: Frameworks and guidance
+li: PMI / PMBOK practices
+li: GAO Green Book (internal control)
+li: OMB Circular A-123
+li: Plain Writing Act guidance
+h2: Typical deliverables
+li: Program management plans
+li: Process maps and SOPs
+li: Policy and procedure sets
+li: Training curricula and materials
+li: Status and performance reporting
+h2: Have a requirement or sources-sought notice?
+p: Contracting officers, program managers and prime contractors can reach our team directly.
+a[cta]: Send a procurement inquiry
+
+===== /government-contracting/procurement-contact
+TITLE: Procurement Inquiries | Cyfendry
+META: Contact Cyfendry about RFIs, sources-sought notices, solicitations and capability briefings.
+li: Home /
+li: Public Sector /
+li: Procurement Inquiries
+h1: Procurement inquiries
+p: For contracting officers, contract specialists and program offices. Send RFIs, sources-sought notices and solicitations to our public-sector team.
+h2: What to include
+li: The agency or program office and your role
+li: The notice type: RFI, sources-sought or solicitation
+li: The solicitation number and response date, if available
+li: A short summary of the requirement
+p: Prime contractors seeking a teaming partner can use the teaming inquiry form.
+h2: Procurement inquiry
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Agency / office
+label: Solicitation or notice number
+label: Response due date
+label: Requirement summary *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Submit procurement inquiry Sending
+
+===== /about
+TITLE: About Us | Cyfendry
+META: Cyfendry is a Dallas-based technology and professional services firm working across cybersecurity, governance, artificial intelligence and modernization for commercial and public-sector organizations.
+li: Home /
+li: About
+h1: Our company
+p: Cyfendry is a technology firm working across cybersecurity, governance, AI and modernization for commercial companies and public-sector agencies.
+p: Cyfendry was founded on a practical observation: the conflict between speed and security usually comes from decisions made too late. Security added after launch, or AI policy written after the tools are in use, costs more and protects less. We work early, while those decisions are still inexpensive to get right.
+p: We work with commercial organizations and with federal, state and local government, directly and alongside prime contractors and technology partners. The questions are similar in both: is this system secure, who owns the risk, and can we show it?
+p: We keep our scope deliberate. Cyfendry concentrates on four practices, staffs them with credentialed practitioners, and says plainly when a requirement falls outside them.
+dt: Headquarters
+dd: Dallas, Texas
+dt: Focus
+dd: Cybersecurity, governance, AI and technology modernization
+dt: Serving
+dd: Commercial and public sector
+dt: Tagline
+dd: Progress without compromise.
+h2: What we do
+h3: Cybersecurity & Assurance
+p: Independent assessments, authorization support and security program work that show leaders where risk sits and what to fix first.
+h3: Governance, Risk & Compliance
+p: Governance programs, audit readiness and fractional leadership that turn SOC 2, ISO/IEC 27001, NIST and CMMC requirements into one program your team can run.
+h3: Artificial Intelligence & Data
+p: Strategy, governance, security and implementation for AI assistants, agents and automation, with review depth matched to each use case.
+h3: Technology & Modernization
+p: Roadmaps, cloud governance and delivery oversight that keep migrations on schedule and inside your security and compliance baseline.
+h2: Leadership
+p: Who leads Cyfendry and how leadership stays involved in client work.
+h2: Cyfendry Academy
+p: Training in AI agents, AI governance and professional certifications.
+h2: Mission, Vision & Values
+p: What we are working toward and the standards we hold ourselves to.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /about/leadership
+TITLE: Leadership | Cyfendry
+META: Who leads Cyfendry, how leadership stays involved in client work, and the professional credentials our team holds.
+li: Home /
+li: About Us /
+li: Leadership
+h1: Leadership
+p: Cyfendry is led by practitioners. Leadership is accountable for every engagement, from the accuracy of the proposal to the quality of the final deliverable.
+h2: Our leaders
+a[cta]: Contact us
+li: Mary Ajayi Chief Executive Officer View profile
+h2: How leadership is involved in delivery
+p: Every engagement has a named Cyfendry lead who is accountable to the customer for scope, schedule, quality and communication. Leads are practitioners in the relevant discipline, not account managers.
+li: A named engagement lead with authority to resolve issues
+li: Leadership review of proposals for accuracy of capability and staffing claims
+li: Quality review of deliverables before submission to the customer
+li: Named team members stay on the engagement unless you approve a change
+li: Direct access to company leadership throughout the engagement
+h2: Professional credentials
+p: Credentials such as CISM and CISA belong to the people who earn them. We list them as individual qualifications, never as certifications of the firm.
+p: Credentials held by members of the Cyfendry team
+li: CISM
+li: CISA
+li: CDPSE
+h2: Ask who would lead your engagement.
+p: We share the proposed team and their qualifications when we scope the work.
+a[cta]: Contact Us
+
+===== /about/leadership/mary-ajayi
+TITLE: Mary Ajayi, Chief Executive Officer | Cyfendry
+META: Mary Ajayi is the founder and Chief Executive Officer of Cyfendry. She brings more than 14 years of professional experience across cybersecurity, governance, risk, compliance and technology in highly regulated industries, including financial services, healthcare, technology and manufacturing.
+li: Home /
+li: About Us /
+li: Leadership /
+li: Mary Ajayi
+h1: Mary Ajayi
+p: Chief Executive Officer
+h2: About Mary
+p: Mary Ajayi is the founder and Chief Executive Officer of Cyfendry. She brings more than 14 years of professional experience across cybersecurity, governance, risk, compliance and technology in highly regulated industries, including financial services, healthcare, technology and manufacturing.
+p: Throughout her career, Mary has built governance programs from the ground up, established enterprise control environments, and helped organizations translate complex regulatory, risk and technology requirements into operating models that work in practice. She brings that same builder's approach to Cyfendry: practical strategy and delivery, with the oversight to stand up to executive, regulatory, customer and audit scrutiny.
+p: Mary brings deep working knowledge of the NIST AI RMF, ISO/IEC 42001, the EU AI Act and SOC 2. She is also an author and an instructor who has trained more than 1,500 professionals in cybersecurity and GRC.
+p: She holds an M.Eng in Cybersecurity from George Washington University, a BS in Cybersecurity Management and Policy from the University of Maryland, and an Executive CISO credential from Carnegie Mellon. She also holds the AWS Solutions Architect Associate certification.
+p: Individual credentials: CISM, CISA, CDPSE
+a[cta]: All leadership
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /about/mission-vision-values
+TITLE: Mission, Vision & Values | Cyfendry
+META: The mission, vision and values of Cyfendry: integrity, precision, accountability and resilience.
+li: Home /
+li: About Us /
+li: Mission, Vision & Values
+h1: Mission, vision & values
+h2: Mission
+p: To help organizations adopt new technology with the security, governance and evidence it needs from the start.
+h2: Vision
+p: To be the firm leaders call when a system has to be secure, governed and explainable, and to be known for doing what we said we would do.
+h2: What we hold ourselves to
+h3: Integrity
+p: We describe our capabilities accurately and tell clients what they need to hear, including when it is not what they hoped.
+h3: Precision
+p: We check our work against the source: the control, the artifact, the text of the framework.
+h3: Accountability
+p: Each engagement has a named lead who owns the result and answers for it.
+h3: Resilience
+p: We plan for the day a control fails as carefully as the day a system launches.
+h2: Operating principles
+h3: Client objectives first
+p: We test each recommendation against what the client is trying to achieve.
+h3: Credentialed delivery
+p: Engagements are staffed with practitioners who hold relevant credentials and experience for the work.
+h3: Transparent communication
+p: We report risk, progress and setbacks as they happen.
+h3: Continuous development
+p: Our people keep their credentials and training current, and Cyfendry Academy supports that.
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /academy
+TITLE: Cyfendry Academy | Cyfendry
+META: Cyfendry Academy: workforce training on AI agents and AI governance, professional certification preparation and corporate training.
+li: Home /
+li: About Us /
+li: Cyfendry Academy
+h1: Cyfendry Academy
+p: Workforce training on AI agents and AI governance, certification preparation and corporate training, so the people using new technology can govern and secure it too.
+p: Training built from client work.
+p: Cyfendry Academy is the education practice of Cyfendry. It draws on the same expertise as our advisory work in cybersecurity, governance and AI, and turns it into training teams can apply on the job.
+p: We deliver training for organizations and their teams, and as part of contracts where a program calls for it. Content is tailored to your systems, policies and roles rather than delivered off the shelf.
+h2: Program areas
+li: AI agents How AI agents and automated workflows are designed, deployed and supervised, with the access controls, human oversight and audit trails they need. For: Technology, operations and business teams
+h3: AI agents
+p: How AI agents and automated workflows are designed, deployed and supervised, with the access controls, human oversight and audit trails they need.
+p: For: Technology, operations and business teams
+li: AI governance Building and running an AI governance program: policy, use-case intake and review, risk assessment and monitoring, aligned to the NIST AI RMF and ISO/IEC 42001. For: Risk, compliance, legal and technology leaders
+h3: AI governance
+p: Building and running an AI governance program: policy, use-case intake and review, risk assessment and monitoring, aligned to the NIST AI RMF and ISO/IEC 42001.
+p: For: Risk, compliance, legal and technology leaders
+li: Certification preparation Structured preparation for professional certifications, including CISSP, CISM, CISA and CDPSE. For: Security, audit and privacy professionals
+h3: Certification preparation
+p: Structured preparation for professional certifications, including CISSP, CISM, CISA and CDPSE.
+p: For: Security, audit and privacy professionals
+li: Corporate training Training built around your systems, policies and roles, delivered to employees or contract staff. For: Companies and government programs
+h3: Corporate training
+p: Training built around your systems, policies and roles, delivered to employees or contract staff.
+p: For: Companies and government programs
+p: Formats, schedules and availability are arranged with each organization. Contact us to discuss what your team needs.
+h2: Plan training for your team.
+p: Tell us who needs training and what they need to do afterward. We aim to reply within two business days.
+a[cta]: Ask about training
+
+===== /partner-with-us
+TITLE: Partner With Us | Cyfendry
+META: Teaming, subcontracting and strategic partnerships with Cyfendry in cybersecurity, governance, AI and mission support.
+li: Home /
+li: Partner With Us
+h1: Partner with Cyfendry
+p: Cyfendry partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance.
+h2: Teaming Opportunities
+p: Joint pursuit of government requirements under a teaming agreement, with defined roles and workshare.
+h2: Subcontracting
+p: Performing scoped workstreams under a prime contractor's program management.
+h2: Strategic Partnerships
+p: Longer-term relationships with firms whose capabilities complement ours.
+h2: What partners can expect
+li: A clear answer on fit, typically within a few business days
+li: Mutual NDA before proprietary information is exchanged
+li: Defined roles and workshare in a written teaming agreement
+li: Compliance with limitations on subcontracting and flow-down clauses
+li: Accurate representation of our capabilities in proposals
+h2: Share an opportunity
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Proposed structure
+label: Opportunity / solicitation
+label: Customer agency
+label: Proposal due date
+label: Requirement and proposed workshare *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Submit teaming inquiry Sending
+
+===== /partner-with-us/teaming
+TITLE: Teaming Opportunities | Cyfendry
+META: Joint pursuit of government requirements under a teaming agreement, with defined roles and workshare.
+li: Home /
+li: Partner With Us /
+li: Teaming Opportunities
+h1: Teaming Opportunities
+p: Joint pursuit of government requirements under a teaming agreement, with defined roles and workshare.
+p: A well-structured team wins when each member strengthens the technical approach and can perform its share. Cyfendry pursues teaming arrangements where our capabilities in cybersecurity, risk, AI governance and program support are directly relevant to the requirement.
+p: We can serve as a subcontractor to a prime, or as prime with complementary partners where the requirement and our capacity support it.
+h2: What we look for
+li: A clear requirement and acquisition strategy
+li: A credible path to win
+li: Workshare that reflects our capabilities
+li: Mutual commitment to compliance with limitations on subcontracting
+li: A signed NDA and teaming agreement before proprietary exchange
+h2: What Cyfendry brings
+h3: Focused technical depth
+p: RMF, NIST compliance, AI governance and program support delivered by credentialed practitioners.
+h3: Capture contribution
+p: Timely input to technical volumes, management approach, resumes and past-performance narratives where available.
+h3: Clear workshare
+p: Defined tasks, labor categories and responsibilities agreed before submission.
+h2: Process
+li: Step 1 Introduce the opportunity Share the solicitation or forecast, anticipated vehicle and timeline.
+h3: Introduce the opportunity
+p: Share the solicitation or forecast, anticipated vehicle and timeline.
+li: Step 2 Fit assessment We assess fit against our capabilities and capacity, typically within a few business days.
+h3: Fit assessment
+p: We assess fit against our capabilities and capacity, typically within a few business days.
+li: Step 3 Agreements Execute a mutual NDA, then a teaming agreement defining roles and workshare.
+h3: Agreements
+p: Execute a mutual NDA, then a teaming agreement defining roles and workshare.
+li: Step 4 Capture and proposal Collaborate on solution, staffing and pricing through submission.
+h3: Capture and proposal
+p: Collaborate on solution, staffing and pricing through submission.
+h2: Start the conversation
+p: Share what you can at this stage. Please do not send proprietary or source-selection information until an NDA is in place.
+h3: Other ways to partner
+li: Subcontracting
+li: Strategic Partnerships
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Proposed structure
+label: Opportunity / solicitation
+label: Customer agency
+label: Proposal due date
+label: Requirement and proposed workshare *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Submit teaming inquiry Sending
+
+===== /partner-with-us/subcontracting
+TITLE: Subcontracting | Cyfendry
+META: Performing scoped workstreams under a prime contractor's program management.
+li: Home /
+li: Partner With Us /
+li: Subcontracting
+h1: Subcontracting
+p: Performing scoped workstreams under a prime contractor's program management.
+p: Many requirements are best served by a prime contractor supported by specialist firms. Cyfendry performs subcontracts in cybersecurity, risk and compliance, AI and data governance, IT program support and professional services.
+p: We work to the prime's processes for timekeeping, reporting, quality and security, so subcontracted work fits cleanly into the program.
+h2: What we look for
+li: A defined statement of work or task order
+li: Labor categories and qualification requirements
+li: Period of performance and place of performance
+li: Flow-down clauses and security requirements
+h2: What Cyfendry brings
+h3: Defined scope delivery
+p: Workstreams with clear deliverables and acceptance criteria.
+h3: Compliance discipline
+p: Adherence to flow-down clauses, security requirements and reporting obligations.
+h3: Responsive staffing
+p: Practitioners aligned to labor category requirements, with documented qualifications.
+h2: Process
+li: Step 1 Share the requirement Statement of work, labor categories and timeline.
+h3: Share the requirement
+p: Statement of work, labor categories and timeline.
+li: Step 2 Staffing and pricing We propose qualified personnel and rates.
+h3: Staffing and pricing
+p: We propose qualified personnel and rates.
+li: Step 3 Subcontract execution Negotiate and execute the subcontract and onboarding requirements.
+h3: Subcontract execution
+p: Negotiate and execute the subcontract and onboarding requirements.
+li: Step 4 Performance Deliver against the scope with regular reporting to the prime.
+h3: Performance
+p: Deliver against the scope with regular reporting to the prime.
+h2: Start the conversation
+p: Share what you can at this stage. Please do not send proprietary or source-selection information until an NDA is in place.
+h3: Other ways to partner
+li: Teaming Opportunities
+li: Strategic Partnerships
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Prime contract / task order
+label: Labor categories needed
+label: Anticipated start
+label: Scope summary *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Submit subcontracting inquiry Sending
+
+===== /partner-with-us/strategic-partnerships
+TITLE: Strategic Partnerships | Cyfendry
+META: Longer-term relationships with firms whose capabilities complement ours.
+li: Home /
+li: Partner With Us /
+li: Strategic Partnerships
+h1: Strategic Partnerships
+p: Longer-term relationships with firms whose capabilities complement ours.
+p: Strong teams are usually built over several pursuits. Cyfendry looks for long-term relationships with firms whose capabilities complement ours, so that together we can take on broader requirements than either could alone.
+p: These relationships may include recurring teaming on agency portfolios or joint capability development. Any formal program participation is pursued in accordance with the applicable program rules.
+h2: What we look for
+li: Complementary rather than overlapping capabilities
+li: Shared target customers or vehicles
+li: Compatible quality and compliance standards
+li: Interest in a multi-opportunity relationship
+h2: What Cyfendry brings
+h3: Complementary capabilities
+p: Security, risk, AI governance and program support that extend a partner's offering.
+h3: Long-term commitment
+p: Investment in understanding partner customers, processes and quality standards.
+h2: Process
+li: Step 1 Introductory conversation Discuss capabilities, target markets and goals.
+h3: Introductory conversation
+p: Discuss capabilities, target markets and goals.
+li: Step 2 Opportunity mapping Identify specific opportunities and vehicles of mutual interest.
+h3: Opportunity mapping
+p: Identify specific opportunities and vehicles of mutual interest.
+li: Step 3 Formalize Agree the structure of the relationship and any program applications.
+h3: Formalize
+p: Agree the structure of the relationship and any program applications.
+h2: Start the conversation
+p: Share what you can at this stage. Please do not send proprietary or source-selection information until an NDA is in place.
+h3: Other ways to partner
+li: Teaming Opportunities
+li: Subcontracting
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Company website
+label: Your capabilities and areas of mutual interest *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Start a conversation Sending
+
+===== /insights
+TITLE: Insights | Cyfendry
+META: Perspectives from Cyfendry on cybersecurity, risk management, AI governance and technology modernization.
+li: Home /
+li: Insights
+h1: Insights
+p: Practical perspectives on security, risk, AI governance and modernization from the Cyfendry team.
+li: CYBERSECURITY & ASSURANCE December 3, 2026 · 6 min read Preparing a system for RMF assessment: what program offices can do early Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.
+span: CYBERSECURITY & ASSURANCE
+p: December 3, 2026 · 6 min read
+h2: Preparing a system for RMF assessment: what program offices can do early
+p: Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.
+li: AI & DATA December 3, 2026 · 7 min read Applying the NIST AI Risk Management Framework to government AI use cases The AI RMF gives agencies a common structure: Govern, Map, Measure, Manage. This is how to turn it into an operating process.
+span: AI & DATA
+p: December 3, 2026 · 7 min read
+h2: Applying the NIST AI Risk Management Framework to government AI use cases
+p: The AI RMF gives agencies a common structure: Govern, Map, Measure, Manage. This is how to turn it into an operating process.
+
+===== /insights/preparing-for-rmf-assessment
+TITLE: Preparing a system for RMF assessment: what program offices can do early | Cyfendry
+META: Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.
+li: Home /
+li: Insights /
+li: Cybersecurity & Assurance
+p: CYBERSECURITY & ASSURANCE
+h1: Preparing a system for RMF assessment: what program offices can do early
+p: Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.
+p: Cyfendry · December 3, 2026 · 6 min read
+p: The Risk Management Framework described in NIST SP 800-37 Revision 2 has seven steps: Prepare, Categorize, Select, Implement, Assess, Authorize and Monitor. Program offices tend to focus on the assessment itself, but the outcome of that step is largely determined by the quality of the work done in the four steps before it.
+p: The following practices are drawn from the RMF guidance and from common causes of assessment delays. None of them require new tools; they require deliberate attention early in the system lifecycle.
+h2: 1. Settle the authorization boundary first
+p: Unclear boundaries are one of the most common sources of rework. Before documenting controls, confirm which components, interconnections and external services are inside the boundary, and which are inherited from common control providers or cloud service offerings. Record the rationale so it can be explained to the assessor and the authorizing official.
+h2: 2. Make categorization a documented decision
+p: Security categorization under FIPS 199, informed by NIST SP 800-60, drives the control baseline and therefore the scope of the assessment. Document the information types, the impact levels assigned and who approved them. An under- or over-categorized system creates either unacceptable risk or unnecessary cost.
+h2: 3. Write implementation statements an assessor can test
+p: A system security plan should describe how each control is implemented in this system (by whom, with what mechanism and at what frequency) and point to the evidence. Statements that restate the control language give the assessor nothing to test and usually result in findings.
+li: Name the responsible role, not just the organization.
+li: Reference the specific configuration, procedure or tool.
+li: Identify the artifact that proves the control operates.
+li: Mark inherited and hybrid controls explicitly.
+h2: 4. Run an internal readiness review
+p: Before the formal assessment, test a sample of high-risk controls using the NIST SP 800-53A assessment procedures: examine, interview and test. Treat gaps as candidate POA&M items with realistic milestones. Assessors and authorizing officials generally respond better to known, managed weaknesses than to surprises.
+h2: 5. Plan continuous monitoring before authorization
+p: Authorization is not the finish line. Define which controls will be monitored, how often and by whom, and how results will reach the authorizing official. A credible monitoring strategy supports ongoing authorization and reduces the effort of the next cycle.
+h2: The takeaway
+p: Assessment readiness is a product of clear boundaries, deliberate categorization, testable documentation and honest self-assessment. Program offices that invest in these early steps spend less time in remediation loops and give authorizing officials what they need to make a risk-based decision.
+p: This article is general information, not legal or contractual advice. Refer to the cited publications and your contracting officer for requirements that apply to a specific acquisition.
+h2: More insights
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /insights/applying-nist-ai-rmf-in-government
+TITLE: Applying the NIST AI Risk Management Framework to government AI use cases | Cyfendry
+META: The AI RMF gives agencies a common structure: Govern, Map, Measure, Manage. This is how to turn it into an operating process.
+li: Home /
+li: Insights /
+li: AI & Data
+p: AI & DATA
+h1: Applying the NIST AI Risk Management Framework to government AI use cases
+p: The AI RMF gives agencies a common structure: Govern, Map, Measure, Manage. This is how to turn it into an operating process.
+p: Cyfendry · December 3, 2026 · 7 min read
+p: NIST released the AI Risk Management Framework (AI RMF 1.0) in January 2023 and a companion Generative AI Profile, NIST AI 600-1, in July 2024. The framework is voluntary, but it has become the common reference point for public-sector AI governance because it is technology-neutral and organized around functions that map naturally onto existing risk programs.
+p: The challenge for most organizations is not understanding the framework, but turning it into a repeatable process that program staff can follow. The four functions provide a useful structure for doing so.
+h2: Govern: establish accountability
+p: Governance is the cross-cutting function. It covers policies, roles, decision rights and the culture of risk management. In practice that means a charter for an AI governance body, a policy defining what requires review, named officials who can approve or condition use, and a process for exceptions.
+h2: Map: understand the use case in context
+p: Mapping establishes what the system is intended to do, who it affects, what data it uses and what could go wrong. A structured intake form completed for every proposed use case, and an inventory that aggregates them, is the most practical way to perform this function at scale.
+li: Intended purpose and decision supported
+li: Affected individuals and communities
+li: Data sources, sensitivity and provenance
+li: Whether outputs influence rights, benefits or safety
+li: Vendor, model and hosting arrangements
+h2: Measure: assess with evidence
+p: Measurement applies qualitative and quantitative methods to the risks identified during mapping: accuracy and reliability, bias and fairness, privacy, security and explainability. The depth of measurement should be proportionate to impact. A drafting assistant used for internal correspondence warrants a lighter review than a model that informs eligibility decisions.
+h2: Manage: decide, mitigate and monitor
+p: Managing risk means making and documenting decisions (approve, approve with conditions, or decline) and then monitoring performance after deployment. Conditions might include human review of outputs, restricted data, user training or periodic re-testing. Incidents and changes in vendor models should trigger re-review.
+h2: Aligning with federal policy
+p: Federal AI policy, including OMB memoranda on agency AI use and acquisition, has been revised more than once and will continue to evolve. A governance process built on the AI RMF functions is resilient to those changes: the specific thresholds and reporting obligations may change, while the underlying need to inventory, assess, decide and monitor remains.
+h2: The takeaway
+p: Agencies that operationalize the AI RMF as a lightweight, proportionate process of intake, inventory, tiered review and documented decisions can adopt AI with confidence and answer oversight questions with evidence rather than assurances.
+p: This article is general information, not legal or contractual advice. Refer to the cited publications and your contracting officer for requirements that apply to a specific acquisition.
+h2: More insights
+h2: Tell us what needs to hold up.
+p: Share the system, deadline or review you are preparing for. We aim to reply within two business days.
+a[cta]: Talk to us
+
+===== /careers
+TITLE: Careers | Cyfendry
+META: Careers at Cyfendry: cybersecurity, risk and compliance, IT, AI governance and program management roles supporting commercial and public-sector clients.
+li: Home /
+li: Careers
+h1: Do work that holds up to scrutiny
+p: Cyfendry brings together practitioners in security, governance, AI and technology who take pride in rigorous, standards-based work for commercial and public-sector clients. Join our talent network to be considered for current and upcoming roles.
+h2: How we hire
+p: We hire for specific client needs. Some roles depend on upcoming projects or contracts, so we often speak with candidates before a role is posted. Joining the talent network puts you in that conversation.
+h3: Disciplines we recruit
+li: Cybersecurity, RMF and security control assessment
+li: Governance, risk and compliance
+li: IT program and project management
+li: Cloud governance and IT controls
+li: AI governance and data governance
+li: Technical writing, policy and process improvement
+h3: What we look for
+li: Relevant professional credentials and verifiable experience
+li: Ability to meet contract requirements, including any clearance or suitability requirements
+li: Clear written communication
+li: Commitment to accuracy and accountability
+p: Cyfendry is an equal opportunity employer. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other protected characteristic.
+h2: Join our talent network
+p: There are no open positions posted at this time. Submissions are kept on file for upcoming requirements.
+label: Leave blank
+label: Full name *
+label: Email *
+label: Phone
+label: LinkedIn or résumé link
+label: Primary area *
+label: Active clearance (if any)
+label: Credentials and experience summary *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Join talent network Sending
+
+===== /contact
+TITLE: Contact | Cyfendry
+META: Contact Cyfendry about cybersecurity, governance, AI and technology modernization for commercial and public-sector organizations.
+li: Home /
+li: Contact
+h1: How can we help?
+p: Tell us what you are working on, and the right person at Cyfendry will be in touch. We aim to respond within two business days.
+h2: Find the right team
+li: Public sector procurement → RFIs, sources-sought notices, solicitations and vendor documentation.
+li: Teaming and partnerships → Prime contractors and complementary firms pursuing a requirement together.
+li: Cyfendry Academy → AI agents, AI governance, certification preparation and corporate training.
+li: Careers → Join our talent network for current and upcoming roles.
+h2: Send an inquiry
+label: Leave blank
+label: Full name *
+label: Title / role
+label: Organization *
+label: Email *
+label: Phone
+label: Inquiry type *
+label: How can we help? *
+p: Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our privacy policy.
+button[cta]: Send inquiry Sending
+
+===== /privacy-policy
+TITLE: Privacy Policy | Cyfendry
+META: How Cyfendry collects, uses and protects information submitted through this website.
+li: Home /
+li: Privacy Policy
+h1: Privacy Policy
+p: Last updated December 5, 2026
+p: This policy explains how Cyfendry (“we”) handles information collected through this website. It does not govern information we handle on behalf of customers under contract, which is subject to the applicable contract terms.
+h2: Information we collect
+li: Information you provide. When you submit a form, we collect the details you enter, such as your name, organization, title, email address, phone number and message.
+li: Technical information. Our hosting provider may process standard request data such as IP address, browser type and pages requested to deliver and secure the site.
+p: Please do not submit classified information, Controlled Unclassified Information (CUI), source-selection information or other sensitive data through this website.
+h2: Cookies and analytics
+p: This website does not use analytics, advertising or tracking cookies, and it does not load third-party tracking scripts. If that changes, we will ask for your consent first and update this policy.
+h2: How we use information
+li: To respond to your inquiry and communicate about potential business
+li: To evaluate teaming, subcontracting and employment interest
+li: To operate, secure and improve the website
+li: To comply with legal obligations
+p: We do not sell personal information, and we do not use form submissions for unrelated marketing.
+h2: Sharing
+p: We share information only with service providers that help us operate the website and handle inquiries (for example, hosting and email delivery), with teaming partners where you have asked us to, or where required by law.
+h2: Retention and security
+p: We keep inquiry information only as long as needed for the purpose it was provided or as required by law, and we protect it with reasonable administrative and technical safeguards.
+h2: Your choices
+p: You may ask us to access, correct or delete information you have submitted by contacting us.
+h2: Changes
+p: We may update this policy and will post the revised version on this page with a new date.
+
+===== /accessibility
+TITLE: Accessibility Statement | Cyfendry
+META: Cyfendry's commitment to digital accessibility and WCAG 2.2 AA conformance.
+li: Home /
+li: Accessibility
+h1: Accessibility statement
+p: Cyfendry is committed to making this website usable by everyone, including people who use assistive technology.
+h2: Our standard
+p: We design and build this website to conform with the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA, the standard that also underpins Section 508 expectations for federal information and communication technology.
+h2: Measures we take
+li: Semantic HTML structure with logical heading order and landmarks
+li: A skip link and full keyboard operability for navigation and forms
+li: Visible focus indicators
+li: Color contrast that meets or exceeds AA ratios for text
+li: Labelled form fields with clear error messages
+li: Respect for reduced-motion preferences
+li: Data presented in tables with proper headers
+h2: Known limitations
+p: We are not aware of any accessibility barriers on this website. If you find one, please tell us using the details below.
+h2: Feedback
+p: If you encounter a barrier on this website, please contact us. Describe the page and the problem, and we will respond and provide the information in an accessible format.

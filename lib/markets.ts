@@ -22,14 +22,14 @@ export const markets: Market[] = [
     sector: "commercial",
     summary: "Growing companies and established enterprises adopting new technology under rising security, compliance and AI expectations.",
     intro: [
-      "Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and proportionate to their size, without building a large internal function first.",
+      "Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and sized to the business.",
       "Cyfendry works with leadership, security and technology teams to put the right governance and controls in place, prepare for audits and customer reviews, and adopt AI with oversight they can stand behind.",
     ],
     priorities: [
       { title: "Customer and investor due diligence", detail: "Answering security questionnaires and reviews with evidence, not assurances." },
       { title: "Audit and certification readiness", detail: "Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks." },
       { title: "Responsible AI adoption", detail: "Using AI assistants, agents and automation with clear policy, oversight and security." },
-      { title: "Senior expertise without a full-time hire", detail: "Fractional GRC and AI governance leadership while the internal team grows." },
+      { title: "Fractional leadership", detail: "A part-time GRC or AI governance lead while the internal team is built." },
     ],
     howWeHelp: [
       { capability: "Governance, Risk & Compliance", detail: "GRC program design, compliance readiness and fractional GRC leadership." },
@@ -60,7 +60,7 @@ export const markets: Market[] = [
       { capability: "Technology & Modernization", detail: "Cloud governance, IT controls and program support for modernization efforts." },
       { capability: "Mission Support", detail: "Program management, policy development and process improvement." },
     ],
-    considerations: ["Small business set-aside and subcontracting goals", "Section 508 accessibility requirements", "Privacy Act and PIA obligations", "Agency-specific security overlays"],
+    considerations: ["FISMA and OMB reporting requirements", "Section 508 accessibility requirements", "Privacy Act and PIA obligations", "Agency-specific security overlays"],
   },
   {
     slug: "defense-national-security",
@@ -91,7 +91,7 @@ export const markets: Market[] = [
     summary: "State agencies, counties, municipalities and public authorities.",
     intro: [
       "State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.",
-      "Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance — including in Texas, where Cyfendry is headquartered.",
+      "Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance, including in Texas, where Cyfendry is headquartered.",
     ],
     priorities: [
       { title: "Security program maturity", detail: "Building a documented, measurable security program with limited staff." },
@@ -112,7 +112,7 @@ export const markets: Market[] = [
     sector: "partners",
     summary: "Prime contractors seeking specialist partners in security, governance and AI.",
     intro: [
-      "Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry is structured to be that partner: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
+      "Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry works that way: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
       "We pursue teaming arrangements where our capabilities fit the requirement, and we are candid when they do not.",
     ],
     priorities: [
@@ -126,7 +126,7 @@ export const markets: Market[] = [
       { capability: "Subcontract performance", detail: "Delivery of scoped workstreams under the prime's program management." },
       { capability: "Specialized surge support", detail: "Focused support on compliance, assessment and governance tasks." },
     ],
-    considerations: ["FAR 52.219-14 limitations on subcontracting", "Flow-down of FAR/DFARS clauses", "Teaming agreements and NDAs", "Small business subcontracting plan reporting (eSRS)"],
+    considerations: ["FAR 52.219-14 limitations on subcontracting", "Flow-down of FAR/DFARS clauses", "Teaming agreements and NDAs", "Key personnel and resume requirements"],
   },
 ];
 

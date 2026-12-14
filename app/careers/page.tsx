@@ -18,7 +18,7 @@ export default function CareersPage() {
           <div className="lg:col-span-5">
             <h2 className="type-h2 font-semibold">How we hire</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">
-              Many of our positions are tied to specific contracts and proposals. When we pursue a requirement, we identify qualified candidates for its labor categories — often before the award. Joining our talent network ensures you are considered when a matching role arises.
+              We hire for specific client needs. Some roles depend on upcoming projects or contracts, so we often speak with candidates before a role is posted. Joining the talent network puts you in that conversation.
             </p>
             <h3 className="subhead mb-4 mt-10">Disciplines we recruit</h3>
             <CheckList items={["Cybersecurity, RMF and security control assessment", "Governance, risk and compliance", "IT program and project management", "Cloud governance and IT controls", "AI governance and data governance", "Technical writing, policy and process improvement"]} />

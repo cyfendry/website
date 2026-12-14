@@ -7,7 +7,7 @@ import { procurementEmail } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Partner With Us",
-  description: "Teaming, subcontracting and strategic partnership opportunities with Cyfendry for government cybersecurity, IT, AI governance and mission support requirements.",
+  description: "Teaming, subcontracting and strategic partnerships with Cyfendry in cybersecurity, governance, AI and mission support.",
   alternates: { canonical: "/partner-with-us" },
 };
 

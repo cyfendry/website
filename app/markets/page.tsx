@@ -14,7 +14,7 @@ export default function MarketsPage() {
     <>
       <PageHero
         title="Who we serve"
-        intro="Commercial organizations and government share the same obligations: security, accountability and responsible use of technology. Each market has its own requirements, and our support is shaped accordingly."
+        intro="Commercial companies and government agencies answer to different rules, but they bring us similar questions: is this system secure, who owns the risk, and can we show it? We shape the work to the requirements each market carries."
         crumbs={[{ label: "Who We Serve" }]}
       />
       <section className="py-20">

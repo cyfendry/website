@@ -23,7 +23,7 @@ export default function AcademyPage() {
       <Photo src="/images/training-room.jpg" alt="A training session in a classroom" position="50% 55%" />
       <section className="bg-chalk py-20 lg:py-28">
         <div className="container-site grid gap-12 lg:grid-cols-12">
-          <p className="type-h2 font-display font-semibold text-carbon lg:col-span-5">Technology only moves as fast as the people who use it.</p>
+          <p className="type-h2 font-display font-semibold text-carbon lg:col-span-5">Training built from client work.</p>
           <div className="space-y-5 text-lg leading-relaxed text-graphite-600 lg:col-span-6 lg:col-start-7">
             <p>
               Cyfendry Academy is the education practice of Cyfendry. It draws on the same expertise as our advisory work in cybersecurity, governance and AI, and turns it into training teams can apply on the job.
@@ -53,7 +53,7 @@ export default function AcademyPage() {
           </p>
         </div>
       </section>
-      <CtaBand title="Build capability that lasts." body="Tell us about your team and what it needs to learn. We aim to respond within two business days." primary={{ label: "Ask about training", href: "/contact" }} />
+      <CtaBand title="Plan training for your team." body="Tell us who needs training and what they need to do afterward. We aim to reply within two business days." primary={{ label: "Ask about training", href: "/contact" }} />
     </>
   );
 }

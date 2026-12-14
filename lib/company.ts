@@ -17,7 +17,7 @@ export const company = {
   // Registered legal name. Shown only in government identifier fields so buyers can match SAM.gov.
   legalName: "Cyfendry Group LLC",
   tagline: "Progress without compromise.",
-  positioning: "Technology, Security & Intelligence",
+  positioning: "Cybersecurity, Governance, AI & Modernization",
   // Used on the government capability statement.
   publicSectorPositioning: "Cybersecurity, Governance, AI & Mission Support",
   stateOfOrganization: "Texas",
@@ -160,7 +160,8 @@ export const leadership: Leader[] = [
  */
 export const teamCredentials = {
   published: true,
-  items: ["CISSP", "CISM", "CISA", "CDPSE", "AIGP", "CGRC", "PMP"],
+  // Verified: Mary Ajayi holds CISM, CISA and CDPSE. Add others only once confirmed.
+  items: ["CISM", "CISA", "CDPSE"],
   note: "Professional credentials held by individual members of the Cyfendry team. They are personal credentials, not company certifications.",
 };
 

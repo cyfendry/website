@@ -25,7 +25,7 @@ export default async function CapabilityPage({ params }: Props) {
   return (
     <>
       <PageHero title={c.name} intro={c.summary} crumbs={[{ label: "What We Do", href: "/capabilities" }, { label: c.name }]}>
-        <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">Connect with us <Arrow /></Link>
+        <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">Talk to us <Arrow /></Link>
       </PageHero>
 
       <section className="bg-chalk py-20 lg:py-28">

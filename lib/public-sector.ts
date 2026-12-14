@@ -27,9 +27,9 @@ export const missionSupport: MissionSupport =
   name: "Mission Support",
   short: "Mission Support",
   summary:
-    "Program management, process, documentation and workforce support that helps government offices execute their mission with discipline.",
+    "Program management, process improvement, documentation and training that help public-sector programs run to plan.",
   intro: [
-    "Mission programs depend on steady execution: plans that are followed, processes that are documented, staff who are trained for the work in front of them. Cyfendry provides professional support that strengthens the program office and the teams it relies on.",
+    "Public-sector programs depend on steady execution: plans that are followed, processes that are written down and staff trained for the work in front of them. Cyfendry supports the program office and the teams it relies on.",
     "Where a contract calls for training, we deliver it as contract-specific professional development tied to the customer's systems, policies and roles.",
   ],
   services: [

@@ -6,7 +6,7 @@ import { publishedLeaders, teamCredentials } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Leadership",
-  description: "Cyfendry leadership, delivery accountability and how individual professional credentials are presented.",
+  description: "Who leads Cyfendry, how leadership stays involved in client work, and the professional credentials our team holds.",
   alternates: { canonical: "/about/leadership" },
 };
 
@@ -14,7 +14,7 @@ export default function LeadershipPage() {
   const leaders = publishedLeaders();
   return (
     <>
-      <PageHero title="Leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement — from the accuracy of a proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
+      <PageHero title="Leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement, from the accuracy of the proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
 
       {leaders.length > 0 && (
         <section className="bg-carbon pb-20 lg:pb-28">
@@ -56,17 +56,17 @@ export default function LeadershipPage() {
                   "A named engagement lead with authority to resolve issues",
                   "Leadership review of proposals for accuracy of capability and staffing claims",
                   "Quality review of deliverables before submission to the customer",
-                  "Key personnel commitments honored as proposed, with substitutions only on approval",
-                  "Direct access to company leadership for contracting officers and prime program managers",
+                  "Named team members stay on the engagement unless you approve a change",
+                  "Direct access to company leadership throughout the engagement",
                 ]}
               />
             </div>
           </div>
           <div className="lg:col-span-5 lg:col-start-8">
             <div className="bg-white p-7 ring-1 ring-carbon/10">
-              <h2 className="subhead mb-3">Individual credentials vs. company certifications</h2>
+              <h2 className="subhead mb-3">Professional credentials</h2>
               <p className="leading-relaxed text-graphite-600">
-                Professional credentials such as CISSP or PMP are earned by individuals, not companies. Cyfendry presents them as the qualifications of the people who hold them and never as certifications of the firm. Company-level designations are listed separately on our contracting pages, and only when verified.
+                Credentials such as CISM and CISA belong to the people who earn them. We list them as individual qualifications, never as certifications of the firm.
               </p>
               {teamCredentials.published && (
                 <>
@@ -82,7 +82,7 @@ export default function LeadershipPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Request leadership and key personnel information." body="Resumes and qualifications for proposed key personnel are provided in response to specific requirements." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
+      <CtaBand title="Ask who would lead your engagement." body="We share the proposed team and their qualifications when we scope the work." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
     </>
   );
 }

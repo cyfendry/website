@@ -10,10 +10,10 @@ import { insights } from "@/lib/insights";
 export const metadata = { alternates: { canonical: "/" } };
 
 const pillars = [
-  { word: "Innovation", line: "New technology, adopted with intent." },
-  { word: "Governance", line: "Decisions that can be explained and defended." },
-  { word: "Resilience", line: "Security that holds when it is tested." },
-  { word: "Transformation", line: "Change that lasts beyond the project." },
+  { word: "Evidence", line: "Findings tied to controls, owners and artifacts." },
+  { word: "Proportion", line: "Oversight scaled to the risk of each system." },
+  { word: "One program", line: "Security, governance and AI planned together." },
+  { word: "Handover", line: "Documented processes your team can run." },
 ];
 
 const formatDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
@@ -32,16 +32,16 @@ export default function HomePage() {
           aria-hidden="true"
         />
         <div className="container-site pb-20 pt-40 sm:pb-24 lg:pb-32">
-          <h1 className="type-hero max-w-[11ch] font-semibold text-white">Progress without compromise.</h1>
+          <h1 className="type-hero max-w-[11ch] font-semibold text-white">Technology decisions that hold up.</h1>
           <p className="mt-8 max-w-[46ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">
-            We bring together technology, security and intelligence to help organizations navigate complexity, embrace change and build what comes next.
+            Cyfendry secures, governs and modernizes the systems organizations run on, including AI. Our work is built for the people who will check it: customers, auditors, regulators and boards.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/capabilities" className="btn bg-teal text-carbon hover:bg-teal-400">
-              Explore what we do <Arrow />
+              See what we do <Arrow />
             </Link>
             <Link href="/contact" className="btn-outline-light">
-              Connect with us
+              Talk to us
             </Link>
           </div>
         </div>
@@ -51,13 +51,13 @@ export default function HomePage() {
       <section className="bg-chalk py-24 lg:py-36">
         <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
-            <h2 className="type-display max-w-[14ch] font-semibold">The future demands more than technology.</h2>
+            <h2 className="type-display max-w-[14ch] font-semibold">Most technology risk is decided early.</h2>
             <div className="mt-10 max-w-[56ch] space-y-5 text-lg leading-relaxed text-graphite-600">
               <p>
-                New technology creates value only when it can be trusted. Innovation without governance invites risk. Security without a plan for change slows the business down. Transformation that ignores resilience does not last.
+                Expensive problems rarely start in the audit. They start when a system goes live without a clear owner, when AI tools spread faster than the policy that covers them, or when security is added after the architecture is fixed.
               </p>
               <p>
-                Cyfendry works where these meet. We help leaders adopt new technology, govern it with evidence and protect what matters, as one discipline rather than four separate conversations.
+                Cyfendry works at those early decision points. We plan security, governance, AI and modernization together, so the controls exist before anyone asks for the evidence.
               </p>
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function HomePage() {
         <div className="container-site flex flex-col justify-between gap-6 pb-6 pt-24 md:flex-row md:items-end lg:pt-32">
           <h2 id="what-we-do" className="type-display max-w-[12ch] font-semibold">What we do</h2>
           <p className="max-w-[44ch] text-lg leading-relaxed text-graphite-600">
-            Four capabilities, delivered by one team, for commercial and public-sector organizations.
+            Four practices run by one team, so the security, governance and AI work on a system is planned together.
           </p>
         </div>
         {caps.map((c, i) => {
@@ -147,20 +147,20 @@ export default function HomePage() {
             <Link href="/markets/commercial-enterprise" className="group bg-carbon pb-10 pt-8 md:pr-12">
               <h3 className="type-h2 font-semibold text-white transition-colors group-hover:text-teal-400">Commercial</h3>
               <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-graphite-300">
-                Growing companies and enterprises facing customer due diligence, audits and the pressure to adopt AI responsibly. We bring governance, security and AI expertise without the overhead of a large firm.
+                Companies facing harder questions from customers, investors and regulators about security, data and AI. We prepare them for SOC 2 and ISO audits, help them answer due diligence with evidence and put AI policy in place before adoption spreads.
               </p>
               <span className="link-arrow-dark mt-8 text-base">Commercial &amp; Enterprise <Arrow /></span>
             </Link>
             <Link href="/public-sector" className="group bg-carbon pb-10 pt-8 md:pl-12">
               <h3 className="type-h2 font-semibold text-white transition-colors group-hover:text-teal-400">Public Sector</h3>
               <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-graphite-300">
-                Federal, state and local agencies, directly and through prime contractors. Cybersecurity, governance, AI and mission support for agencies and the primes that serve them.
+                Federal, state and local agencies and the prime contractors that support them. We work on authorization, AI governance, modernization oversight and program support, directly or as part of a prime-led team.
               </p>
               <span className="link-arrow-dark mt-8 text-base">Public Sector <Arrow /></span>
             </Link>
           </div>
           <p className="mt-12 text-graphite-300">
-            Prime contractor or technology partner?{" "}
+            Working with a prime contractor or technology partner?{" "}
             <Link href="/markets/prime-contractors" className="font-semibold text-white underline decoration-teal-400 underline-offset-4 hover:text-teal-400">
               Explore teaming and partnerships
             </Link>
@@ -206,7 +206,7 @@ export default function HomePage() {
           <div className="lg:col-span-5 lg:col-start-8">
             <h2 id="academy" className="type-h2 font-semibold">Cyfendry Academy</h2>
             <p className="mt-6 text-lg leading-relaxed text-graphite-600">
-              Technology only moves as fast as the people who use it. Cyfendry Academy is our workforce development practice: training on AI agents and AI governance, certification preparation and corporate training for teams adopting new technology and the governance that comes with it.
+              Our training practice teaches teams to build and supervise AI agents, run AI governance, prepare for CISSP, CISM, CISA and CDPSE, and work within their own policies and systems. Courses draw on the same frameworks we use in client work.
             </p>
             <Link href="/academy" className="link-arrow mt-7 text-base">About Cyfendry Academy <Arrow /></Link>
           </div>
@@ -219,14 +219,14 @@ export default function HomePage() {
         <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.95)_20%,transparent_80%)]" aria-hidden="true" />
         <div className="container-site">
           <h2 className="type-display max-w-[14ch] font-semibold text-white">
-            Build what comes next. <span className="text-teal-400">With confidence.</span>
+            Tell us what needs to <span className="text-teal-400">hold up.</span>
           </h2>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
-              Connect with us <Arrow />
+              Talk to us <Arrow />
             </Link>
             <Link href="/capabilities" className="btn-outline-light">
-              Explore what we do
+              See what we do
             </Link>
           </div>
         </div>

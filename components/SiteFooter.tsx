@@ -74,7 +74,7 @@ export default function SiteFooter() {
             </p>
           </div>
           <Link href="/contact" className="link-arrow-dark self-start text-base lg:self-auto">
-            Connect with us
+            Talk to us
           </Link>
         </div>
 

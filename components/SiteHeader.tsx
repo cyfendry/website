@@ -214,7 +214,7 @@ export default function SiteHeader() {
             </ul>
             <div className="mt-auto grid gap-3 pt-10">
               <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
-                Connect with us
+                Talk to us
               </Link>
               <Link href="/public-sector" className="btn-outline-light">
                 Public Sector contracting

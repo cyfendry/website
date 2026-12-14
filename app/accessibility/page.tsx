@@ -23,6 +23,7 @@ export default function AccessibilityPage() {
             <li>Data presented in tables with proper headers</li>
           </ul>
           <h2>Known limitations</h2>
+          <p>We are not aware of any accessibility barriers on this website. If you find one, please tell us using the details below.</p>
           <h2>Feedback</h2>
           <p>If you encounter a barrier on this website, please <Link href="/contact" className="text-teal-700 underline">contact us</Link>. Describe the page and the problem, and we will respond and provide the information in an accessible format.</p>
         </div>

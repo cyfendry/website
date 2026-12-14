@@ -92,9 +92,9 @@ export function SectionHeading({
 }
 
 export function CtaBand({
-  title = "Build what comes next. With confidence.",
-  body = "Tell us what you are working on. We aim to respond within two business days.",
-  primary = { label: "Connect with us", href: "/contact" },
+  title = "Tell us what needs to hold up.",
+  body = "Share the system, deadline or review you are preparing for. We aim to reply within two business days.",
+  primary = { label: "Talk to us", href: "/contact" },
   secondary = null,
 }: {
   title?: string;

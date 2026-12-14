@@ -15,7 +15,7 @@ export default function CapabilitiesPage() {
     <>
       <PageHero
         title="What we do"
-        intro="Four capabilities at the intersection of technology, security and intelligence, delivered by one team for commercial and public-sector organizations."
+        intro="Cybersecurity, governance, AI and modernization, delivered by one team so the work on each system is planned together."
         crumbs={[{ label: "What We Do" }]}
       />
       <div className="relative aspect-[4/3] overflow-hidden bg-carbon sm:aspect-[16/9] lg:aspect-[21/9]">
@@ -51,9 +51,9 @@ export default function CapabilitiesPage() {
       </section>
       <section className="border-t border-carbon/10 py-16">
         <div className="container-site grid gap-8 lg:grid-cols-12 lg:items-center">
-          <SectionHeading className="lg:col-span-7" title="We publish what we deliver." intro="These descriptions reflect the work Cyfendry is prepared to perform. If a requirement falls outside them, we will tell you directly." />
+          <SectionHeading className="lg:col-span-7" title="If it isn't listed, we will tell you." intro="These are the services we deliver today. If your requirement falls outside them, we will say so at the start rather than stretch the scope to fit." />
           <div className="lg:col-span-4 lg:col-start-9">
-            <Link href="/public-sector" className="link-arrow">Public Sector contracting information <Arrow /></Link>
+            <Link href="/public-sector" className="link-arrow">Information for public-sector buyers <Arrow /></Link>
           </div>
         </div>
       </section>
