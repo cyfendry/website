@@ -30,7 +30,7 @@ export default function AboutPage() {
               So we work early. We help leaders decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.
             </p>
             <p>
-              We work with businesses and enterprises and with federal, state and local government, and we collaborate with partners whose expertise complements ours. Five integrated services, one team that knows how they connect.
+              We work with commercial organizations and with federal, state and local government, and we collaborate across technology, business and education. Five integrated services, one team that knows how they connect.
             </p>
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
@@ -38,7 +38,7 @@ export default function AboutPage() {
               {[
                 ["Headquarters", company.headquarters],
                 ["What we are", "A business and technology consulting company"],
-                ["Who we serve", "Businesses, enterprises and government"],
+                ["Who we serve", "Commercial and public sector"],
               ].map(([k, v]) => (
                 <div key={k} className="py-3.5">
                   <dt className="text-sm text-graphite-600">{k}</dt>
@@ -71,7 +71,7 @@ export default function AboutPage() {
           {[
             ["/about/leadership", "Leadership", "Who leads Cyfendry and how leadership stays involved in client work."],
             ["/about/purpose", "Our Purpose", "What we are working toward and the standards we hold ourselves to."],
-            ["/about/partnerships", "Partnerships", "How we collaborate with organizations whose expertise complements ours."],
+            ["/about/partnerships", "Partnerships", "Collaboration across technology, business and education."],
           ].map(([href, t, d]) => (
             <Link key={href} href={href} className="group border-t-2 border-carbon py-6 transition-colors hover:border-teal">
               <h2 className="text-xl font-medium transition-colors group-hover:text-teal-700">{t}</h2>

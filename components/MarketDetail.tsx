@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
+import Photo from "@/components/Photo";
 import type { Market } from "@/lib/markets";
 import { serviceHref, services } from "@/lib/services";
 
@@ -7,21 +8,24 @@ import { serviceHref, services } from "@/lib/services";
 export default function MarketDetail({ m }: { m: Market }) {
   const isCommercial = m.sector === "commercial";
   const linkFor = (name: string) => {
-    if (name === "Mission Support") return "/government/mission-support";
+    if (name === "Mission Support") return "/public-sector/mission-support";
     const s = services.find((s) => s.name === name || s.short === name);
     return s ? serviceHref(s) : null;
   };
   const crumbs =
     m.sector === "public"
-      ? [{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Government & Public Services", href: "/government" }, { label: m.name }]
+      ? [{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: m.name }]
       : [{ label: "Who We Serve", href: "/who-we-serve" }, { label: m.name }];
-  const cta = isCommercial
-    ? { label: "Talk to us", href: "/contact" }
-    : { label: "Contact our government team", href: "/government/procurement" };
+  const cta = { label: "Talk to us", href: "/contact" };
 
   return (
     <>
-      <PageHero title={m.name} intro={m.summary} crumbs={crumbs}>
+      <PageHero
+        title={m.name}
+        intro={m.summary}
+        crumbs={crumbs}
+        visual={<Photo src={m.image.src} alt={m.image.alt} position={m.image.position} className="aspect-[4/3]" sizes="(min-width: 1024px) 40vw, 100vw" />}
+      >
         <Link href={cta.href} className="btn-lum">{cta.label} <Arrow /></Link>
       </PageHero>
       <section className="py-16 lg:py-24">
@@ -31,7 +35,7 @@ export default function MarketDetail({ m }: { m: Market }) {
           </div>
           <aside className="lg:col-span-4 lg:col-start-9">
             <div className="border-t-2 border-carbon pt-6">
-              <h2 className="subhead mb-4">Requirements we account for</h2>
+              <h2 className="subhead mb-4">{isCommercial ? "What we plan around" : "Requirements we account for"}</h2>
               <CheckList items={m.considerations} />
             </div>
           </aside>

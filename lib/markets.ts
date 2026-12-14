@@ -11,31 +11,34 @@ export type Market = {
   priorities: { title: string; detail: string }[];
   howWeHelp: { capability: string; detail: string }[];
   considerations: string[];
+  /** Editorial photograph for the page, from /public/images. */
+  image: { src: string; alt: string; position?: string };
   /** Grouping for the "Who we serve" navigation. */
   sector: "commercial" | "public";
 };
 
 export const markets: Market[] = [
   {
-    slug: "businesses-enterprises",
-    name: "Businesses & Enterprises",
+    slug: "commercial",
+    name: "Commercial",
     sector: "commercial",
-    summary: "Growing companies and established enterprises putting AI and modern technology to work while customers, investors and regulators ask harder questions.",
+    image: { src: "/images/city-aerial.jpg", alt: "A city skyline seen from above", position: "50% 60%" },
+    summary: "Growing companies and established enterprises putting AI and modern technology to work.",
     intro: [
-      "Commercial organizations are being asked to move quickly on AI and modernization while answering more detailed questions about security, data and risk. Doing both at once is where most plans get stuck.",
-      "Cyfendry works with leadership, technology and security teams to choose where AI and automation will pay off, build them, and put the governance and controls in place that let the business keep moving.",
+      "Companies are moving quickly on AI and modernization, and the ones getting the most from it treat technology as a business decision first. The hard part is choosing where it pays off, then making it work without slowing everything else down.",
+      "Cyfendry works with leadership, technology and security teams to find where AI and automation will earn their keep, build them, and put the security and governance in place that let the business keep moving.",
     ],
     priorities: [
-      { title: "Customer and investor due diligence", detail: "Answering security questionnaires and reviews with evidence, not assurances." },
-      { title: "Audit and certification readiness", detail: "Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks." },
       { title: "AI that does real work", detail: "Agents and automation built around specific processes, with clear policy, oversight and security." },
-      { title: "Fractional leadership", detail: "A part-time GRC or AI governance lead while the internal team is built." },
+      { title: "Modern systems", detail: "Retiring the legacy systems and workarounds that slow teams down." },
+      { title: "Earning customer trust", detail: "Answering security reviews and questionnaires with evidence, not assurances." },
+      { title: "Certification readiness", detail: "Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks." },
     ],
     howWeHelp: [
-      { capability: "Governance, Risk & Compliance", detail: "GRC program design, compliance readiness and fractional GRC leadership." },
       { capability: "Artificial Intelligence & Data", detail: "AI readiness, governance program build, agents and automation, vendor AI risk." },
-      { capability: "Cybersecurity & Resilience", detail: "Security program and AI security assessments, third-party risk." },
       { capability: "Technology Consulting & Modernization", detail: "Cloud governance, process improvement and automation." },
+      { capability: "Cybersecurity & Resilience", detail: "Security program and AI security assessments, third-party risk." },
+      { capability: "Governance, Risk & Compliance", detail: "GRC program design, compliance readiness and fractional GRC leadership." },
       { capability: "Professional Education & Workforce Development", detail: "AI agent and AI governance training, certification preparation and corporate programs." },
     ],
     considerations: ["Customer contract security terms", "State privacy laws", "EU AI Act obligations where applicable", "Cyber insurance requirements"],
@@ -44,10 +47,11 @@ export const markets: Market[] = [
     slug: "federal-civilian",
     name: "Federal Civilian",
     sector: "public",
-    summary: "Cabinet-level departments, independent agencies and their program offices.",
+    image: { src: "/images/public-columns.jpg", alt: "Classical columns on a public building", position: "50% 40%" },
+    summary: "Technology, security and governance aligned with federal priorities.",
     intro: [
-      "Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and rising expectations for responsible AI. The work has to be useful to the program and hold up when the auditors arrive.",
-      "We bring AI, modernization, security and governance expertise to civilian programs, shaped to federal policy and the way oversight actually works.",
+      "Civilian agencies serve the public at enormous scale. Systems have to be modernized, AI adopted responsibly and information protected, all while the services people rely on keep running.",
+      "Cyfendry brings expertise in AI, modernization, cybersecurity, governance and workforce development to civilian programs, aligned with federal priorities.",
     ],
     priorities: [
       { title: "FISMA and authorization workload", detail: "Maintaining current authorizations across large system portfolios with limited federal staff." },
@@ -67,10 +71,11 @@ export const markets: Market[] = [
     slug: "defense-national-security",
     name: "Defense & National Security",
     sector: "public",
-    summary: "Defense components, national security organizations and the industrial base that supports them.",
+    image: { src: "/images/earth-night.jpg", alt: "The Earth at night seen from orbit, with city lights", position: "50% 50%" },
+    summary: "Unclassified cybersecurity, governance and compliance capabilities supporting mission requirements.",
     intro: [
-      "Defense and national security programs operate under demanding requirements for cybersecurity, supply chain integrity and controlled information. DoD RMF, CMMC and DFARS shape almost every decision, and AI-enabled capabilities add a new layer of assurance questions.",
-      "We help defense programs and companies across the defense industrial base meet those requirements with compliance, risk and governance work that stands up to assessment.",
+      "Defense and national security programs depend on secure systems, trusted supply chains and well-protected information. AI-enabled capabilities raise the stakes further.",
+      "Cyfendry brings unclassified cybersecurity, governance and compliance expertise to defense programs and to companies across the defense industrial base.",
     ],
     priorities: [
       { title: "CMMC and DFARS readiness", detail: "Protecting Controlled Unclassified Information to NIST SP 800-171 and preparing for CMMC assessment." },
@@ -89,13 +94,14 @@ export const markets: Market[] = [
     slug: "state-local-government",
     name: "State & Local Government",
     sector: "public",
-    summary: "State agencies, counties, municipalities and public authorities.",
+    image: { src: "/images/city-skyline.jpg", alt: "A city skyline at dusk", position: "50% 55%" },
+    summary: "Modern technology and stronger operations for the communities they serve.",
     intro: [
-      "State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.",
-      "We help state and local organizations build security programs, policy and technology governance sized to their teams and budgets, including here in Texas, where Cyfendry is headquartered.",
+      "State agencies, counties and cities deliver the services residents use every day, from permits to public safety. Modern technology can make those services faster and more reliable, as long as it is secure and well run.",
+      "Cyfendry helps state and local organizations modernize, secure and govern their technology, with programs sized to their teams, including here in Texas, where Cyfendry is headquartered.",
     ],
     priorities: [
-      { title: "Security program maturity", detail: "Building a documented, measurable security program with limited staff." },
+      { title: "Security program maturity", detail: "A documented, measurable security program the team can sustain." },
       { title: "Statutory compliance", detail: "Meeting state security, training and reporting requirements and federal grant conditions." },
       { title: "Vendor and cloud risk", detail: "Managing the security of hosted services and technology vendors." },
       { title: "AI policy", detail: "Setting acceptable-use and review policies as staff adopt AI tools." },
@@ -110,6 +116,6 @@ export const markets: Market[] = [
 ];
 
 export const publicMarkets = () => markets.filter((m) => m.sector === "public");
-/** Government markets live under Government & Public Services; businesses under Who We Serve. */
-export const marketHref = (m: Market) => (m.sector === "public" ? `/government/${m.slug}` : `/who-we-serve/${m.slug}`);
+/** Government markets live under Public Sector; commercial under Who We Serve. */
+export const marketHref = (m: Market) => (m.sector === "public" ? `/public-sector/${m.slug}` : `/who-we-serve/${m.slug}`);
 export const getMarket = (slug: string) => markets.find((m) => m.slug === slug);

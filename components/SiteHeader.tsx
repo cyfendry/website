@@ -139,7 +139,7 @@ export default function SiteHeader() {
                 <div className="col-span-4">
                   <p className="text-[1.75rem] font-medium leading-tight tracking-tight text-white">{openGroup.intro}</p>
                   <Link href={openGroup.href} className="link-arrow-dark mt-6">
-                    {openGroup.label === "About Us" ? "About Cyfendry" : `${openGroup.label} overview`}
+                    {openGroup.overview}
                     <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
                   </Link>
                 </div>

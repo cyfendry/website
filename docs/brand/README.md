@@ -120,6 +120,11 @@ Abstract graphics plus licensed stock, always shown in black and white (the `Pho
 | `public/images/architecture.jpg` | https://images.unsplash.com/photo-1486406146926-c627a92ad1ab |
 | `public/images/training-room.jpg` | https://images.unsplash.com/photo-1524178232363-1fb2b075b655 |
 | `public/images/team-working-session.jpg` | https://images.unsplash.com/photo-1521737604893-d14cc237f11d |
+| `public/images/public-columns.jpg` | https://images.unsplash.com/photo-1523292562811-8fa7962a78c8 |
+| `public/images/city-skyline.jpg` | https://images.unsplash.com/photo-1486325212027-8081e485255e |
+| `public/images/earth-night.jpg` | https://images.unsplash.com/photo-1451187580459-43490279c0fa |
+| `public/images/city-aerial.jpg` | https://images.unsplash.com/photo-1477959858617-67f85cf4f1df |
+| `public/images/collaboration.jpg` | https://images.unsplash.com/photo-1569098644584-210bcd375b59 |
 | `public/people/mary-ajayi.jpg` | Supplied by Cyfendry (leadership portrait) |
 
 LinkedIn, Instagram and templates extend from this system only after the identity is approved.

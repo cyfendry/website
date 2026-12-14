@@ -60,10 +60,11 @@ export const formTypes = {
     subject: "Partnership inquiry",
     submitLabel: "Start a conversation",
     fields: [
-      ...contactBase,
-      { name: "website", label: "Company website", type: "url", half: true },
-      { name: "partnershipType", label: "Kind of partnership", type: "select", required: true, half: true, options: ["Technology partnership", "Strategic collaboration", "Public sector partnership", "Not sure yet"] },
-      { name: "message", label: "What you bring, and what we might do together", type: "textarea", required: true },
+      { name: "name", label: "Name", required: true, half: true },
+      { name: "organization", label: "Company", required: true, half: true },
+      { name: "email", label: "Email", type: "email", required: true, half: true },
+      { name: "partnershipType", label: "Nature of inquiry", type: "select", required: true, half: true, options: ["Technology partnership", "Strategic collaboration", "Public sector partnership", "Something else"] },
+      { name: "message", label: "Message", type: "textarea", required: true },
     ] as FieldDef[],
   },
   capability: {

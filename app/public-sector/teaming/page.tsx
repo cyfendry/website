@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Teaming & Subcontracting",
   description:
     "Teaming and subcontracting with Cyfendry on government programs in AI and data, technology modernization, cybersecurity, governance and training.",
-  alternates: { canonical: "/government/teaming" },
+  alternates: { canonical: "/public-sector/teaming" },
 };
 
 const arrangements = [
@@ -40,7 +40,7 @@ export default function TeamingPage() {
         intro="Some programs need more than one company's expertise. We build teams around the requirement, leading where the work fits our services and joining others where our expertise makes their solution stronger."
         crumbs={[
           { label: "Who We Serve", href: "/who-we-serve" },
-          { label: "Government & Public Services", href: "/government" },
+          { label: "Public Sector", href: "/public-sector" },
           { label: "Teaming & Subcontracting" },
         ]}
       >
@@ -81,7 +81,7 @@ export default function TeamingPage() {
               </li>
             ))}
             <li className="border-t border-carbon/15">
-              <Link href="/government/mission-support" className="group flex items-start justify-between gap-6 py-6">
+              <Link href="/public-sector/mission-support" className="group flex items-start justify-between gap-6 py-6">
                 <span>
                   <span className="block text-xl font-medium text-carbon transition-colors group-hover:text-teal-700">Mission Support</span>
                   <span className="mt-2 block leading-relaxed text-graphite-600">{missionSupport.summary}</span>

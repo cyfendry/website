@@ -6,14 +6,14 @@ import { missionSupport as m } from "@/lib/public-sector";
 export const metadata: Metadata = {
   title: "Mission Support",
   description: m.summary,
-  alternates: { canonical: "/government/mission-support" },
+  alternates: { canonical: "/public-sector/mission-support" },
 };
 
 export default function MissionSupportPage() {
   return (
     <>
-      <PageHero title="Mission support" intro={m.summary} crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Government & Public Services", href: "/government" }, { label: "Mission Support" }]}>
-        <Link href="/government/procurement" className="btn-lum">Contact our government team <Arrow /></Link>
+      <PageHero title="Mission support" intro={m.summary} crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
+        <Link href="/public-sector/procurement" className="btn-lum">Send a procurement inquiry <Arrow /></Link>
       </PageHero>
       <section className="bg-chalk py-20 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12">
@@ -54,7 +54,7 @@ export default function MissionSupportPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Have a requirement?" body="Send a notice, an RFI or an early idea, and the right person on our government team will review it." primary={{ label: "Send a procurement inquiry", href: "/government/procurement" }} />
+      <CtaBand title="Have a requirement?" body="Send a notice, an RFI or an early idea and the right person will review it." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
     </>
   );
 }

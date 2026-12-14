@@ -1,37 +1,49 @@
 import { services, serviceHref } from "./services";
 
-export type NavItem = { label: string; href: string; description?: string };
-export type NavGroup = { label: string; href: string; intro: string; items: NavItem[] };
+export type NavItem = { label: string; href: string; description?: string; image?: string };
+export type NavGroup = { label: string; href: string; intro: string; overview: string; items: NavItem[] };
 export type NavLink = { label: string; href: string };
 
-/** Audiences. Procurement and teaming detail lives inside Government & Public Services. */
+/** Markets. Procurement and teaming detail lives inside Public Sector. */
 export const audiences: NavItem[] = [
-  { label: "Businesses & Enterprises", href: "/who-we-serve/businesses-enterprises", description: "Growing companies and established enterprises putting AI and modern technology to work while customers, investors and regulators ask harder questions." },
-  { label: "Government & Public Services", href: "/government", description: "Federal, state and local organizations modernizing, securing and governing technology in full public view." },
+  { label: "Commercial", href: "/who-we-serve/commercial", description: "Growing companies and established enterprises.", image: "/images/city-aerial.jpg" },
+  { label: "Public Sector", href: "/public-sector", description: "Federal, state and local government.", image: "/images/public-columns.jpg" },
 ];
+
+/** Short menu lines for each service; the full positioning lines live in lib/services. */
+const serviceMenuLines: Record<string, string> = {
+  "ai-data": "AI that does real work, and the data behind it.",
+  "technology-modernization": "Modern systems, cloud and delivery.",
+  "cybersecurity-resilience": "Security that keeps pace with the business.",
+  "governance-risk-compliance": "Governance your team can run.",
+  "professional-education": "Training for people and teams.",
+};
 
 export const navGroups: NavGroup[] = [
   {
     label: "Services",
     href: "/services",
-    intro: "Consulting, delivery and training across AI, technology, security and governance.",
-    items: services.map((s) => ({ label: s.name, href: serviceHref(s), description: s.line })),
+    intro: "Five integrated services, one connected team",
+    overview: "Explore our services",
+    items: services.map((s) => ({ label: s.name, href: serviceHref(s), description: serviceMenuLines[s.slug] })),
   },
   {
     label: "Who We Serve",
     href: "/who-we-serve",
-    intro: "Businesses, enterprises and the organizations that run public services.",
+    intro: "Expertise across business and government",
+    overview: "Explore our markets",
     items: audiences,
   },
   {
     label: "About Us",
     href: "/about",
-    intro: "Who we are, who leads the company and who we work alongside.",
+    intro: "Who we are and how we work",
+    overview: "About Cyfendry",
     items: [
-      { label: "Our Company", href: "/about", description: "What Cyfendry does and why." },
-      { label: "Leadership", href: "/about/leadership", description: "The people who lead the company." },
-      { label: "Our Purpose", href: "/about/purpose", description: "What we work toward and how we behave on the way." },
-      { label: "Partnerships", href: "/about/partnerships", description: "Collaboration with organizations whose expertise complements ours." },
+      { label: "Our Company", href: "/about", description: "What we do and why." },
+      { label: "Leadership", href: "/about/leadership", description: "The people who lead Cyfendry." },
+      { label: "Our Purpose", href: "/about/purpose", description: "What we work toward." },
+      { label: "Partnerships", href: "/about/partnerships", description: "Collaboration across technology, business and education." },
     ],
   },
 ];

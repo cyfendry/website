@@ -72,12 +72,32 @@ export function PageHero({
   intro,
   crumbs,
   children,
+  visual,
 }: {
   title: string;
   intro?: string;
   crumbs: Crumb[];
   children?: ReactNode;
+  /** Optional image or graphic shown beside the words on large screens and below them on small ones. */
+  visual?: ReactNode;
 }) {
+  if (visual) {
+    return (
+      <section className="on-dark relative isolate overflow-hidden bg-carbon">
+        <div className="container-site pt-10 lg:pt-14">
+          <Breadcrumbs items={crumbs} />
+        </div>
+        <div className="container-site grid gap-12 pb-16 pt-12 sm:pb-20 lg:grid-cols-12 lg:items-end lg:gap-10 lg:pb-24 lg:pt-16">
+          <div className="lg:col-span-7">
+            <h1 className="type-display max-w-[14ch] text-white"><Rich text={title} /></h1>
+            {intro && <p className="mt-7 max-w-[52ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">{intro}</p>}
+            {children && <div className="mt-9 flex flex-col gap-3 sm:flex-row">{children}</div>}
+          </div>
+          <div className="lg:col-span-5">{visual}</div>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="on-dark relative isolate overflow-hidden bg-carbon">
       <MeshFallback id="page-hero-mesh" className="pointer-events-none absolute inset-y-0 right-0 -z-10 h-full w-full opacity-40 sm:w-3/4" />

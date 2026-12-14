@@ -38,14 +38,14 @@ Left unchanged on purpose:
   - Governance, Risk & Compliance
   - Professional Education & Workforce Development
 - Who We Serve
-  - Businesses & Enterprises: /who-we-serve/businesses-enterprises
-  - Government & Public Services: /government
+  - Commercial: /who-we-serve/commercial
+  - Public Sector: /public-sector
     - Federal Civilian
     - Defense & National Security
     - State & Local Government
     - Mission Support
-    - Procurement Inquiries: /government/procurement
-    - Teaming & Subcontracting: /government/teaming (new)
+    - Procurement Inquiries: /public-sector/procurement
+    - Teaming & Subcontracting: /public-sector/teaming (new)
 - Insights
 - About Us
   - Our Company: /about
@@ -92,3 +92,24 @@ Older legacy redirects now point straight to the final URLs, so no visitor passe
 - No partner organization is named anywhere.
 - The Partnerships page describes how each kind of partnership works. It does not claim that any partnership already exists.
 - Add named partners only once an agreement exists and both sides approve.
+
+## Revision 2 (owner review)
+
+- Market labels are now Commercial (/who-we-serve/commercial) and Public Sector (/public-sector). Public Sector stays at the URL that is already live.
+- Mega-menu intros are one line each: "Five integrated services, one connected team", "Expertise across business and government" and "Who we are and how we work". Every item description is a short phrase. The overview links read "Explore our services", "Explore our markets" and "About Cyfendry".
+- Partnerships uses the owner's copy, "Good thinking travels further". It lists three areas of collaboration, unnumbered.
+  - No procedural detail and no principles block.
+  - The form asks only for name, company, email, nature of inquiry and message.
+  - No partner is named or implied.
+- Public Sector uses the owner's copy, "Better technology for the public good". The removed line about "more rules and more people watching" stays out.
+  - The page is organized around five objectives: modernization, responsible AI in public service, security, institutional performance and workforce capability.
+  - Federal, state and local, and defense are shown with photography. Defense is scoped to unclassified cybersecurity, governance and compliance.
+  - Procurement, capability briefings, and teaming and subcontracting sit in one "Public sector contracting" section at the end (/public-sector#contracting).
+  - Mission Support appears as a note for program offices, not as a sixth service.
+- "Our government team" was removed everywhere, because no dedicated team has been verified.
+- Public-sector service lines lead with outcomes, not framework acronyms.
+- Creative changes:
+  - Interior heroes can carry a photograph beside the headline.
+  - Who We Serve, the market pages, Partnerships and Public Sector now use black-and-white editorial photography (Unsplash licence, sources listed in docs/brand/README.md).
+  - The signature serif italic is used once per hero, on interior pages that carry an editorial statement.
+  - The Public Sector page closes on the contracting band instead of the standard CTA band.

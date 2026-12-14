@@ -111,7 +111,10 @@ export default function InquiryForm({ type, title }: { type: FormType; title?: s
       )}
       <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-[52ch] text-xs leading-relaxed text-graphite-600">
-          Please do not submit classified, CUI or other sensitive information through this form. We use your details only to respond, as described in our{" "}
+          {type === "procurement" || type === "teaming"
+            ? "Please do not submit classified, CUI or other sensitive information through this form. "
+            : "Please do not include confidential information. "}
+          We use your details only to respond, as described in our{" "}
           <Link href="/privacy-policy" className="underline underline-offset-2 transition-colors hover:text-carbon">privacy policy</Link>.
         </p>
         <button type="submit" disabled={status === "sending"} className="btn-carbon shrink-0">

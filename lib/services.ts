@@ -59,7 +59,7 @@ export const services: Service[] = [
       { name: "Fractional AI leadership", detail: "A part-time senior lead who owns the AI program while your team builds its own capability." },
     ],
     forCommercial: "Companies putting AI assistants, agents and automation to work, and preparing for ISO/IEC 42001 or EU AI Act obligations.",
-    forPublic: "Agencies building AI inventories, use-case reviews and governance aligned to federal AI policy.",
+    forPublic: "Putting AI to work on public services and operations, responsibly and in line with public-sector policy.",
     approach: [
       { title: "Start with the work", detail: "We pick processes where AI can carry real load, measured in time, cost or quality, before choosing any tool." },
       { title: "Build it in", detail: "Access controls, human review and audit trails are designed with the agent, not added after it ships." },
@@ -92,7 +92,7 @@ export const services: Service[] = [
       { name: "Systems integration support", detail: "Interface requirements, integration planning and coordination across vendors and system owners." },
     ],
     forCommercial: "Organizations moving to the cloud, consolidating systems or automating manual work.",
-    forPublic: "Program offices modernizing legacy systems under FedRAMP, Section 508 and agency architecture standards.",
+    forPublic: "Modernizing legacy systems so public services are more reliable, accessible and cost-effective.",
     approach: [
       { title: "Sequence before spend", detail: "We agree what moves first and why, so budget follows the plan rather than the loudest request." },
       { title: "Security as a requirement", detail: "Control requirements sit alongside functional ones and are tested with them." },
@@ -124,7 +124,7 @@ export const services: Service[] = [
       { name: "Continuous monitoring", detail: "Monitoring strategy, control cadences and reporting that keep assurance current between audits." },
     ],
     forCommercial: "Companies facing customer security reviews, preparing for SOC 2 or ISO/IEC 27001, or wanting an honest view of where they stand.",
-    forPublic: "Agencies and contractors working through the Risk Management Framework, FedRAMP, CMMC and continuous monitoring.",
+    forPublic: "Protecting the systems and information public services depend on, and keeping authorizations current.",
     approach: [
       { title: "Scope it properly", detail: "We confirm boundaries and inherited controls first, so effort goes where the risk is." },
       { title: "Evidence first", detail: "Findings point to specific controls and artifacts, written for assessors and executives alike." },
@@ -156,7 +156,7 @@ export const services: Service[] = [
       { name: "Fractional GRC leadership", detail: "Part-time senior leadership that owns the program and builds your internal capability." },
     ],
     forCommercial: "Growing companies facing their first audits, customer due diligence or board-level risk reporting.",
-    forPublic: "Agencies and contractors managing internal control, audit readiness and overlapping federal requirements.",
+    forPublic: "Strong internal control and clear accountability, so programs can show they are well run.",
     approach: [
       { title: "Collect evidence once", detail: "Controls are mapped to each framework you answer to, so overlapping requirements share the same evidence." },
       { title: "Proportionate by design", detail: "Control depth follows risk, so governance supports the business instead of slowing it." },
@@ -186,7 +186,7 @@ export const services: Service[] = [
       { name: "Program-specific training", detail: "Training designed for a specific program, system or regulatory requirement." },
     ],
     forCommercial: "Companies preparing teams to use and supervise AI, and professionals working toward security, audit and privacy certifications.",
-    forPublic: "Agencies and contractors that need program-specific training for government or contractor staff.",
+    forPublic: "Building workforce capability, from AI literacy to program-specific training.",
     approach: [
       { title: "Built from practice", detail: "Course content comes from the same work we do with clients, not from a generic catalogue." },
       { title: "Your context", detail: "Examples, exercises and policies reflect your systems and the roles in the room." },
