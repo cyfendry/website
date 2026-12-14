@@ -96,7 +96,11 @@ export default function SiteHeader() {
                     href={e.link.href}
                     onMouseEnter={() => setOpen(null)}
                     aria-current={isActive(e.link.href) ? "page" : undefined}
-                    className={`px-3 py-2 text-[14px] font-medium transition-colors ${isActive(e.link.href) ? "text-white" : "text-white/70 hover:text-white"}`}
+                    className={
+                      e.link.href === "/contact"
+                        ? "ml-3 rounded-[3px] border border-white/30 px-4 py-2 text-[14px] font-medium text-white transition-colors hover:border-teal-400 hover:bg-teal-400 hover:text-carbon"
+                        : `px-3 py-2 text-[14px] font-medium transition-colors ${isActive(e.link.href) ? "text-white" : "text-white/70 hover:text-white"}`
+                    }
                   >
                     {e.link.label}
                   </Link>
@@ -105,9 +109,6 @@ export default function SiteHeader() {
             </nav>
 
             <div className="flex items-center gap-3">
-              <Link href="/contact" className="btn hidden bg-teal px-4 py-2.5 text-[13px] text-carbon hover:bg-teal-400 sm:inline-flex">
-                Contact
-              </Link>
               <button
                 type="button"
                 ref={toggleRef}
@@ -214,10 +215,7 @@ export default function SiteHeader() {
             </ul>
             <div className="mt-auto grid gap-3 pt-10">
               <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
-                Talk to us
-              </Link>
-              <Link href="/public-sector" className="btn-outline-light">
-                Public Sector contracting
+                Contact us
               </Link>
             </div>
           </nav>

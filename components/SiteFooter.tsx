@@ -1,25 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import { socialProfiles } from "@/lib/company";
-import { publishedCapabilities } from "@/lib/capabilities";
+import { practices } from "@/lib/practices";
+import { industries } from "@/lib/nav";
 
 const columns = [
   {
-    title: "What We Do",
-    links: publishedCapabilities().map((c) => ({ label: c.name, href: `/capabilities/${c.slug}` })),
+    title: "Services",
+    links: practices.map((p) => ({ label: p.name, href: p.href })),
   },
   {
-    title: "Who We Serve",
+    title: "Industries",
     links: [
-      { label: "Commercial & Enterprise", href: "/markets/commercial-enterprise" },
-      { label: "Public Sector", href: "/public-sector" },
-      { label: "Prime Contractors & Partners", href: "/markets/prime-contractors" },
-    ],
-  },
-  {
-    title: "Public Sector",
-    links: [
-      { label: "Public Sector Overview", href: "/public-sector" },
+      ...industries.map((i) => ({ label: i.label, href: i.href })),
       { label: "Mission Support", href: "/public-sector/mission-support" },
       { label: "Procurement Inquiries", href: "/government-contracting/procurement-contact" },
     ],
@@ -29,11 +22,10 @@ const columns = [
     links: [
       { label: "About Us", href: "/about" },
       { label: "Leadership", href: "/about/leadership" },
-      { label: "Cyfendry Academy", href: "/academy" },
       { label: "Insights", href: "/insights" },
       { label: "Partnerships", href: "/partner-with-us" },
       { label: "Careers", href: "/careers" },
-      { label: "Contact", href: "/contact" },
+      { label: "Contact Us", href: "/contact" },
     ],
   },
 ];
@@ -74,13 +66,13 @@ export default function SiteFooter() {
             </p>
           </div>
           <Link href="/contact" className="link-arrow-dark self-start text-base lg:self-auto">
-            Talk to us
+            Contact us
           </Link>
         </div>
 
-        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 py-14 md:grid-cols-4">
+        <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
           {columns.map((col) => (
-            <div key={col.title}>
+            <div key={col.title} className={col.title === "Services" ? "col-span-2 md:col-span-1" : undefined}>
               <h2 className="mb-5 font-sans text-sm font-semibold text-white">{col.title}</h2>
               <ul className="space-y-3 text-sm leading-snug">
                 {col.links.map((l) => (

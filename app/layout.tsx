@@ -10,16 +10,16 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap
 const display = Inter_Tight({ subsets: ["latin"], variable: "--font-display", display: "swap", weight: ["500", "600", "700"] });
 
 const description =
-  "Cyfendry secures, governs and modernizes the systems organizations run on, including AI, for commercial companies and public-sector agencies.";
+  "Cyfendry is an AI-led business and technology consulting firm, with practices in AI and data, technology modernization, cybersecurity, governance and professional education.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cyfendry | Cybersecurity, Governance, AI & Modernization", template: "%s | Cyfendry" },
+  title: { default: "Cyfendry | AI-Led Business and Technology Consulting", template: "%s | Cyfendry" },
   description,
   applicationName: "Cyfendry",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry: technology decisions that hold up", description },
-  twitter: { card: "summary_large_image", title: "Cyfendry: technology decisions that hold up", description },
+  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry: AI means business", description },
+  twitter: { card: "summary_large_image", title: "Cyfendry: AI means business", description },
   robots: { index: true, follow: true },
 };
 

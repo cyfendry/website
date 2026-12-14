@@ -1,41 +1,46 @@
-import { publishedCapabilities } from "./capabilities";
+import { practices } from "./practices";
 
 export type NavItem = { label: string; href: string; description?: string };
 export type NavGroup = { label: string; href: string; intro: string; items: NavItem[] };
 export type NavLink = { label: string; href: string };
 
+export const industries: NavItem[] = [
+  { label: "Commercial & Enterprise", href: "/markets/commercial-enterprise", description: "Companies adopting AI and answering to customers, investors and regulators." },
+  { label: "Public Sector", href: "/public-sector", description: "Federal, state and local agencies, with procurement and teaming information." },
+  { label: "Prime Contractors & Partners", href: "/markets/prime-contractors", description: "Teaming, subcontracting and technology partnerships." },
+];
+
 export const navGroups: NavGroup[] = [
   {
-    label: "What We Do",
+    label: "Services",
     href: "/capabilities",
-    intro: "Cybersecurity, governance, AI and modernization, delivered by one team.",
-    items: publishedCapabilities().map((c) => ({ label: c.name, href: `/capabilities/${c.slug}`, description: c.statement })),
+    intro: "Five practices, led by artificial intelligence.",
+    items: practices.map((p) => ({ label: p.name, href: p.href, description: p.line })),
   },
   {
-    label: "Who We Serve",
+    label: "Industries",
     href: "/markets",
-    intro: "One firm serving commercial organizations, government and the partners who support them.",
-    items: [
-      { label: "Commercial & Enterprise", href: "/markets/commercial-enterprise", description: "Security, governance and AI for growing companies and enterprises." },
-      { label: "Public Sector", href: "/public-sector", description: "Federal, state and local contracting, identifiers and mission support." },
-      { label: "Prime Contractors & Partners", href: "/markets/prime-contractors", description: "Teaming, subcontracting and strategic partnerships." },
-    ],
+    intro: "Commercial organizations, public-sector agencies and the partners who work with them.",
+    items: industries,
   },
   {
     label: "About Us",
     href: "/about",
-    intro: "Who we are, who leads the firm and how we build capability.",
+    intro: "Who we are, who leads the firm and how we work.",
     items: [
       { label: "Our Company", href: "/about", description: "Cyfendry and how we work." },
-      { label: "Leadership", href: "/about/leadership" },
-      { label: "Cyfendry Academy", href: "/academy", description: "Workforce development and professional education." },
-      { label: "Partnerships", href: "/partner-with-us" },
+      { label: "Leadership", href: "/about/leadership", description: "The people who lead the firm." },
+      { label: "Partnerships", href: "/partner-with-us", description: "Working with Cyfendry as a partner." },
     ],
   },
 ];
 
-/** Plain top-level links shown after the groups. */
-export const utilityLinks: NavLink[] = [{ label: "Insights", href: "/insights" }];
+/** Plain top-level links shown between and after the groups. */
+export const utilityLinks: NavLink[] = [
+  { label: "Insights", href: "/insights" },
+  { label: "Careers", href: "/careers" },
+  { label: "Contact Us", href: "/contact" },
+];
 
-/** Order of the desktop navigation: groups and links interleaved as the IA specifies. */
-export const navOrder: string[] = ["What We Do", "Who We Serve", "Insights", "About Us"];
+/** Order of the primary navigation. */
+export const navOrder: string[] = ["Services", "Industries", "Insights", "About Us", "Careers", "Contact Us"];
