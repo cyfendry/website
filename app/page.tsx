@@ -141,7 +141,7 @@ export default function HomePage() {
       <section className="bg-chalk py-24 lg:py-32">
         <div className="container-site">
           <h2 className="type-h2" data-reveal>Who we serve</h2>
-          <div className="mt-12 grid gap-10 md:grid-cols-3">
+          <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-14">
             {audiences.map((a) => (
               <Link key={a.href} href={a.href} className="group flex flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal" data-reveal>
                 <h3 className="text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">{a.label}</h3>

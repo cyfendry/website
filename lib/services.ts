@@ -176,14 +176,14 @@ export const services: Service[] = [
       "Cyfendry trains teams on AI agents and AI governance, prepares professionals for certifications including CISSP, CISM, CISA and CDPSE, and builds corporate training around your systems and policies.",
     intro: [
       "New technology changes jobs faster than job descriptions. The organizations that get the most from AI and modern systems are the ones whose people understand them well enough to use them, question them and keep them safe.",
-      "Our training draws on the same expertise as our consulting work and is built around your systems, policies and roles rather than delivered off the shelf. We train employees and contract staff, and we deliver contract-specific training where a program calls for it.",
+      "Our training draws on the same expertise as our consulting work and is built around your systems, policies and roles rather than delivered off the shelf. We train individuals and whole teams, and build program-specific training when a project calls for it.",
     ],
     offers: [
       { name: "AI agents", detail: "How AI agents and automated workflows are designed, deployed and supervised, including the access controls, human oversight and audit trails they need." },
       { name: "AI governance", detail: "Building and running an AI governance program: policy, use-case intake and review, risk assessment and monitoring, aligned to the NIST AI RMF and ISO/IEC 42001." },
       { name: "Certification preparation", detail: "Structured preparation for professional certifications, including CISSP, CISM, CISA and CDPSE." },
-      { name: "Corporate training", detail: "Programs built around your systems, policies and roles, delivered to employees or contract staff." },
-      { name: "Contract-specific training", detail: "Training designed for a specific program, system or regulatory requirement, delivered to government or contractor staff." },
+      { name: "Corporate training", detail: "Programs built around your systems, policies and roles, for teams of any size." },
+      { name: "Program-specific training", detail: "Training designed for a specific program, system or regulatory requirement." },
     ],
     forCommercial: "Companies preparing teams to use and supervise AI, and professionals working toward security, audit and privacy certifications.",
     forPublic: "Agencies and contractors that need program-specific training for government or contractor staff.",

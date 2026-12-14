@@ -2,7 +2,6 @@ import type { MetadataRoute } from "next";
 import { SITE_URL, publishedLeaders } from "@/lib/company";
 import { serviceHref, services } from "@/lib/services";
 import { marketHref, markets } from "@/lib/markets";
-import { partnerPaths } from "@/lib/partners";
 import { insights } from "@/lib/insights";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -11,16 +10,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     ...services.map(serviceHref),
     "/who-we-serve",
-    "/public-sector",
+    "/government",
     ...markets.map(marketHref),
-    "/public-sector/mission-support",
-    "/public-sector/procurement",
+    "/government/mission-support",
+    "/government/procurement",
+    "/government/teaming",
     "/about",
     "/about/leadership",
     ...publishedLeaders().map((l) => `/about/leadership/${l.slug}`),
-    "/about/mission-vision-values",
-    "/partner-with-us",
-    ...partnerPaths.map((p) => `/partner-with-us/${p.slug}`),
+    "/about/purpose",
+    "/about/partnerships",
     "/insights",
     ...insights.map((i) => `/insights/${i.slug}`),
     "/careers",

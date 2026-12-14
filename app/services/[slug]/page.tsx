@@ -66,14 +66,14 @@ export default async function ServicePage({ params }: Props) {
       <section className="border-t border-carbon/10 py-16 lg:py-20">
         <div className="container-site grid divide-y divide-carbon/15 md:grid-cols-2 md:divide-x md:divide-y-0">
           <div className="py-6 md:pr-10">
-            <h2 className="text-xl font-medium">For commercial organizations</h2>
+            <h2 className="text-xl font-medium">For businesses</h2>
             <p className="mt-3 leading-relaxed text-graphite-600">{s.forCommercial}</p>
-            <Link href="/who-we-serve/commercial-enterprise" className="link-arrow mt-4">Commercial &amp; Enterprise <Arrow /></Link>
+            <Link href="/who-we-serve/businesses-enterprises" className="link-arrow mt-4">Businesses &amp; Enterprises <Arrow /></Link>
           </div>
           <div className="py-6 md:pl-10">
-            <h2 className="text-xl font-medium">For the public sector</h2>
+            <h2 className="text-xl font-medium">For government</h2>
             <p className="mt-3 leading-relaxed text-graphite-600">{s.forPublic}</p>
-            <Link href="/public-sector" className="link-arrow mt-4">Public Sector <Arrow /></Link>
+            <Link href="/government" className="link-arrow mt-4">Government &amp; Public Services <Arrow /></Link>
           </div>
         </div>
       </section>

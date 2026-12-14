@@ -4,11 +4,10 @@ export type NavItem = { label: string; href: string; description?: string };
 export type NavGroup = { label: string; href: string; intro: string; items: NavItem[] };
 export type NavLink = { label: string; href: string };
 
-/** Audiences. Government markets sit inside Public Sector. */
+/** Audiences. Procurement and teaming detail lives inside Government & Public Services. */
 export const audiences: NavItem[] = [
-  { label: "Commercial & Enterprise", href: "/who-we-serve/commercial-enterprise", description: "Companies putting AI and modern technology to work while customers and regulators ask harder questions." },
-  { label: "Public Sector", href: "/public-sector", description: "Federal, state and local agencies, with procurement and teaming information in one place." },
-  { label: "Prime Contractors & Partners", href: "/who-we-serve/prime-contractors", description: "Teaming, subcontracting and technology partnerships." },
+  { label: "Businesses & Enterprises", href: "/who-we-serve/businesses-enterprises", description: "Growing companies and established enterprises putting AI and modern technology to work while customers, investors and regulators ask harder questions." },
+  { label: "Government & Public Services", href: "/government", description: "Federal, state and local organizations modernizing, securing and governing technology in full public view." },
 ];
 
 export const navGroups: NavGroup[] = [
@@ -21,18 +20,18 @@ export const navGroups: NavGroup[] = [
   {
     label: "Who We Serve",
     href: "/who-we-serve",
-    intro: "Commercial organizations, public-sector agencies and the partners who work with them.",
+    intro: "Businesses, enterprises and the organizations that run public services.",
     items: audiences,
   },
   {
     label: "About Us",
     href: "/about",
-    intro: "Who we are, who leads the company and how we work.",
+    intro: "Who we are, who leads the company and who we work alongside.",
     items: [
       { label: "Our Company", href: "/about", description: "What Cyfendry does and why." },
       { label: "Leadership", href: "/about/leadership", description: "The people who lead the company." },
-      { label: "Mission & Values", href: "/about/mission-vision-values", description: "What we work toward and how we behave on the way." },
-      { label: "Partner With Us", href: "/partner-with-us", description: "Teaming, subcontracting and strategic partnerships." },
+      { label: "Our Purpose", href: "/about/purpose", description: "What we work toward and how we behave on the way." },
+      { label: "Partnerships", href: "/about/partnerships", description: "Collaboration with organizations whose expertise complements ours." },
     ],
   },
 ];

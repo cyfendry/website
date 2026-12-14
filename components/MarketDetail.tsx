@@ -5,22 +5,19 @@ import { serviceHref, services } from "@/lib/services";
 
 /** Shared body for audience pages under /who-we-serve and /public-sector. */
 export default function MarketDetail({ m }: { m: Market }) {
-  const isPrime = m.slug === "prime-contractors";
   const isCommercial = m.sector === "commercial";
   const linkFor = (name: string) => {
-    if (name === "Mission Support") return "/public-sector/mission-support";
+    if (name === "Mission Support") return "/government/mission-support";
     const s = services.find((s) => s.name === name || s.short === name);
     return s ? serviceHref(s) : null;
   };
   const crumbs =
     m.sector === "public"
-      ? [{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: m.name }]
+      ? [{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Government & Public Services", href: "/government" }, { label: m.name }]
       : [{ label: "Who We Serve", href: "/who-we-serve" }, { label: m.name }];
-  const cta = isPrime
-    ? { label: "Discuss a teaming opportunity", href: "/partner-with-us/teaming" }
-    : isCommercial
-      ? { label: "Talk to us", href: "/contact" }
-      : { label: "Procurement inquiry", href: "/public-sector/procurement" };
+  const cta = isCommercial
+    ? { label: "Talk to us", href: "/contact" }
+    : { label: "Contact our government team", href: "/government/procurement" };
 
   return (
     <>
@@ -42,7 +39,7 @@ export default function MarketDetail({ m }: { m: Market }) {
       </section>
       <section className="bg-chalk py-16 lg:py-24">
         <div className="container-site">
-          <h2 className="type-h2">{isPrime ? <>What primes need from partners</> : <>Common priorities</>}</h2>
+          <h2 className="type-h2">Common priorities</h2>
           <div className="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
             {m.priorities.map((p) => (
               <div key={p.title} className="border-t border-carbon/20 pt-5">

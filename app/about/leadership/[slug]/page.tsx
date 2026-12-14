@@ -56,7 +56,7 @@ export default async function LeaderPage({ params }: Props) {
             {l.bio.map((p) => <p key={p}>{p}</p>)}
             {l.credentials.length > 0 && (
               <p className="border-t border-white/10 pt-5 text-base">
-                <span className="font-semibold text-white">Individual credentials:</span> {l.credentials.join(", ")}
+                <span className="font-semibold text-white">Credentials:</span> {l.credentials.join(", ")}
               </p>
             )}
             <Link href="/about/leadership" className="link-arrow-dark !mt-10 text-base">All leadership <Arrow /></Link>

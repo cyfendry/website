@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
-import { publishedLeaders, teamCredentials } from "@/lib/company";
+import { publishedLeaders } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Leadership",
-  description: "Who leads Cyfendry, how leadership stays involved in client work, and the professional credentials our team holds.",
+  description: "Who leads Cyfendry and how leadership stays close to client work.",
   alternates: { canonical: "/about/leadership" },
 };
 
@@ -14,7 +14,7 @@ export default function LeadershipPage() {
   const leaders = publishedLeaders();
   return (
     <>
-      <PageHero title="Our leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement, from the accuracy of the proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
+      <PageHero title="Our leadership" intro="Cyfendry is led by practitioners who stay close to the work, from the first conversation to the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
 
       {leaders.length > 0 && (
         <section className="bg-carbon pb-20 lg:pb-28">
@@ -43,46 +43,27 @@ export default function LeadershipPage() {
         </section>
       )}
 
-      <section className="py-16 lg:py-20">
+      <section className="py-16 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-6">
-            <h2 className="type-h2">How leadership is involved in delivery</h2>
-            <p className="mt-4 leading-relaxed text-graphite-600">
-              Every engagement has a named Cyfendry lead who is accountable to the customer for scope, schedule, quality and communication. Leads are practitioners in the relevant discipline, not account managers.
+          <h2 className="type-h2 lg:col-span-5">Leadership close to the work</h2>
+          <div className="lg:col-span-6 lg:col-start-7">
+            <p className="text-lg leading-relaxed text-graphite-600">
+              Every engagement has a named lead who is accountable for scope, schedule, quality and communication. Leads know the discipline inside out; they are not account managers.
             </p>
             <div className="mt-8">
               <CheckList
                 items={[
-                  "A named engagement lead with authority to resolve issues",
-                  "Leadership review of proposals for accuracy of capability and staffing claims",
-                  "Quality review of deliverables before submission to the customer",
-                  "Named team members stay on the engagement unless you approve a change",
-                  "Direct access to company leadership throughout the engagement",
+                  "A named lead with the authority to make decisions",
+                  "Quality review before anything reaches you",
+                  "The team you meet is the team that does the work",
+                  "Direct access to company leadership throughout",
                 ]}
               />
             </div>
           </div>
-          <div className="lg:col-span-5 lg:col-start-8">
-            <div className="bg-white p-7 ring-1 ring-carbon/10">
-              <h2 className="subhead mb-3">Professional credentials</h2>
-              <p className="leading-relaxed text-graphite-600">
-                Credentials such as CISM and CISA belong to the people who earn them. We list them as individual qualifications, never as certifications of the company.
-              </p>
-              {teamCredentials.published && (
-                <>
-                  <p className="mt-5 text-sm font-semibold text-carbon">Credentials held by members of the Cyfendry team</p>
-                  <ul className="mt-3 flex flex-wrap gap-2">
-                    {teamCredentials.items.map((c) => (
-                      <li key={c} className="border border-carbon/15 px-2.5 py-1 text-xs font-medium text-carbon">{c}</li>
-                    ))}
-                  </ul>
-                </>
-              )}
-            </div>
-          </div>
         </div>
       </section>
-      <CtaBand title="Ask who would lead your engagement" body="We share the proposed team and their qualifications when we scope the work." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
+      <CtaBand title="Ask who would lead your work" body="We introduce the proposed team when we scope the work together." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
     </>
   );
 }

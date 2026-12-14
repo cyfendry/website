@@ -11,18 +11,16 @@ const columns = [
   },
   {
     title: "Who We Serve",
-    links: [
-      ...audiences.map((i) => ({ label: i.label, href: i.href })),
-      { label: "Procurement Inquiries", href: "/public-sector/procurement" },
-    ],
+    links: audiences.map((i) => ({ label: i.label, href: i.href })),
   },
   {
     title: "Company",
     links: [
       { label: "About Us", href: "/about" },
       { label: "Leadership", href: "/about/leadership" },
+      { label: "Our Purpose", href: "/about/purpose" },
+      { label: "Partnerships", href: "/about/partnerships" },
       { label: "Insights", href: "/insights" },
-      { label: "Partner With Us", href: "/partner-with-us" },
       { label: "Careers", href: "/careers" },
       { label: "Contact Us", href: "/contact" },
     ],

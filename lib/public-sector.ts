@@ -42,7 +42,7 @@ export const missionSupport: MissionSupport =
     { name: "Contract-specific training and professional development", detail: "Training designed for a specific program, system or regulatory requirement, delivered to government or contractor staff." },
   ],
   approach: [
-    { title: "Embed with the program", detail: "Support staff work inside the customer's cadence, tools and reporting lines." },
+    { title: "Work in the program's rhythm", detail: "We work inside the program's cadence, tools and reporting, so progress shows up where decisions are made." },
     { title: "Document as we go", detail: "Process and knowledge are captured so they remain with the program after the engagement." },
     { title: "Measure the result", detail: "Improvements are tied to agreed measures such as cycle time, backlog or audit findings." },
   ],

@@ -1,79 +1,48 @@
-export type PartnerPath = {
-  slug: string;
+/**
+ * Partnerships: the kinds of collaboration Cyfendry takes part in.
+ * Describes how each partnership works. It names no partner organizations;
+ * add named partners only once an agreement is in place and both sides approve.
+ */
+export type PartnershipType = {
+  id: string;
   name: string;
   summary: string;
-  intro: string[];
-  whatWeBring: { title: string; detail: string }[];
-  whatWeLookFor: string[];
-  process: { step: string; detail: string }[];
-  formType: "teaming" | "subcontracting" | "partnership";
+  detail: string;
+  examples: string[];
+  link?: { label: string; href: string };
 };
 
-export const partnerPaths: PartnerPath[] = [
+export const partnershipTypes: PartnershipType[] = [
   {
-    slug: "teaming",
-    name: "Teaming Opportunities",
-    summary: "Joint pursuit of government requirements under a teaming agreement, with defined roles and workshare.",
-    intro: [
-      "A well-structured team wins when each member strengthens the technical approach and can perform its share. Cyfendry pursues teaming arrangements where our capabilities in cybersecurity, risk, AI governance and program support are directly relevant to the requirement.",
-      "We can serve as a subcontractor to a prime, or as prime with complementary partners where the requirement and our capacity support it.",
-    ],
-    whatWeBring: [
-      { title: "Focused technical depth", detail: "RMF, NIST compliance, AI governance and program support delivered by credentialed practitioners." },
-      { title: "Capture contribution", detail: "Timely input to technical volumes, management approach, resumes and past-performance narratives where available." },
-      { title: "Clear workshare", detail: "Defined tasks, labor categories and responsibilities agreed before submission." },
-    ],
-    whatWeLookFor: ["A clear requirement and acquisition strategy", "A credible path to win", "Workshare that reflects our capabilities", "Mutual commitment to compliance with limitations on subcontracting", "A signed NDA and teaming agreement before proprietary exchange"],
-    process: [
-      { step: "Introduce the opportunity", detail: "Share the solicitation or forecast, anticipated vehicle and timeline." },
-      { step: "Fit assessment", detail: "We assess fit against our capabilities and capacity, typically within a few business days." },
-      { step: "Agreements", detail: "Execute a mutual NDA, then a teaming agreement defining roles and workshare." },
-      { step: "Capture and proposal", detail: "Collaborate on solution, staffing and pricing through submission." },
-    ],
-    formType: "teaming",
+    id: "technology",
+    name: "Technology partnerships",
+    summary: "Platforms and products our clients rely on, paired with the expertise to put them to good use.",
+    detail:
+      "Most AI, security and governance work happens on someone else's platform. Technology partnerships connect what we recommend and build with the tools clients already run, so a good product gets a good implementation and the people using it know what they're doing.",
+    examples: ["Implementation and configuration", "Governance for AI features and agents", "Security and compliance alignment", "Training on the platform"],
   },
   {
-    slug: "subcontracting",
-    name: "Subcontracting",
-    summary: "Performing scoped workstreams under a prime contractor's program management.",
-    intro: [
-      "Many requirements are best served by a prime contractor supported by specialist firms. Cyfendry performs subcontracts in cybersecurity, risk and compliance, AI and data governance, IT program support and professional services.",
-      "We work to the prime's processes for timekeeping, reporting, quality and security, so subcontracted work fits cleanly into the program.",
-    ],
-    whatWeBring: [
-      { title: "Defined scope delivery", detail: "Workstreams with clear deliverables and acceptance criteria." },
-      { title: "Compliance discipline", detail: "Adherence to flow-down clauses, security requirements and reporting obligations." },
-      { title: "Responsive staffing", detail: "Practitioners aligned to labor category requirements, with documented qualifications." },
-    ],
-    whatWeLookFor: ["A defined statement of work or task order", "Labor categories and qualification requirements", "Period of performance and place of performance", "Flow-down clauses and security requirements"],
-    process: [
-      { step: "Share the requirement", detail: "Statement of work, labor categories and timeline." },
-      { step: "Staffing and pricing", detail: "We propose qualified personnel and rates." },
-      { step: "Subcontract execution", detail: "Negotiate and execute the subcontract and onboarding requirements." },
-      { step: "Performance", detail: "Deliver against the scope with regular reporting to the prime." },
-    ],
-    formType: "subcontracting",
+    id: "strategic",
+    name: "Strategic collaborations",
+    summary: "Consultancies, specialists and education providers whose expertise sits next to ours.",
+    detail:
+      "Some problems are wider than any one company's expertise. Strategic collaborations bring complementary specialists together around a client's challenge, so the client gets the right combination of expertise rather than the nearest one.",
+    examples: ["Combined teams on larger programs", "Joint offerings", "Shared research and perspectives", "Education and certification programs"],
   },
   {
-    slug: "strategic-partnerships",
-    name: "Strategic Partnerships",
-    summary: "Longer-term relationships with firms whose capabilities complement ours.",
-    intro: [
-      "Strong teams are usually built over several pursuits. Cyfendry looks for long-term relationships with firms whose capabilities complement ours, so that together we can take on broader requirements than either could alone.",
-      "These relationships may include recurring teaming on agency portfolios or joint capability development. Any formal program participation is pursued in accordance with the applicable program rules.",
-    ],
-    whatWeBring: [
-      { title: "Complementary capabilities", detail: "Security, risk, AI governance and program support that extend a partner's offering." },
-      { title: "Long-term commitment", detail: "Investment in understanding partner customers, processes and quality standards." },
-    ],
-    whatWeLookFor: ["Complementary rather than overlapping capabilities", "Shared target customers or vehicles", "Compatible quality and compliance standards", "Interest in a multi-opportunity relationship"],
-    process: [
-      { step: "Introductory conversation", detail: "Discuss capabilities, target markets and goals." },
-      { step: "Opportunity mapping", detail: "Identify specific opportunities and vehicles of mutual interest." },
-      { step: "Formalize", detail: "Agree the structure of the relationship and any program applications." },
-    ],
-    formType: "partnership",
+    id: "public-sector",
+    name: "Public sector partnerships",
+    summary: "Teams built around government programs, with Cyfendry leading or contributing.",
+    detail:
+      "Government programs often call for a team. We collaborate with other companies on public-sector requirements, leading where the work fits our services and contributing specialist expertise to teams led by others. Roles are agreed in writing before anyone starts on a proposal.",
+    examples: ["Teaming agreements", "Subcontracts", "Joint pursuit of requirements"],
+    link: { label: "Teaming & subcontracting", href: "/government/teaming" },
   },
 ];
 
-export const getPartnerPath = (slug: string) => partnerPaths.find((p) => p.slug === slug);
+/** How Cyfendry approaches any partnership. */
+export const partnershipPrinciples = [
+  { title: "Complementary, not overlapping", detail: "The best partnerships add expertise a client would otherwise go without." },
+  { title: "Clear from the start", detail: "Roles, responsibilities and who leads what are agreed before work begins." },
+  { title: "The client's outcome comes first", detail: "Every partnership answers to what the client is trying to achieve." },
+];

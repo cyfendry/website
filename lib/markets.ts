@@ -12,13 +12,13 @@ export type Market = {
   howWeHelp: { capability: string; detail: string }[];
   considerations: string[];
   /** Grouping for the "Who we serve" navigation. */
-  sector: "commercial" | "public" | "partners";
+  sector: "commercial" | "public";
 };
 
 export const markets: Market[] = [
   {
-    slug: "commercial-enterprise",
-    name: "Commercial & Enterprise",
+    slug: "businesses-enterprises",
+    name: "Businesses & Enterprises",
     sector: "commercial",
     summary: "Growing companies and established enterprises putting AI and modern technology to work while customers, investors and regulators ask harder questions.",
     intro: [
@@ -46,8 +46,8 @@ export const markets: Market[] = [
     sector: "public",
     summary: "Cabinet-level departments, independent agencies and their program offices.",
     intro: [
-      "Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and growing expectations for responsible AI use. Program offices need partners who can produce compliant work products quickly and who understand how federal acquisition and oversight function.",
-      "Cyfendry supports civilian programs directly and as a subcontractor to prime contractors.",
+      "Civilian agencies carry broad public-facing missions under close oversight: FISMA reporting, Inspector General audits, privacy obligations and rising expectations for responsible AI. The work has to be useful to the program and hold up when the auditors arrive.",
+      "We bring AI, modernization, security and governance expertise to civilian programs, shaped to federal policy and the way oversight actually works.",
     ],
     priorities: [
       { title: "FISMA and authorization workload", detail: "Maintaining current authorizations across large system portfolios with limited federal staff." },
@@ -69,8 +69,8 @@ export const markets: Market[] = [
     sector: "public",
     summary: "Defense components, national security organizations and the industrial base that supports them.",
     intro: [
-      "Defense and national security programs operate under stringent requirements for cybersecurity, supply chain integrity and controlled information. Prime contractors and program offices need partners who can work within the DoD RMF, CMMC and DFARS environment without extensive ramp-up.",
-      "Cyfendry provides compliance, risk and program support to defense programs and to companies in the defense industrial base. Engagements requiring personnel security clearances are pursued only where the required clearances are held or can be obtained in accordance with contract requirements.",
+      "Defense and national security programs operate under demanding requirements for cybersecurity, supply chain integrity and controlled information. DoD RMF, CMMC and DFARS shape almost every decision, and AI-enabled capabilities add a new layer of assurance questions.",
+      "We help defense programs and companies across the defense industrial base meet those requirements with compliance, risk and governance work that stands up to assessment.",
     ],
     priorities: [
       { title: "CMMC and DFARS readiness", detail: "Protecting Controlled Unclassified Information to NIST SP 800-171 and preparing for CMMC assessment." },
@@ -92,7 +92,7 @@ export const markets: Market[] = [
     summary: "State agencies, counties, municipalities and public authorities.",
     intro: [
       "State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.",
-      "Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance, including in Texas, where Cyfendry is headquartered.",
+      "We help state and local organizations build security programs, policy and technology governance sized to their teams and budgets, including here in Texas, where Cyfendry is headquartered.",
     ],
     priorities: [
       { title: "Security program maturity", detail: "Building a documented, measurable security program with limited staff." },
@@ -107,31 +107,9 @@ export const markets: Market[] = [
     ],
     considerations: ["State procurement and cooperative purchasing rules", "Texas DIR and TX-RAMP requirements where applicable", "Federal grant security conditions", "Public records and transparency obligations"],
   },
-  {
-    slug: "prime-contractors",
-    name: "Prime Contractors & Partners",
-    sector: "partners",
-    summary: "Prime contractors seeking specialist partners in security, governance and AI.",
-    intro: [
-      "Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry works that way: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
-      "We pursue teaming arrangements where our capabilities fit the requirement, and we are candid when they do not.",
-    ],
-    priorities: [
-      { title: "A stronger technical approach", detail: "Partners whose expertise strengthens the solution, not just the team chart." },
-      { title: "Specialized depth", detail: "Targeted expertise in RMF, compliance, AI governance and program support." },
-      { title: "Low-friction performance", detail: "Subcontractors who meet reporting, timekeeping and quality requirements without intervention." },
-      { title: "Proposal support", detail: "Responsive input on technical volumes, resumes and pricing during capture." },
-    ],
-    howWeHelp: [
-      { capability: "Teaming", detail: "Contributions to capture and proposal development with defined workshare." },
-      { capability: "Subcontract performance", detail: "Delivery of scoped workstreams under the prime's program management." },
-      { capability: "Specialized surge support", detail: "Focused support on compliance, assessment and governance tasks." },
-    ],
-    considerations: ["FAR 52.219-14 limitations on subcontracting", "Flow-down of FAR/DFARS clauses", "Teaming agreements and NDAs", "Key personnel and resume requirements"],
-  },
 ];
 
 export const publicMarkets = () => markets.filter((m) => m.sector === "public");
-/** Government markets live under Public Sector; everyone else under Who We Serve. */
-export const marketHref = (m: Market) => (m.sector === "public" ? `/public-sector/${m.slug}` : `/who-we-serve/${m.slug}`);
+/** Government markets live under Government & Public Services; businesses under Who We Serve. */
+export const marketHref = (m: Market) => (m.sector === "public" ? `/government/${m.slug}` : `/who-we-serve/${m.slug}`);
 export const getMarket = (slug: string) => markets.find((m) => m.slug === slug);

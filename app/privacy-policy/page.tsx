@@ -24,13 +24,13 @@ export default function PrivacyPage() {
           <h2>How we use information</h2>
           <ul>
             <li>To respond to your inquiry and communicate about potential business</li>
-            <li>To evaluate teaming, subcontracting and employment interest</li>
+            <li>To evaluate partnership, teaming and employment interest</li>
             <li>To operate, secure and improve the website</li>
             <li>To comply with legal obligations</li>
           </ul>
           <p>We do not sell personal information, and we do not use form submissions for unrelated marketing.</p>
           <h2>Sharing</h2>
-          <p>We share information only with service providers that help us operate the website and handle inquiries (for example, hosting and email delivery), with teaming partners where you have asked us to, or where required by law.</p>
+          <p>We share information only with service providers that help us operate the website and handle inquiries (for example, hosting and email delivery), with partners where you have asked us to, or where required by law.</p>
           <h2>Retention and security</h2>
           <p>We keep inquiry information only as long as needed for the purpose it was provided or as required by law, and we protect it with reasonable administrative and technical safeguards.</p>
           <h2>Your choices</h2>

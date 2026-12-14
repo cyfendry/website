@@ -62,9 +62,9 @@ export default function ServicesPage() {
 
       <section className="py-16">
         <div className="container-site grid gap-8 lg:grid-cols-12 lg:items-center">
-          <p className="type-h3 max-w-[30ch] lg:col-span-7">Buying for a government agency? Procurement, teaming and mission support information lives in one place.</p>
+          <p className="type-h3 max-w-[30ch] lg:col-span-7">Working in government? The same expertise, shaped to public-sector policy and oversight.</p>
           <div className="lg:col-span-4 lg:col-start-9">
-            <Link href="/public-sector" className="link-arrow">Public Sector <Arrow /></Link>
+            <Link href="/government" className="link-arrow">Government &amp; Public Services <Arrow /></Link>
           </div>
         </div>
       </section>

@@ -6,13 +6,13 @@ import InquiryForm from "@/components/InquiryForm";
 export const metadata: Metadata = {
   title: "Procurement Inquiries",
   description: "Contact Cyfendry about RFIs, sources-sought notices, solicitations and capability briefings.",
-  alternates: { canonical: "/public-sector/procurement" },
+  alternates: { canonical: "/government/procurement" },
 };
 
 export default function ProcurementPage() {
   return (
     <>
-      <PageHero title="Procurement inquiries" intro="For contracting officers, contract specialists and program offices. Send RFIs, sources-sought notices and solicitations to our public-sector team." crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Procurement Inquiries" }]} />
+      <PageHero title="Procurement inquiries" intro="For contracting officers, contract specialists and program offices. Send RFIs, sources-sought notices and solicitations to our government team, or ask for a capability briefing." crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Government & Public Services", href: "/government" }, { label: "Procurement Inquiries" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <aside className="lg:col-span-4">
@@ -24,7 +24,7 @@ export default function ProcurementPage() {
               <li>A short summary of the requirement</li>
             </ul>
             <p className="mt-8 border-t border-carbon/15 pt-6 text-sm leading-relaxed text-graphite-600">
-              Prime contractors seeking a teaming partner can use the <Link href="/partner-with-us/teaming" className="text-teal-700 underline underline-offset-2 hover:text-carbon">teaming inquiry form</Link>.
+              Putting a team together? See <Link href="/government/teaming" className="text-teal-700 underline underline-offset-2 hover:text-carbon">teaming and subcontracting</Link>.
             </p>
           </aside>
           <div className="bg-chalk p-6 sm:p-8 lg:col-span-7 lg:col-start-6">

@@ -4,15 +4,15 @@ import { PageHero } from "@/components/ui";
 import InquiryForm from "@/components/InquiryForm";
 
 const routes = [
-  { label: "Public sector procurement", body: "RFIs, sources-sought notices, solicitations and vendor documentation.", href: "/public-sector/procurement" },
-  { label: "Teaming and partnerships", body: "Prime contractors and complementary firms pursuing a requirement together.", href: "/partner-with-us" },
+  { label: "Government & public services", body: "RFIs, sources-sought notices, solicitations and capability briefings.", href: "/government/procurement" },
+  { label: "Partnerships", body: "Technology partners, strategic collaborators and public-sector teams.", href: "/about/partnerships" },
   { label: "Training for your team", body: "AI agents, AI governance, certification preparation and corporate training.", href: "/services/professional-education" },
   { label: "Careers", body: "Join our talent network for current and upcoming roles.", href: "/careers" },
 ];
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact Cyfendry about AI and data, technology modernization, cybersecurity, governance and training for commercial and public-sector organizations.",
+  description: "Contact Cyfendry about AI and data, technology modernization, cybersecurity, governance and training for businesses, enterprises and government.",
   alternates: { canonical: "/contact" },
 };
 
