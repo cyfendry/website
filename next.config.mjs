@@ -32,6 +32,7 @@ const legacyRedirects = [
   ["/markets/federal-civilian", "/public-sector/federal-civilian"],
   ["/markets/defense-national-security", "/public-sector/defense-national-security"],
   ["/markets/state-local-government", "/public-sector/state-local-government"],
+  ["/concepts/business-as-unusual", "/"],
   ["/about/operating-divisions", "/about"],
   ["/insights/what-primes-look-for-in-small-business-partners", "/insights"],
 ];

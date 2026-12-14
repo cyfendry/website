@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   description,
   applicationName: "Cyfendry",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry: AI means business", description },
-  twitter: { card: "summary_large_image", title: "Cyfendry: AI means business", description },
+  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry: Business as unusual", description },
+  twitter: { card: "summary_large_image", title: "Cyfendry: Business as unusual", description },
   robots: { index: true, follow: true },
 };
 

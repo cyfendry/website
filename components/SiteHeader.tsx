@@ -63,7 +63,7 @@ export default function SiteHeader() {
 
   return (
     <>
-      <header className={`on-dark no-print relative z-50 ${(pathname === "/" || pathname.startsWith("/concepts")) && !mobileOpen ? "bg-transparent" : "bg-carbon"}`}>
+      <header className={`on-dark no-print relative z-50 ${pathname === "/" && !mobileOpen ? "bg-transparent" : "bg-carbon"}`}>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-carbon">
           Skip to main content
         </a>

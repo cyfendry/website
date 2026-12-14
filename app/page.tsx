@@ -53,7 +53,7 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Hero: campaign line, point of view, narrative */}
-      <HomeHero headline={<>AI means <em className="hl">business</em></>} />
+      <HomeHero headline={<>Business as <em className="hl">unusual</em></>} />
 
       {/* 2. Company introduction */}
       <section className="py-24 lg:py-36">

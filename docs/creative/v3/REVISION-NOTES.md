@@ -6,7 +6,7 @@ Implements the creative director's revision brief on the preview branch. Brand a
 
 | Section | Headline | Treatment |
 |---|---|---|
-| Hero | AI means business | Campaign line, one italic serif word. Supporting headline "Change worth making", narrative paragraph, "See what we do" |
+| Hero | Business as unusual | Campaign line (chosen over "AI means business"), one italic serif word. Supporting headline "Change worth making", narrative paragraph, "See what we do" |
 | Company introduction | A company with an appetite for better | Large sans headline, standard descriptor in the body, "More about us" |
 | Featured AI | AI with a job to do | Four feature cards, each with its own computational graphic and a link to that offer on the AI & Data page |
 | Other services | Good ideas need good company | Editorial index of the four services with their official names and headlines |
@@ -26,9 +26,9 @@ Italic serif is reserved for the campaign headline, the brand philosophy stateme
 
 `components/graphics/Motif.tsx` draws five related motifs from code: direction (strategy and adoption), agents (agents and automation), governance (oversight and controls), data (data governance) and connectivity (the company). They share one grammar: fine teal lines and points on carbon, with one luminous path that moves. Motion stops for visitors who prefer reduced motion.
 
-## Alternative hero
+## Campaign headline
 
-`/concepts/business-as-unusual` shows "Business as unusual" with identical supporting copy for comparison. It is not linked, not in the sitemap and set to noindex.
+"Business as unusual" replaced "AI means business" on the owner's decision after side-by-side review. Use it as campaign copy, not a registered tagline: see the originality note below.
 
 ## Originality checks (web search, not legal clearance)
 
