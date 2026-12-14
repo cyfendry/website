@@ -119,7 +119,7 @@ Abstract graphics plus licensed stock, always shown in black and white (the `Pho
 |---|---|
 | `public/images/architecture.jpg` | https://images.unsplash.com/photo-1486406146926-c627a92ad1ab |
 | `public/images/training-room.jpg` | https://images.unsplash.com/photo-1524178232363-1fb2b075b655 |
-| `public/images/engineers-at-work.jpg` | https://images.unsplash.com/photo-1531482615713-2afd69097998 |
+| `public/images/data-center.jpg` | https://images.unsplash.com/photo-1573164713988-8665fc963095 |
 | `public/images/team-working-session.jpg` | https://images.unsplash.com/photo-1521737604893-d14cc237f11d |
 | `public/people/mary-ajayi.jpg` | Supplied by Cyfendry (leadership portrait) |
 

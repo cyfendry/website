@@ -19,7 +19,7 @@ export default function CapabilitiesPage() {
         intro="Four capabilities at the intersection of technology, security and intelligence, delivered by one team for commercial and public-sector organizations."
         crumbs={[{ label: "What We Do" }]}
       />
-      <Photo src="/images/engineers-at-work.jpg" alt="Two engineers reviewing code on a laptop" position="50% 40%" />
+      <Photo src="/images/data-center.jpg" alt="A technology professional working on a laptop in a data center" position="58% 40%" />
       <section className="py-20">
         <div className="container-site space-y-20">
           {caps.map((c) => (
