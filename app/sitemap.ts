@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL, publishedDesignations, capabilityStatement, publishedLeaders } from "@/lib/company";
+import { SITE_URL, publishedLeaders } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
 import { markets } from "@/lib/markets";
 import { partnerPaths } from "@/lib/partners";
@@ -14,11 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...markets.map((m) => `/markets/${m.slug}`),
     "/public-sector",
     "/public-sector/mission-support",
-    "/government-contracting/company-identifiers",
-    "/government-contracting/naics-codes",
-    ...(publishedDesignations().length ? ["/government-contracting/socioeconomic-designations"] : []),
-    "/government-contracting/capability-statement",
-    ...(capabilityStatement.approved ? ["/government-contracting/capability-statement/document"] : []),
     "/government-contracting/procurement-contact",
     "/about",
     "/about/leadership",

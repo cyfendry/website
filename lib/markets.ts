@@ -110,13 +110,13 @@ export const markets: Market[] = [
     slug: "prime-contractors",
     name: "Prime Contractors & Partners",
     sector: "partners",
-    summary: "Large and mid-tier primes seeking qualified small business subcontractors and teaming partners.",
+    summary: "Prime contractors seeking specialist partners in security, governance and AI.",
     intro: [
-      "Prime contractors need small business partners who strengthen a proposal, meet subcontracting plan goals and then perform without creating management overhead. Cyfendry is structured to be that partner: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
+      "Prime contractors need specialist partners who strengthen a proposal and then perform without creating management overhead. Cyfendry is structured to be that partner: clear about what we deliver, disciplined in reporting and responsive to the prime's program management.",
       "We pursue teaming arrangements where our capabilities fit the requirement, and we are candid when they do not.",
     ],
     priorities: [
-      { title: "Qualified small business participation", detail: "Partners whose capabilities support the technical approach, not just the subcontracting plan." },
+      { title: "A stronger technical approach", detail: "Partners whose expertise strengthens the solution, not just the team chart." },
       { title: "Specialized depth", detail: "Targeted expertise in RMF, compliance, AI governance and program support." },
       { title: "Low-friction performance", detail: "Subcontractors who meet reporting, timekeeping and quality requirements without intervention." },
       { title: "Proposal support", detail: "Responsive input on technical volumes, resumes and pricing during capture." },

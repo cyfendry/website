@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
 import { getCapability, publishedCapabilities, publishedServices } from "@/lib/capabilities";
-import { naicsCodes } from "@/lib/company";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -22,7 +21,6 @@ export default async function CapabilityPage({ params }: Props) {
   const c = getCapability((await params).slug);
   if (!c) notFound();
   const others = publishedCapabilities().filter((o) => o.slug !== c.slug);
-  const codes = naicsCodes.filter((n) => n.published && c.naics.includes(n.code));
 
   return (
     <>
@@ -100,18 +98,6 @@ export default async function CapabilityPage({ params }: Props) {
           <div>
             <h2 className="subhead mb-4">What we work toward</h2>
             <CheckList items={c.outcomes} />
-            {codes.length > 0 && (
-              <p className="mt-8 text-sm leading-relaxed text-graphite-600">
-                Public-sector buyers: related NAICS{" "}
-                {codes.map((n, i) => (
-                  <span key={n.code}>
-                    <span className="font-mono text-carbon">{n.code}</span>
-                    {i < codes.length - 1 ? ", " : ". "}
-                  </span>
-                ))}
-                <Link href="/government-contracting/naics-codes" className="font-semibold text-teal-700 underline underline-offset-2">All NAICS codes</Link>
-              </p>
-            )}
           </div>
         </div>
         {c.note && (

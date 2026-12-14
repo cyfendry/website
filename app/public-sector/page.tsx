@@ -1,37 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero } from "@/components/ui";
-import { company, publishedIdentifiers, publishedNaics, publishedDesignations, samRegistration } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
 import { publicMarkets } from "@/lib/markets";
 import { missionSupport } from "@/lib/public-sector";
 
 export const metadata: Metadata = {
   title: "Public Sector & Government Contracting",
-  description: "Cybersecurity, governance, AI and mission support for federal, state and local government. Government contracting information for Cyfendry: UEI, CAGE code, NAICS codes, capability statement and procurement contact.",
+  description: "Cybersecurity, governance, AI and mission support for federal, state and local government, delivered directly and with prime contractors.",
   alternates: { canonical: "/public-sector" },
 };
 
 export default function PublicSectorPage() {
-  const ids = publishedIdentifiers();
-  const designations = publishedDesignations();
-  const sections = [
-    { href: "/government-contracting/company-identifiers", title: "Company identifiers", body: "Legal name, UEI, CAGE code and SAM.gov registration details." },
-    { href: "/government-contracting/naics-codes", title: "NAICS codes", body: "Primary and supporting NAICS codes mapped to our capability areas." },
-    ...(designations.length ? [{ href: "/government-contracting/socioeconomic-designations", title: "Socioeconomic designations", body: "Verified socioeconomic status and certifications." }] : []),
-    { href: "/government-contracting/capability-statement", title: "Capability statement", body: "A one-page summary of competencies, identifiers and contacts." },
-    { href: "/government-contracting/procurement-contact", title: "Procurement contact", body: "Submit RFIs, sources-sought notices and requirements directly." },
-    { href: "/partner-with-us/teaming", title: "Teaming inquiry", body: "Propose a teaming or subcontracting arrangement." },
-  ];
   return (
     <>
       <PageHero
         title="Public Sector"
-        intro="Cybersecurity, governance, AI and mission support for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors. Contracting information for Cyfendry is below."
+        intro="Cybersecurity, governance, AI and mission support for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors."
         crumbs={[{ label: "Public Sector" }]}
       >
         <Link href="/government-contracting/procurement-contact" className="btn-primary">Procurement inquiry <Arrow /></Link>
-        <Link href="/government-contracting/capability-statement" className="btn-outline-light">Capability Statement</Link>
+        <Link href="/partner-with-us/teaming" className="btn-outline-light">Teaming inquiry</Link>
       </PageHero>
 
       <section className="py-20 lg:py-28">
@@ -71,71 +60,24 @@ export default function PublicSectorPage() {
         </div>
       </section>
 
-      <section id="contracting-information" className="bg-chalk py-20 lg:py-24">
-        <div className="container-site grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <h2 className="type-h2 font-semibold">Contracting information</h2>
-            <p className="mt-4 leading-relaxed text-graphite-600">
-              Cyfendry is headquartered in {company.headquarters} and registered in SAM.gov. Identifiers, NAICS codes and registration details are below.
-            </p>
-          </div>
-          <div className="lg:col-span-6 lg:col-start-7">
-            <dl className="divide-y divide-carbon/10 border-y border-carbon/10 text-[15px]">
-              <Row k="Legal business name" v={company.legalName} />
-              {ids.map((i) => <Row key={i.label} k={i.label} v={i.value} mono />)}
-              <Row k="SAM.gov registration" v={samRegistration.lastVerified ? `${samRegistration.status} (verified ${samRegistration.lastVerified})` : "Registered — confirm current status at SAM.gov using the UEI"} />
-              <Row k="NAICS codes" v={publishedNaics().map((n) => n.code).join(", ")} mono />
-              <Row k="Headquarters" v={company.headquarters} />
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 lg:py-20">
-        <div className="container-site">
-          <h2 className="type-h2 font-semibold">Contracting resources</h2>
-          <ul className="mt-10 grid gap-x-12 md:grid-cols-2">
-            {sections.map((s) => (
-              <li key={s.href} className="border-t border-carbon/15">
-                <Link href={s.href} className="group flex items-start justify-between gap-6 py-6">
-                  <span>
-                    <span className="block text-lg font-semibold text-carbon transition-colors group-hover:text-teal-700">{s.title}</span>
-                    <span className="mt-1.5 block text-[15px] leading-relaxed text-graphite-600">{s.body}</span>
-                  </span>
-                  <Arrow className="arrow-nudge mt-1.5 h-4 w-4 shrink-0 text-carbon transition-colors group-hover:text-teal-700" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       <section className="border-t border-carbon/10 py-16 lg:py-20">
         <div className="container-site grid gap-10 lg:grid-cols-2">
           <div>
             <h2 className="text-2xl font-semibold">How we engage</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">
-              We respond to sources-sought notices, RFIs and solicitations that align with our capabilities, and we welcome capability briefings with program offices and small business specialists. We pursue work as a prime where requirement size and scope fit our capacity, and as a subcontractor or team member to prime contractors.
+              We respond to sources-sought notices, RFIs and solicitations that align with our capabilities, and we welcome briefings with program offices. We pursue work directly and as part of prime-led teams.
             </p>
           </div>
           <div>
-            <h2 className="text-2xl font-semibold">Past performance</h2>
+            <h2 className="text-2xl font-semibold">Working with prime contractors</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">
-              Cyfendry publishes past performance only when it is verified and releasable. Information about relevant experience of our team, and references where available, can be provided in response to a specific requirement.
+              We join prime-led teams where our expertise in security, governance and AI strengthens the solution, with clear roles and workshare agreed before submission.
             </p>
           </div>
         </div>
       </section>
-      <CtaBand title="Have a requirement or sources-sought notice?" primary={{ label: "Procurement Contact", href: "/government-contracting/procurement-contact" }} />
+      <CtaBand title="Have a requirement or sources-sought notice?" primary={{ label: "Send a procurement inquiry", href: "/government-contracting/procurement-contact" }} />
     </>
   );
 }
 
-function Row({ k, v, mono }: { k: string; v: string; mono?: boolean }) {
-  return (
-    <div className="grid gap-1 py-3.5 sm:grid-cols-5 sm:gap-4">
-      <dt className="text-sm font-medium text-graphite-500 sm:col-span-2 sm:text-[15px]">{k}</dt>
-      <dd className={`text-carbon sm:col-span-3 ${mono ? "font-mono" : ""}`}>{v}</dd>
-    </div>
-  );
-}

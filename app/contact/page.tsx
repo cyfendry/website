@@ -40,7 +40,7 @@ export default function ContactPage() {
             </ul>
           </aside>
           <div className="bg-chalk p-6 sm:p-10 lg:col-span-7 lg:col-start-6">
-            <InquiryForm type="contact" fallbackEmail={company.email} title="Send an inquiry" />
+            <InquiryForm type="contact" title="Send an inquiry" />
           </div>
         </div>
       </section>

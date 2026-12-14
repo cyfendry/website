@@ -22,7 +22,7 @@ export default function MarketsPage() {
         <div className="grid gap-px bg-carbon/10 md:grid-cols-2">
           <Link href="/public-sector" className="group flex flex-col bg-carbon p-8 md:col-span-2 lg:p-10">
             <h2 className="text-2xl font-semibold text-white group-hover:text-teal-400">Public Sector contracting</h2>
-            <p className="mt-3 max-w-[70ch] leading-relaxed text-graphite-300">Government capabilities, identifiers, NAICS codes, our capability statement and procurement contacts in one place.</p>
+            <p className="mt-3 max-w-[70ch] leading-relaxed text-graphite-300">Cybersecurity, governance, AI and mission support for federal, state and local agencies.</p>
             <span className="link-arrow-dark mt-6">Public Sector <Arrow /></span>
           </Link>
           {markets.map((m) => (

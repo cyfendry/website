@@ -1,6 +1,6 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/ui";
-import { company } from "@/lib/company";
 
 export const metadata: Metadata = { title: "Privacy Policy", description: "How Cyfendry collects, uses and protects information submitted through this website.", alternates: { canonical: "/privacy-policy" } };
 
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
           <h2>Retention and security</h2>
           <p>We keep inquiry information only as long as needed for the purpose it was provided or as required by law, and we protect it with reasonable administrative and technical safeguards.</p>
           <h2>Your choices</h2>
-          <p>You may ask us to access, correct or delete information you have submitted by emailing <a href={`mailto:${company.email}`} className="text-teal-700 underline">{company.email}</a>.</p>
+          <p>You may ask us to access, correct or delete information you have submitted by <Link href="/contact" className="text-teal-700 underline">contacting us</Link>.</p>
           <h2>Changes</h2>
           <p>We may update this policy and will post the revised version on this page with a new date.</p>
         </div>

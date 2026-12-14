@@ -1,6 +1,6 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/ui";
-import { company } from "@/lib/company";
 
 export const metadata: Metadata = { title: "Accessibility Statement", description: "Cyfendry's commitment to digital accessibility and WCAG 2.2 AA conformance.", alternates: { canonical: "/accessibility" } };
 
@@ -23,9 +23,8 @@ export default function AccessibilityPage() {
             <li>Data presented in tables with proper headers</li>
           </ul>
           <h2>Known limitations</h2>
-          <p>The printable capability statement is designed as a single-page visual document. An accessible text version of its content is available throughout this website and on request.</p>
           <h2>Feedback</h2>
-          <p>If you encounter a barrier on this website, please contact us at <a href={`mailto:${company.email}`} className="text-teal-700 underline">{company.email}</a> or {company.phone}. Describe the page and the problem, and we will respond and provide the information in an accessible format.</p>
+          <p>If you encounter a barrier on this website, please <Link href="/contact" className="text-teal-700 underline">contact us</Link>. Describe the page and the problem, and we will respond and provide the information in an accessible format.</p>
         </div>
       </section>
     </>

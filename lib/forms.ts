@@ -28,7 +28,7 @@ export const formTypes = {
         type: "select",
         required: true,
         half: true,
-        options: ["Government requirement / RFI / RFP", "Capability briefing", "Teaming or subcontracting", "Capability statement request", "Careers", "Other"],
+        options: ["Government requirement / RFI / RFP", "Capability briefing", "Teaming or subcontracting", "Careers", "Other"],
       },
       { name: "message", label: "How can we help?", type: "textarea", required: true },
     ] as FieldDef[],

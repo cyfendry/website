@@ -2,22 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
 import { publishedServices } from "@/lib/capabilities";
-import { naicsCodes } from "@/lib/company";
 import { missionSupport as m } from "@/lib/public-sector";
 
 export const metadata: Metadata = {
   title: "Mission Support",
-  description: `${m.summary} Program management, process improvement, documentation and contract-specific training for government programs.`,
+  description: `${m.summary} Program management, process improvement, documentation and training for public-sector programs.`,
   alternates: { canonical: "/public-sector/mission-support" },
 };
 
 export default function MissionSupportPage() {
-  const codes = naicsCodes.filter((n) => n.published && m.naics.includes(n.code));
   return (
     <>
       <PageHero title="Mission support" intro={m.summary} crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
         <Link href="/government-contracting/procurement-contact" className="btn bg-teal text-carbon hover:bg-teal-400">Procurement inquiry <Arrow /></Link>
-        <Link href="/government-contracting/capability-statement" className="btn-outline-light">Capability Statement</Link>
       </PageHero>
       <section className="bg-chalk py-20 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12">
@@ -47,7 +44,7 @@ export default function MissionSupportPage() {
         </div>
       </section>
       <section className="border-t border-carbon/10 py-20">
-        <div className="container-site grid gap-12 md:grid-cols-3">
+        <div className="container-site grid gap-12 md:grid-cols-2">
           <div>
             <h2 className="subhead mb-4">Frameworks and guidance</h2>
             <CheckList items={m.frameworks} />
@@ -56,19 +53,9 @@ export default function MissionSupportPage() {
             <h2 className="subhead mb-4">Typical deliverables</h2>
             <CheckList items={m.deliverables} />
           </div>
-          <div>
-            <h2 className="subhead mb-4">Related NAICS codes</h2>
-            <ul className="space-y-3">
-              {codes.map((n) => (
-                <li key={n.code} className="text-[15px]">
-                  <span className="font-mono text-carbon">{n.code}</span> <span className="text-graphite-600">— {n.title}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
       </section>
-      <CtaBand title="Have a requirement or sources-sought notice?" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Procurement contact", href: "/government-contracting/procurement-contact" }} />
+      <CtaBand title="Have a requirement or sources-sought notice?" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Send a procurement inquiry", href: "/government-contracting/procurement-contact" }} />
     </>
   );
 }

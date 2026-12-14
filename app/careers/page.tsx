@@ -31,7 +31,7 @@ export default function CareersPage() {
           <div className="bg-chalk p-6 sm:p-8 lg:col-span-7 lg:col-start-6">
             <h2 className="text-2xl font-semibold">Join our talent network</h2>
             <p className="mb-6 mt-2 text-sm text-graphite-600">There are no open positions posted at this time. Submissions are kept on file for upcoming requirements.</p>
-            <InquiryForm type="careers" fallbackEmail={company.email} />
+            <InquiryForm type="careers" />
           </div>
         </div>
       </section>

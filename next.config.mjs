@@ -6,7 +6,13 @@ const legacyRedirects = [
   ["/services", "/capabilities"],
   ["/workforce", "/academy"],
   ["/government", "/public-sector"],
-  ["/capability-statement", "/government-contracting/capability-statement"],
+  ["/capability-statement", "/public-sector"],
+  // Registration detail pages retired.
+  ["/government-contracting/capability-statement/document", "/public-sector"],
+  ["/government-contracting/capability-statement", "/public-sector"],
+  ["/government-contracting/company-identifiers", "/public-sector"],
+  ["/government-contracting/naics-codes", "/public-sector"],
+  ["/government-contracting/socioeconomic-designations", "/public-sector"],
   // Corporate repositioning (keep in sync with capabilityRedirects in lib/capabilities.ts).
   ["/government-contracting", "/public-sector"],
   ["/capabilities/cybersecurity-risk-compliance", "/capabilities/cybersecurity-assurance"],

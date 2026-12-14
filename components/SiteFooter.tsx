@@ -19,10 +19,9 @@ const columns = [
   {
     title: "Public Sector",
     links: [
-      { label: "Contracting Information", href: "/public-sector" },
+      { label: "Public Sector Overview", href: "/public-sector" },
       { label: "Mission Support", href: "/public-sector/mission-support" },
-      { label: "Capability Statement", href: "/government-contracting/capability-statement" },
-      { label: "Procurement Contact", href: "/government-contracting/procurement-contact" },
+      { label: "Procurement Inquiries", href: "/government-contracting/procurement-contact" },
     ],
   },
   {

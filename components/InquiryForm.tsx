@@ -1,4 +1,5 @@
 "use client";
+import { company } from "@/lib/company";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -7,7 +8,7 @@ import { formTypes, type FormType } from "@/lib/forms";
 
 type Status = "idle" | "sending" | "sent" | "fallback" | "error";
 
-export default function InquiryForm({ type, fallbackEmail, title }: { type: FormType; fallbackEmail: string; title?: string }) {
+export default function InquiryForm({ type, title }: { type: FormType; title?: string }) {
   const def = formTypes[type];
   const pathname = usePathname();
   const [status, setStatus] = useState<Status>("idle");
@@ -40,7 +41,7 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
       throw new Error("delivery");
     } catch {
       const lines = def.fields.filter((f) => payload[f.name]).map((f) => `${f.label}: ${payload[f.name]}`);
-      setMailto(`mailto:${fallbackEmail}?subject=${encodeURIComponent(def.subject)}&body=${encodeURIComponent(lines.join("\n"))}`);
+      setMailto(`mailto:${company.email}?subject=${encodeURIComponent(def.subject)}&body=${encodeURIComponent(lines.join("\n"))}`);
       setStatus("fallback");
     }
   }
@@ -64,7 +65,7 @@ export default function InquiryForm({ type, fallbackEmail, title }: { type: Form
         <p className="font-display text-xl font-semibold text-carbon">We couldn&apos;t submit the form automatically.</p>
         <p className="mt-2 max-w-[48ch] text-[15px] leading-relaxed text-graphite-600">Your details are ready to send by email. Nothing has been lost.</p>
         <a href={mailto} className="btn-carbon mt-5">
-          Send by email to {fallbackEmail}
+          Send by email
         </a>
       </div>
     );

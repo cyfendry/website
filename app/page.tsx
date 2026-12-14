@@ -154,7 +154,7 @@ export default function HomePage() {
             <Link href="/public-sector" className="group bg-carbon pb-10 pt-8 md:pl-12">
               <h3 className="type-h2 font-semibold text-white transition-colors group-hover:text-teal-400">Public Sector</h3>
               <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-graphite-300">
-                Federal, state and local agencies, directly and through prime contractors. Contracting information, NAICS codes, our capability statement and mission support are all in one place.
+                Federal, state and local agencies, directly and through prime contractors. Cybersecurity, governance, AI and mission support for agencies and the primes that serve them.
               </p>
               <span className="link-arrow-dark mt-8 text-base">Public Sector <Arrow /></span>
             </Link>

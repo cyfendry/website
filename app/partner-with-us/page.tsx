@@ -49,7 +49,7 @@ export default function PartnerPage() {
             </div>
           </div>
           <div className="bg-white p-6 sm:p-8 lg:col-span-7 lg:col-start-6">
-            <InquiryForm type="teaming" fallbackEmail={procurementEmail()} title="Share an opportunity" />
+            <InquiryForm type="teaming" title="Share an opportunity" />
           </div>
         </div>
       </section>

@@ -76,7 +76,7 @@ export default async function PartnerPathPage({ params }: Props) {
             </ul>
           </div>
           <div className="bg-white p-6 sm:p-8 lg:col-span-7 lg:col-start-6">
-            <InquiryForm type={p.formType} fallbackEmail={procurementEmail()} />
+            <InquiryForm type={p.formType} />
           </div>
         </div>
       </section>

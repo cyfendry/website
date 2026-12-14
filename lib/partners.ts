@@ -37,7 +37,7 @@ export const partnerPaths: PartnerPath[] = [
     name: "Subcontracting",
     summary: "Performing scoped workstreams under a prime contractor's program management.",
     intro: [
-      "Many requirements are best served by a prime contractor supported by specialized small businesses. Cyfendry performs subcontracts in cybersecurity, risk and compliance, AI and data governance, IT program support and professional services.",
+      "Many requirements are best served by a prime contractor supported by specialist firms. Cyfendry performs subcontracts in cybersecurity, risk and compliance, AI and data governance, IT program support and professional services.",
       "We operate to the prime's processes — timekeeping, reporting, quality management and security requirements — so that subcontracted work integrates cleanly into the program.",
     ],
     whatWeBring: [
@@ -60,11 +60,10 @@ export const partnerPaths: PartnerPath[] = [
     summary: "Longer-term relationships with firms whose capabilities complement ours.",
     intro: [
       "Some of the most effective government teams are built over time. Cyfendry is interested in strategic relationships with firms — large and small — whose capabilities complement our own, so that together we can address broader requirements than either could alone.",
-      "These relationships may include mentor-protégé discussions, recurring teaming on agency portfolios or joint capability development. Any formal program participation is pursued in accordance with the applicable program rules.",
+      "These relationships may include recurring teaming on agency portfolios or joint capability development. Any formal program participation is pursued in accordance with the applicable program rules.",
     ],
     whatWeBring: [
       { title: "Complementary capabilities", detail: "Security, risk, AI governance and program support that extend a partner's offering." },
-      { title: "Small business participation", detail: "Small business participation in pursuits, subject to applicable size standards and verified status." },
       { title: "Long-term commitment", detail: "Investment in understanding partner customers, processes and quality standards." },
     ],
     whatWeLookFor: ["Complementary rather than overlapping capabilities", "Shared target customers or vehicles", "Compatible quality and compliance standards", "Interest in a multi-opportunity relationship"],
