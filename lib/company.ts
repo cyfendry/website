@@ -1,5 +1,5 @@
 /**
- * Cyfendry Group — single source of truth for company facts.
+ * Cyfendry — single source of truth for company facts.
  *
  * Every public claim about identifiers, certifications, NAICS codes and
  * leadership is driven from this file. Anything that has not been validated
@@ -12,8 +12,9 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://cyfendry.com").replace(/\/$/, "");
 
 export const company = {
-  brand: "Cyfendry Group",
+  brand: "Cyfendry",
   shortName: "Cyfendry",
+  // Registered legal name. Shown only in government identifier fields so buyers can match SAM.gov.
   legalName: "Cyfendry Group LLC",
   tagline: "Progress without compromise.",
   positioning: "Technology, Security & Intelligence",

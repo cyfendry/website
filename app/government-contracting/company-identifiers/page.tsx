@@ -5,7 +5,7 @@ import { company, publishedIdentifiers, samRegistration, primaryNaics } from "@/
 
 export const metadata: Metadata = {
   title: "Company Identifiers",
-  description: "Cyfendry Group LLC company identifiers: legal name, Unique Entity ID (UEI), CAGE code and SAM.gov registration.",
+  description: "Cyfendry company identifiers: legal name, Unique Entity ID (UEI), CAGE code and SAM.gov registration.",
   alternates: { canonical: "/government-contracting/company-identifiers" },
 };
 
@@ -23,12 +23,12 @@ export default function IdentifiersPage() {
   ];
   return (
     <>
-      <PageHero title="Company identifiers" intro="Identifiers for Cyfendry Group LLC, the legal entity behind the Cyfendry brand." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Company Identifiers" }]} />
+      <PageHero title="Company identifiers" intro="Identifiers and registration details for Cyfendry." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Company Identifiers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <table className="w-full text-left">
-              <caption className="sr-only">Cyfendry Group LLC identifiers</caption>
+              <caption className="sr-only">Cyfendry identifiers</caption>
               <tbody className="block divide-y divide-carbon/10 border-y border-carbon/10 sm:table-row-group">
                 {rows.map(([k, v, note, mono]) => (
                   <tr key={k} className="block align-top sm:table-row">
@@ -45,7 +45,7 @@ export default function IdentifiersPage() {
           <aside className="lg:col-span-3 lg:col-start-10">
             <div className="border-t border-carbon/15 pt-6 text-[15px] leading-relaxed text-graphite-600">
               <h2 className="subhead mb-3">Contracting entity</h2>
-              <p>Awards, invoices and registrations are made to {company.legalName}.</p>
+              <p>Awards, invoices and registrations use the legal business name shown in SAM.gov.</p>
               <Link href="/government-contracting/procurement-contact" className="link-arrow mt-4">Procurement contact</Link>
             </div>
           </aside>

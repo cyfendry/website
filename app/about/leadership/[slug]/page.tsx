@@ -36,7 +36,7 @@ export default async function LeaderPage({ params }: Props) {
           name: l.name,
           jobTitle: l.title,
           image: `${SITE_URL}${l.photo}`,
-          worksFor: { "@type": "Organization", name: company.legalName, url: SITE_URL },
+          worksFor: { "@type": "Organization", name: company.shortName, url: SITE_URL },
         }}
       />
       <section className="bg-carbon">

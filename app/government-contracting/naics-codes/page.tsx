@@ -7,7 +7,7 @@ import { publishedCapabilities } from "@/lib/capabilities";
 
 export const metadata: Metadata = {
   title: "NAICS Codes",
-  description: "NAICS codes for Cyfendry Group LLC, including primary NAICS 541512, mapped to cybersecurity, IT, AI governance and mission support capabilities.",
+  description: "NAICS codes for Cyfendry, including primary NAICS 541512, mapped to cybersecurity, IT, AI governance and mission support capabilities.",
   alternates: { canonical: "/government-contracting/naics-codes" },
 };
 
@@ -16,7 +16,7 @@ export default function NaicsPage() {
   const caps = publishedCapabilities();
   return (
     <>
-      <PageHero title="NAICS codes" intro="The North American Industry Classification System codes under which Cyfendry Group pursues government technology and professional services work." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "NAICS Codes" }]} />
+      <PageHero title="NAICS codes" intro="The North American Industry Classification System codes under which Cyfendry pursues government technology and professional services work." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "NAICS Codes" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site">
           <ScrollX label="NAICS codes table">

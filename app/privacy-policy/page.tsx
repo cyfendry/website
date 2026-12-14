@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui";
 import { company } from "@/lib/company";
 
-export const metadata: Metadata = { title: "Privacy Policy", description: "How Cyfendry Group collects, uses and protects information submitted through this website.", alternates: { canonical: "/privacy-policy" } };
+export const metadata: Metadata = { title: "Privacy Policy", description: "How Cyfendry collects, uses and protects information submitted through this website.", alternates: { canonical: "/privacy-policy" } };
 
 const UPDATED = "December 5, 2026";
 
@@ -12,7 +12,7 @@ export default function PrivacyPage() {
       <PageHero title="Privacy Policy" intro={`Last updated ${UPDATED}`} crumbs={[{ label: "Privacy Policy" }]} />
       <section className="py-14">
         <div className="container-site prose-site max-w-3xl">
-          <p>This policy explains how {company.legalName} (&ldquo;Cyfendry,&rdquo; &ldquo;we&rdquo;) handles information collected through this website. It does not govern information we handle on behalf of customers under contract, which is subject to the applicable contract terms.</p>
+          <p>This policy explains how Cyfendry (&ldquo;we&rdquo;) handles information collected through this website. It does not govern information we handle on behalf of customers under contract, which is subject to the applicable contract terms.</p>
           <h2>Information we collect</h2>
           <ul>
             <li><strong>Information you provide.</strong> When you submit a form, we collect the details you enter, such as your name, organization, title, email address, phone number and message.</li>

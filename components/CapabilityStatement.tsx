@@ -54,7 +54,7 @@ export default function CapabilityStatement() {
           <section>
             <h2 className="mb-1.5 font-display text-[12px] font-semibold uppercase tracking-[0.14em] text-teal-700">Company overview</h2>
             <p>
-              {company.legalName} provides cybersecurity, information technology, AI and data governance, and professional and mission support services to
+              {company.shortName} provides cybersecurity, information technology, AI and data governance, and professional and mission support services to
               government agencies and federal contracting partners. Headquartered in {company.headquarters}, Cyfendry delivers standards-based work products
               through practitioner-led teams and disciplined program management.
             </p>

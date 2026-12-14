@@ -6,7 +6,7 @@ import { capabilityStatement, procurementEmail } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Capability Statement",
-  description: "Download or request the Cyfendry Group capability statement: core competencies, differentiators, NAICS codes, company identifiers and contracting contact.",
+  description: "Download or request the Cyfendry capability statement: core competencies, differentiators, NAICS codes, company identifiers and contracting contact.",
   alternates: { canonical: "/government-contracting/capability-statement" },
 };
 
@@ -16,7 +16,7 @@ export default function CapabilityStatementPage() {
     <>
       <PageHero
         title="Capability statement"
-        intro="A one-page summary of Cyfendry Group's competencies, differentiators, NAICS codes, identifiers and contracting contact — formatted for market research files and teaming discussions."
+        intro="A one-page summary of Cyfendry's competencies, differentiators, NAICS codes, identifiers and contracting contact — formatted for market research files and teaming discussions."
         crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Capability Statement" }]}
       >
         {approved ? (

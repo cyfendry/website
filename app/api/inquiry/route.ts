@@ -58,7 +58,7 @@ export async function POST(req: Request) {
   const email = typeof data.email === "string" ? oneLine(data.email) : "";
 
   const result = await deliverInquiry({
-    site: "Cyfendry Group",
+    site: "Cyfendry",
     subject: oneLine(`[cyfendry.com] ${def.subject} — ${fields["Organization"] || fields["Full name"] || ""}`).slice(0, 200),
     fields,
     replyTo: EMAIL.test(email) ? email : undefined,

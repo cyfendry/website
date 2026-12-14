@@ -8,7 +8,7 @@ import { missionSupport } from "@/lib/public-sector";
 
 export const metadata: Metadata = {
   title: "Public Sector & Government Contracting",
-  description: "Cybersecurity, governance, AI and mission support for federal, state and local government. Government contracting information for Cyfendry Group LLC: UEI, CAGE code, NAICS codes, capability statement and procurement contact.",
+  description: "Cybersecurity, governance, AI and mission support for federal, state and local government. Government contracting information for Cyfendry: UEI, CAGE code, NAICS codes, capability statement and procurement contact.",
   alternates: { canonical: "/public-sector" },
 };
 
@@ -27,7 +27,7 @@ export default function PublicSectorPage() {
     <>
       <PageHero
         title="Public Sector"
-        intro="Cybersecurity, governance, AI and mission support for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors. Contracting information for Cyfendry Group LLC is below."
+        intro="Cybersecurity, governance, AI and mission support for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors. Contracting information for Cyfendry is below."
         crumbs={[{ label: "Public Sector" }]}
       >
         <Link href="/government-contracting/procurement-contact" className="btn-primary">Procurement inquiry <Arrow /></Link>
@@ -76,7 +76,7 @@ export default function PublicSectorPage() {
           <div className="lg:col-span-5">
             <h2 className="type-h2 font-semibold">Contracting information</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">
-              {company.legalName} is a {company.stateOfOrganization} limited liability company headquartered in {company.headquarters}. It contracts, invoices and is registered in SAM.gov under its legal name.
+              Cyfendry is headquartered in {company.headquarters} and registered in SAM.gov. Identifiers, NAICS codes and registration details are below.
             </p>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">

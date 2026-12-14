@@ -23,7 +23,7 @@ export default async function InsightPage({ params }: Props) {
   const more = insights.filter((i) => i.slug !== a.slug);
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek, datePublished: a.date, author: { "@type": "Organization", name: "Cyfendry Group" }, publisher: { "@type": "Organization", name: "Cyfendry Group" }, mainEntityOfPage: `${SITE_URL}/insights/${a.slug}` }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.dek, datePublished: a.date, author: { "@type": "Organization", name: "Cyfendry" }, publisher: { "@type": "Organization", name: "Cyfendry" }, mainEntityOfPage: `${SITE_URL}/insights/${a.slug}` }} />
       <article>
         <header className="border-b border-carbon/10 bg-chalk">
           <div className="container-site max-w-4xl py-14 lg:py-20">
@@ -31,7 +31,7 @@ export default async function InsightPage({ params }: Props) {
             <p className="eyebrow mb-4">{a.topic}</p>
             <h1 className="type-h1 font-semibold">{a.title}</h1>
             <p className="mt-5 text-xl leading-relaxed text-graphite-600">{a.dek}</p>
-            <p className="mt-6 text-sm text-graphite-600">Cyfendry Group · {new Date(a.date + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} · {a.readingTime}</p>
+            <p className="mt-6 text-sm text-graphite-600">Cyfendry · {new Date(a.date + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} · {a.readingTime}</p>
           </div>
         </header>
         <div className="container-site max-w-3xl py-14 text-[17px]">

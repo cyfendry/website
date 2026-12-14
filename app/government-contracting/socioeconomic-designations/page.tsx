@@ -5,7 +5,7 @@ import { publishedDesignations } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Socioeconomic Designations",
-  description: "Verified socioeconomic designations for Cyfendry Group LLC.",
+  description: "Verified socioeconomic designations for Cyfendry.",
   alternates: { canonical: "/government-contracting/socioeconomic-designations" },
 };
 

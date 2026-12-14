@@ -5,7 +5,7 @@ import { insights } from "@/lib/insights";
 
 export const metadata: Metadata = {
   title: "Insights",
-  description: "Perspectives from Cyfendry Group on cybersecurity, risk management, AI governance and government teaming.",
+  description: "Perspectives from Cyfendry on cybersecurity, risk management, AI governance and government teaming.",
   alternates: { canonical: "/insights" },
 };
 

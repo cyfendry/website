@@ -5,7 +5,7 @@ import { company } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Careers at Cyfendry Group: cybersecurity, risk and compliance, IT, AI governance and program management roles supporting government programs.",
+  description: "Careers at Cyfendry: cybersecurity, risk and compliance, IT, AI governance and program management roles supporting government programs.",
   alternates: { canonical: "/careers" },
 };
 
@@ -25,7 +25,7 @@ export default function CareersPage() {
             <h3 className="subhead mb-4 mt-10">What we look for</h3>
             <CheckList items={["Relevant professional credentials and verifiable experience", "Ability to meet contract requirements, including any clearance or suitability requirements", "Clear written communication", "Commitment to accuracy and accountability"]} />
             <p className="mt-10 text-sm leading-relaxed text-graphite-500">
-              {company.legalName} is an equal opportunity employer. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other protected characteristic.
+              {company.shortName} is an equal opportunity employer. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other protected characteristic.
             </p>
           </div>
           <div className="bg-chalk p-6 sm:p-8 lg:col-span-7 lg:col-start-6">

@@ -26,7 +26,7 @@ export default function AcademyPage() {
           <p className="type-h2 font-display font-semibold text-carbon lg:col-span-5">Technology only moves as fast as the people who use it.</p>
           <div className="space-y-5 text-lg leading-relaxed text-graphite-600 lg:col-span-6 lg:col-start-7">
             <p>
-              Cyfendry Academy is the education practice of Cyfendry Group. It draws on the same expertise as our advisory work in cybersecurity, governance and AI, and turns it into training teams can apply on the job.
+              Cyfendry Academy is the education practice of Cyfendry. It draws on the same expertise as our advisory work in cybersecurity, governance and AI, and turns it into training teams can apply on the job.
             </p>
             <p>
               We deliver training for organizations and their teams, and as part of contracts where a program calls for it. Content is tailored to your systems, policies and roles rather than delivered off the shelf.

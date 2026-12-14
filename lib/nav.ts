@@ -26,7 +26,7 @@ export const navGroups: NavGroup[] = [
     href: "/about",
     intro: "Who we are, who leads the firm and how we build capability.",
     items: [
-      { label: "Our Company", href: "/about", description: "Cyfendry Group LLC and how we work." },
+      { label: "Our Company", href: "/about", description: "Cyfendry and how we work." },
       { label: "Leadership", href: "/about/leadership" },
       { label: "Cyfendry Academy", href: "/academy", description: "Workforce development and professional education." },
       { label: "Partnerships", href: "/partner-with-us" },

@@ -7,7 +7,7 @@ import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Cyfendry Group LLC is a Dallas-based technology and professional services firm working across cybersecurity, governance, artificial intelligence and modernization for commercial and public-sector organizations.",
+  description: "Cyfendry is a Dallas-based technology and professional services firm working across cybersecurity, governance, artificial intelligence and modernization for commercial and public-sector organizations.",
   alternates: { canonical: "/about" },
 };
 
@@ -29,7 +29,6 @@ export default function AboutPage() {
           <aside className="lg:col-span-4 lg:col-start-9">
             <dl className="divide-y divide-carbon/10 border-y border-carbon/10 text-[15px]">
               {[
-                ["Legal entity", company.legalName],
                 ["Headquarters", company.headquarters],
                 ["Focus", "Cybersecurity, governance, AI and technology modernization"],
                 ["Serving", "Commercial and public sector"],

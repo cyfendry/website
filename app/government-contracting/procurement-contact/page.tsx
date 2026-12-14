@@ -6,7 +6,7 @@ import { company, procurementEmail, publishedIdentifiers } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Procurement Contact",
-  description: "Contact Cyfendry Group about RFIs, sources-sought notices, solicitations and capability briefings.",
+  description: "Contact Cyfendry about RFIs, sources-sought notices, solicitations and capability briefings.",
   alternates: { canonical: "/government-contracting/procurement-contact" },
 };
 

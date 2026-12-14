@@ -3,7 +3,7 @@ import { CtaBand, PageHero } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Mission, Vision & Values",
-  description: "The mission, vision and values of Cyfendry Group: integrity, precision, accountability and resilience.",
+  description: "The mission, vision and values of Cyfendry: integrity, precision, accountability and resilience.",
   alternates: { canonical: "/about/mission-vision-values" },
 };
 

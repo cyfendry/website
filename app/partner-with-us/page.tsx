@@ -7,7 +7,7 @@ import { procurementEmail } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Partner With Us",
-  description: "Teaming, subcontracting and strategic partnership opportunities with Cyfendry Group for government cybersecurity, IT, AI governance and mission support requirements.",
+  description: "Teaming, subcontracting and strategic partnership opportunities with Cyfendry for government cybersecurity, IT, AI governance and mission support requirements.",
   alternates: { canonical: "/partner-with-us" },
 };
 
@@ -16,7 +16,7 @@ export default function PartnerPage() {
     <>
       <PageHero
         title="Teaming and partnership for government requirements"
-        intro="Cyfendry Group partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance."
+        intro="Cyfendry partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance."
         crumbs={[{ label: "Partner With Us" }]}
       />
       <section className="py-16 lg:py-20">

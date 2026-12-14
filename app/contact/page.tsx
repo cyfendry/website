@@ -6,14 +6,14 @@ import { company, publishedIdentifiers } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact Cyfendry Group about government requirements, capability briefings, teaming and partnerships.",
+  description: "Contact Cyfendry about government requirements, capability briefings, teaming and partnerships.",
   alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
   return (
     <>
-      <PageHero title="Contact Cyfendry Group" intro="We welcome inquiries from contracting officers, program managers, procurement teams, prime contractors and prospective teaming partners." crumbs={[{ label: "Contact" }]} />
+      <PageHero title="Contact Cyfendry" intro="We welcome inquiries from contracting officers, program managers, procurement teams, prime contractors and prospective teaming partners." crumbs={[{ label: "Contact" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <aside className="space-y-8 lg:col-span-4">

@@ -88,7 +88,7 @@ export default function SiteFooter() {
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href="/privacy-policy" className="transition-colors hover:text-white">Privacy Policy</Link>
             <Link href="/accessibility" className="transition-colors hover:text-white">Accessibility</Link>
-            <span>© {new Date().getFullYear()} {company.legalName}</span>
+            <span>© {new Date().getFullYear()} Cyfendry. All rights reserved.</span>
           </div>
         </div>
       </div>

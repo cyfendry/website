@@ -91,7 +91,7 @@ export const markets: Market[] = [
     summary: "State agencies, counties, municipalities and public authorities.",
     intro: [
       "State and local governments face many of the same threats as federal agencies with smaller teams and budgets. They also manage federal grant obligations, state privacy and security statutes, and public accountability for technology spending.",
-      "Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance — including in Texas, where Cyfendry Group is headquartered.",
+      "Cyfendry supports state and local organizations with right-sized security programs, policy development and technology governance — including in Texas, where Cyfendry is headquartered.",
     ],
     priorities: [
       { title: "Security program maturity", detail: "Building a documented, measurable security program with limited staff." },
