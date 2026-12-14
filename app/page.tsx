@@ -27,6 +27,7 @@ export default function HomePage() {
     <>
       {/* 1. Hero: motion sits behind the headline at every size */}
       <section className="on-dark relative isolate flex -mt-16 min-h-[100svh] items-end overflow-hidden bg-signature lg:-mt-[72px]">
+        <div className="pointer-events-none absolute -bottom-1/3 -left-1/4 -z-10 h-[60rem] w-[60rem] max-w-none rounded-full bg-[radial-gradient(circle,rgba(2,26,98,0.55),transparent_62%)]" aria-hidden="true" />
         <IntelligenceMesh className="-z-10" color="#008D83" highlight="#53D5C3" controlLabel="background animation" />
         <div
           className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.9)_0%,rgba(17,19,19,0.35)_55%,transparent_80%)] max-md:bg-[linear-gradient(0deg,rgba(17,19,19,0.92)_30%,rgba(17,19,19,0.15)_85%)]"
