@@ -83,9 +83,9 @@ void main() {
   vec4 mv = modelViewMatrix * vec4(p, 1.0);
   vGlow = pulse(aGrid);
   // Strands dissolve at their ends and recede into darkness with depth.
-  float ends = smoothstep(0.0, 0.16, aGrid.x) * smoothstep(1.0, 0.8, aGrid.x);
-  float sides = smoothstep(0.0, 0.12, aGrid.y) * smoothstep(1.0, 0.88, aGrid.y);
-  float depth = smoothstep(19.0, 4.0, -mv.z);
+  float ends = smoothstep(0.0, 0.16, aGrid.x) * (1.0 - smoothstep(0.8, 1.0, aGrid.x));
+  float sides = smoothstep(0.0, 0.12, aGrid.y) * (1.0 - smoothstep(0.88, 1.0, aGrid.y));
+  float depth = (1.0 - smoothstep(4.0, 19.0, -mv.z));
   vFade = ends * sides * depth;
   gl_Position = projectionMatrix * mv;
 }
@@ -102,10 +102,11 @@ varying float vFade;
 void main() {
   vec2 sp = gl_FragCoord.xy / uRes;
   vec2 d = (sp - uFocus) * vec2(uRes.x / uRes.y, 1.0);
-  float vignette = smoothstep(1.15, 0.15, length(d));
+  float vignette = (1.0 - smoothstep(0.35, 1.45, length(d)));
   vec3 col = mix(uColor, uHot, clamp(vGlow, 0.0, 1.0));
-  float a = uOpacity * vFade * vignette * (0.7 + vGlow * 1.8);
-  gl_FragColor = vec4(col * a, a);
+  float a = uOpacity * vFade * vignette * (1.0 + vGlow * 1.3);
+  // Additive blending already scales by alpha, so the colour is not premultiplied.
+  gl_FragColor = vec4(col, a);
 }
 `;
 
@@ -123,8 +124,8 @@ void main() {
   // Only a few intersections are lit at any time.
   float flicker = 0.5 + 0.5 * sin(uPhase * 3.0 + aRand * 6.2832);
   vGlow = pulse(aGrid) + smoothstep(0.82, 1.0, flicker * aRand) * 0.6;
-  float ends = smoothstep(0.0, 0.2, aGrid.x) * smoothstep(1.0, 0.78, aGrid.x);
-  float depth = smoothstep(19.0, 5.0, -mv.z);
+  float ends = smoothstep(0.0, 0.2, aGrid.x) * (1.0 - smoothstep(0.78, 1.0, aGrid.x));
+  float depth = (1.0 - smoothstep(5.0, 19.0, -mv.z));
   vFade = ends * depth;
   gl_PointSize = uPx * (1.0 + vGlow * 2.2) * (9.0 / -mv.z);
   gl_Position = projectionMatrix * mv;
@@ -140,12 +141,12 @@ varying float vGlow;
 varying float vFade;
 void main() {
   vec2 c = gl_PointCoord - 0.5;
-  float disc = smoothstep(0.5, 0.0, length(c));
+  float disc = (1.0 - smoothstep(0.0, 0.5, length(c)));
   vec2 sp = gl_FragCoord.xy / uRes;
   vec2 d = (sp - uFocus) * vec2(uRes.x / uRes.y, 1.0);
-  float vignette = smoothstep(1.0, 0.2, length(d));
-  float a = uOpacity * disc * disc * vFade * vignette * clamp(vGlow, 0.0, 1.0);
-  gl_FragColor = vec4(uHot * a, a);
+  float vignette = (1.0 - smoothstep(0.35, 1.3, length(d)));
+  float a = uOpacity * disc * disc * vFade * vignette * clamp(0.22 + vGlow, 0.0, 1.0);
+  gl_FragColor = vec4(uHot, a);
 }
 `;
 
@@ -249,11 +250,11 @@ export function createMesh(canvas: HTMLCanvasElement, opts: MeshOptions = {}): M
   const group = new Group();
   // Primary sheet.
   const geoA = sheetGeometry(strands, segments, cross);
-  const matA = material(LINE_VERT, LINE_FRAG, { uSeed: { value: 0.0 }, uSize: { value: [15, 7] }, uAmp: { value: 1.25 }, uOpacity: { value: tier === "high" ? 0.62 : 0.7 } });
+  const matA = material(LINE_VERT, LINE_FRAG, { uSeed: { value: 0.0 }, uSize: { value: [15, 7] }, uAmp: { value: 1.25 }, uOpacity: { value: tier === "high" ? 0.95 : 1.0 } });
   const sheetA = new LineSegments(geoA, matA);
   // A sparser sheet behind it for depth.
   const geoB = sheetGeometry(Math.round(strands * 0.55), Math.round(segments * 0.8), cross + 3);
-  const matB = material(LINE_VERT, LINE_FRAG, { uSeed: { value: 11.3 }, uSize: { value: [18, 8] }, uAmp: { value: 1.5 }, uOpacity: { value: 0.22 } });
+  const matB = material(LINE_VERT, LINE_FRAG, { uSeed: { value: 11.3 }, uSize: { value: [18, 8] }, uAmp: { value: 1.5 }, uOpacity: { value: 0.4 } });
   const sheetB = new LineSegments(geoB, matB);
   sheetB.position.set(0.6, -0.5, -3.2);
   sheetB.rotation.set(0.25, 0.2, -0.12);
