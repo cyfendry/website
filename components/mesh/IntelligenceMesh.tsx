@@ -8,6 +8,8 @@ type Props = MeshOptions & {
   className?: string;
   /** Label for the pause control; describes what is moving. */
   controlLabel?: string;
+  /** Called when the visitor pauses or resumes the animation. */
+  onPausedChange?: (paused: boolean) => void;
 };
 
 /**
@@ -15,7 +17,7 @@ type Props = MeshOptions & {
  * (also the reduced-motion and no-WebGL fallback), then fades the live scene in.
  * Three.js loads after the page is idle, so headline and calls to action never wait.
  */
-export default function IntelligenceMesh({ className = "", controlLabel = "background animation", ...opts }: Props) {
+export default function IntelligenceMesh({ className = "", controlLabel = "background animation", onPausedChange, ...opts }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const meshRef = useRef<MeshHandle | null>(null);
@@ -24,6 +26,8 @@ export default function IntelligenceMesh({ className = "", controlLabel = "backg
   const [paused, setPaused] = useState(false);
   const pausedRef = useRef(false);
   const visibleRef = useRef(true);
+  const colorsRef = useRef({ color: opts.color, highlight: opts.highlight });
+  colorsRef.current = { color: opts.color, highlight: opts.highlight };
 
   const sync = () => {
     const m = meshRef.current;
@@ -45,7 +49,7 @@ export default function IntelligenceMesh({ className = "", controlLabel = "backg
       if (disposed || !isWebGLAvailable()) return;
       let mesh: MeshHandle;
       try {
-        mesh = createMesh(canvas, opts);
+        mesh = createMesh(canvas, { ...opts, ...colorsRef.current });
       } catch {
         return; // Keep the static drawing.
       }
@@ -103,9 +107,15 @@ export default function IntelligenceMesh({ className = "", controlLabel = "backg
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Colours can change after mount; everything else is read once.
+  useEffect(() => {
+    if (opts.color && opts.highlight) meshRef.current?.setColors(opts.color, opts.highlight);
+  }, [opts.color, opts.highlight]);
+
   const toggle = () => {
     pausedRef.current = !pausedRef.current;
     setPaused(pausedRef.current);
+    onPausedChange?.(pausedRef.current);
     sync();
   };
 

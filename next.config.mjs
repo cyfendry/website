@@ -45,6 +45,8 @@ const legacyRedirects = [
   ["/concepts/business-as-unusual", "/"],
   ["/about/operating-divisions", "/about"],
   ["/insights/what-primes-look-for-in-small-business-partners", "/insights"],
+  ["/insights/preparing-for-rmf-assessment", "/insights"],
+  ["/insights/applying-nist-ai-rmf-in-government", "/insights"],
 ];
 
 const securityHeaders = [

@@ -1,40 +1,45 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { PageHero } from "@/components/ui";
+import { CtaBand, PageHero } from "@/components/ui";
+import InsightCard from "@/components/InsightCard";
 import { insights } from "@/lib/insights";
 
 export const metadata: Metadata = {
-  title: "Insights",
-  description: "Perspectives from Cyfendry on cybersecurity, risk management, AI governance and technology modernization.",
+  title: "AI Insights",
+  description: "Practical thinking from Cyfendry on AI strategy, AI agents, governance, data and the skills that make AI work.",
   alternates: { canonical: "/insights" },
 };
 
-const fmt = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
-
 export default function InsightsPage() {
+  const [lead, ...rest] = insights;
   return (
     <>
-      <PageHero title="Perspectives" intro="Practical thinking from the Cyfendry team on AI agents, enterprise AI adoption, workforce readiness, technology modernization, cybersecurity and governance." crumbs={[{ label: "Insights" }]} />
-      <section className="py-16 lg:py-20">
+      <PageHero
+        title="Insights"
+        intro="Practical thinking on putting AI to work: strategy, agents, governance, data and the skills that hold it all together."
+        crumbs={[{ label: "Insights" }]}
+      />
+      <section className="py-16 lg:py-24">
         <div className="container-site">
-          <ul className="divide-y divide-carbon/10 border-y border-carbon/10">
-            {insights.map((a) => (
-              <li key={a.slug}>
-                <Link href={`/insights/${a.slug}`} className="group grid gap-3 py-8 md:grid-cols-12">
-                  <div className="md:col-span-3">
-                    <span className="eyebrow">{a.topic}</span>
-                    <p className="mt-2 text-sm text-graphite-600">{fmt(a.date)} · {a.readingTime}</p>
-                  </div>
-                  <div className="md:col-span-8">
-                    <h2 className="text-2xl font-medium leading-snug group-hover:text-teal-700">{a.title}</h2>
-                    <p className="mt-2 leading-relaxed text-graphite-600">{a.dek}</p>
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <h2 className="sr-only">Featured</h2>
+          <InsightCard insight={lead} size="lead" />
         </div>
       </section>
+      <section className="border-t border-carbon/10 py-16 lg:py-24">
+        <div className="container-site">
+          <h2 className="type-h3">Latest thinking</h2>
+          <div className="mt-10 grid gap-x-8 gap-y-14 sm:grid-cols-2">
+            {rest.slice(0, 2).map((i) => (
+              <InsightCard key={i.slug} insight={i} />
+            ))}
+          </div>
+          <div className="mt-14 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+            {rest.slice(2).map((i) => (
+              <InsightCard key={i.slug} insight={i} />
+            ))}
+          </div>
+        </div>
+      </section>
+      <CtaBand />
     </>
   );
 }

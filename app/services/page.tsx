@@ -16,7 +16,7 @@ export default function ServicesPage() {
     <>
       <PageHero
         title="What we do"
-        intro="Consulting, delivery and training for organizations that want their technology to do more of the work. AI comes first, and the rest of the stack comes with it."
+        intro="AI consulting, delivery and training. AI comes first; data, modernization, security, governance and skills are how we make it work."
         crumbs={[{ label: "Services" }]}
       />
 

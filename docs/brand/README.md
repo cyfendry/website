@@ -125,6 +125,13 @@ Abstract graphics plus licensed stock, always shown in black and white (the `Pho
 | `public/images/earth-night.jpg` | https://images.unsplash.com/photo-1451187580459-43490279c0fa |
 | `public/images/city-aerial.jpg` | https://images.unsplash.com/photo-1477959858617-67f85cf4f1df |
 | `public/images/collaboration.jpg` | https://images.unsplash.com/photo-1569098644584-210bcd375b59 |
+| `public/images/insights/strategy-before-tools.jpg` | https://images.unsplash.com/photo-1454165804606-c3d57bc86b40 |
+| `public/images/insights/agent-job-descriptions.jpg` | https://images.unsplash.com/photo-1518770660439-4636190af475 |
+| `public/images/insights/first-use-case.jpg` | https://images.unsplash.com/photo-1488229297570-58520851e868 |
+| `public/images/insights/living-ai-policy.jpg` | https://images.unsplash.com/photo-1558494949-ef010cbdcc31 |
+| `public/images/insights/ai-literacy-leadership.jpg` | https://images.unsplash.com/photo-1553877522-43269d4ea984 |
+| `public/images/insights/data-before-automation.jpg` | https://images.unsplash.com/photo-1550751827-4bd374c3f58b |
+| `public/og-image.jpg` | Rendered from the live homepage hero (Intelligence Mesh); original |
 | `public/people/mary-ajayi.jpg` | Supplied by Cyfendry (leadership portrait) |
 
 LinkedIn, Instagram and templates extend from this system only after the identity is approved.

@@ -5,11 +5,9 @@ import Motif, { type MotifKind } from "@/components/graphics/Motif";
 import { flagship, offerId, serviceHref, services } from "@/lib/services";
 import { audiences } from "@/lib/nav";
 import { insights } from "@/lib/insights";
+import InsightCard from "@/components/InsightCard";
 
 export const metadata = { alternates: { canonical: "/" } };
-
-const formatDate = (d: string) =>
-  new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
 /**
  * The four parts of the AI & Data service featured on the homepage. Copy restates
@@ -48,12 +46,12 @@ const aiFeatures: { title: string; body: string; cta: string; offer: string; mot
 
 export default function HomePage() {
   const others = services.filter((s) => s.slug !== flagship.slug);
-  const latest = [...insights].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2);
+  const latest = insights.slice(0, 3);
 
   return (
     <>
       {/* 1. Hero: campaign line, point of view, narrative */}
-      <HomeHero headline={<>Business as <em className="hl">unusual</em></>} />
+      <HomeHero />
 
       {/* 2. Company introduction */}
       <section className="py-24 lg:py-36">
@@ -66,7 +64,7 @@ export default function HomePage() {
           </div>
           <div className="flex flex-col justify-end lg:col-span-4 lg:col-start-9">
             <p className="text-xl leading-relaxed text-graphite sm:text-[1.375rem]">
-              Cyfendry is a business and technology consulting company bringing together curious minds and specialist expertise to help organizations solve problems, explore possibilities and improve the way they work.
+              Cyfendry is an AI consulting company. We bring together curious minds and specialist expertise to help organizations put AI to work, and to get the data, systems, security and skills underneath it right.
             </p>
             <Link href="/about" className="btn-carbon mt-9 self-start">
               More about us <Arrow />
@@ -157,25 +155,14 @@ export default function HomePage() {
       <section className="py-24 lg:py-32">
         <div className="container-site">
           <div className="flex flex-wrap items-end justify-between gap-5" data-reveal>
-            <h2 className="type-h2">Perspectives</h2>
+            <h2 className="type-h2">Featured <em className="hl">insights</em></h2>
             <Link href="/insights" className="link-arrow">All insights <Arrow /></Link>
           </div>
-          <div className="mt-12 grid gap-5 lg:grid-cols-2">
-            {latest.map((i, n) => (
-              <Link
-                key={i.slug}
-                href={`/insights/${i.slug}`}
-                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white hover:bg-carbon-800" : "on-teal bg-teal text-carbon hover:bg-teal-400"}`}
-                data-reveal
-              >
-                <span className="eyebrow">{i.topic}</span>
-                <span>
-                  <span className="block text-2xl font-medium leading-snug tracking-tight sm:text-3xl">{i.title}</span>
-                  <span className={`mt-5 block text-sm ${n === 0 ? "text-graphite-300" : "text-carbon"}`}>
-                    <time dateTime={i.date}>{formatDate(i.date)}</time> · {i.readingTime}
-                  </span>
-                </span>
-              </Link>
+          <div className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {latest.map((i) => (
+              <div key={i.slug} data-reveal>
+                <InsightCard insight={i} />
+              </div>
             ))}
           </div>
         </div>

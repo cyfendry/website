@@ -37,6 +37,8 @@ export type MeshHandle = {
   still: (t?: number) => void;
   resize: () => void;
   setPointer: (x: number, y: number) => void;
+  /** Ease the line and highlight colours to new values (instant when not running). */
+  setColors: (color: string, highlight: string) => void;
   dispose: () => void;
 };
 
@@ -222,6 +224,8 @@ export function createMesh(canvas: HTMLCanvasElement, opts: MeshOptions = {}): M
 
   const color = new Color(opts.color ?? "#008F83");
   const hot = new Color(opts.highlight ?? "#7FE0D4");
+  const colorTo = color.clone();
+  const hotTo = hot.clone();
   const focus = { x: opts.focusX ?? 0.68, y: 0.5 };
   const shared = {
     uPhase: { value: 0 },
@@ -306,6 +310,9 @@ export function createMesh(canvas: HTMLCanvasElement, opts: MeshOptions = {}): M
     const dt = last ? Math.min(now - last, 100) : 16;
     last = now;
     elapsed = (elapsed + dt / 1000) % period;
+    const k = 1 - Math.exp(-dt / 380);
+    color.lerp(colorTo, k);
+    hot.lerp(hotTo, k);
     if (!downgraded && sampled < 120) {
       sampled++;
       sampleTime += dt;
@@ -344,6 +351,15 @@ export function createMesh(canvas: HTMLCanvasElement, opts: MeshOptions = {}): M
     setPointer(x, y) {
       pointer.tx = x;
       pointer.ty = y;
+    },
+    setColors(c, h) {
+      colorTo.set(c);
+      hotTo.set(h);
+      if (!running) {
+        color.copy(colorTo);
+        hot.copy(hotTo);
+        draw(elapsed);
+      }
     },
     dispose() {
       running = false;
