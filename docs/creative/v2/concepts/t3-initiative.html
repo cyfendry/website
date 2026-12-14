@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept 3: Intelligence with initiative | Cyfendry</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{--carbon:#111313;--teal:#008D83;--teal-ink:#00756C;--lum:#53D5C3;--chalk:#F4F2ED;--g3:#A9AEAD;--g6:#5C6261}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--chalk);color:var(--carbon);-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 44px}
+  em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+  .dark em{color:var(--lum)} .light em{color:var(--teal-ink)}
+  .display{font-weight:500;font-size:clamp(3.4rem,1.8rem + 6.4vw,8.4rem);line-height:.92;letter-spacing:-.05em}
+  .display em{font-size:1.08em}
+  .h2{font-weight:500;font-size:clamp(2.2rem,1.4rem + 3vw,4.4rem);line-height:1;letter-spacing:-.04em}
+  .h2 em{font-size:1.08em}
+  .lead{font-size:clamp(1.08rem,1rem + .35vw,1.25rem);max-width:44ch;color:var(--g6)}
+  .dark .lead{color:var(--g3)}
+  .btn{display:inline-flex;gap:.7em;align-items:center;padding:1em 1.5em;font-weight:600;font-size:.95rem;border-radius:2px}
+  .btn-lum{background:var(--lum);color:var(--carbon)}
+  .btn-ghost{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4);color:#fff}
+  .btn-ink{background:var(--carbon);color:#fff}
+  .link{font-weight:600;display:inline-flex;gap:.5em;color:var(--teal-ink)}
+  .dark .link{color:var(--lum)}
+  .tag-s{font-size:.78rem;font-weight:600;letter-spacing:.02em;color:var(--teal-ink)}
+  .dark .tag-s{color:var(--lum)}
+  header{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:84px}
+  header nav{display:flex;gap:30px;font-size:.93rem;color:rgba(255,255,255,.8)}
+  header nav a:last-child{color:#fff;box-shadow:inset 0 -1.5px 0 var(--lum)}
+  .burger{display:none}
+  .hero{position:relative;min-height:100vh;background:linear-gradient(115deg,#111313 30%,#0C2D2A 70%,#0A4741 100%);color:#fff;overflow:hidden;display:flex;align-items:flex-end}
+  .hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.95}
+  .hero .wrap{position:relative;width:100%;padding-bottom:96px}
+  .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;margin-top:40px;flex-wrap:wrap}
+  section{padding:130px 0}
+  .intro{display:grid;grid-template-columns:5fr 7fr;gap:64px}
+  .stack{position:relative;height:520px}
+  .stack img{position:absolute;object-fit:cover;border-radius:2px}
+  .stack .a{width:72%;height:78%;left:0;top:0}
+  .stack .b{width:52%;height:52%;right:0;bottom:0;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+  .stack .chip{position:absolute;left:24px;bottom:28%;background:var(--carbon);color:#fff;padding:14px 18px;font-size:.85rem;max-width:240px}
+  .ai{background:var(--carbon);color:#fff;position:relative;overflow:hidden}
+  .ai::before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-300px;background:radial-gradient(circle,rgba(83,213,195,.18),transparent 60%)}
+  .ai .wrap{position:relative}
+  .ai-flow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid rgba(255,255,255,.16)}
+  .ai-flow div{padding:28px 28px 0 0;position:relative}
+  .ai-flow div::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--lum);box-shadow:0 0 18px var(--lum)}
+  .ai-flow b{display:block;font-size:1.15rem;font-weight:600;margin:10px 0 8px}
+  .ai-flow span{color:var(--g3);font-size:.95rem}
+  .stackgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:64px;background:rgba(17,19,19,.12)}
+  .stackgrid a{background:var(--chalk);padding:44px 40px 48px;display:block;transition:background .25s}
+  .stackgrid a:hover{background:#fff}
+  .stackgrid h3{font-weight:500;font-size:clamp(1.6rem,1.2rem + 1vw,2.3rem);line-height:1.08;letter-spacing:-.03em;margin:14px 0 14px;max-width:16ch}
+  .stackgrid p{color:var(--g6);max-width:42ch}
+  .serve{background:#fff}
+  .serve-row{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:56px}
+  .serve-row div{border-top:2px solid var(--carbon);padding-top:20px}
+  .serve-row p{color:var(--g6);margin-top:10px}
+  .ins{display:grid;grid-template-columns:2fr 1fr;gap:2px;margin-top:56px}
+  .ins article{padding:40px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+  .ins article:first-child{background:linear-gradient(140deg,#0C2D2A,#111313);color:#fff}
+  .ins article:last-child{background:#fff}
+  .ins h3{font-weight:500;font-size:clamp(1.4rem,1.1rem + 1vw,2.2rem);line-height:1.12;letter-spacing:-.025em}
+  .purpose{background:var(--teal);color:var(--carbon)}
+  .purpose .h2{max-width:20ch}
+  .purpose p{max-width:54ch;font-size:1.15rem;margin-top:28px}
+  .careers{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+  .contact{background:linear-gradient(115deg,#111313 30%,#0C2D2A 100%);color:#fff}
+  footer{background:var(--carbon);color:var(--g3);padding:64px 0 32px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.08)}
+  .tag{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(2.2rem,1.6rem + 2.6vw,4rem);color:#fff;margin:24px 0 48px;line-height:1}
+  .tag span{color:var(--lum)}
+  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+  .fcols h4{color:#fff;margin-bottom:12px;font-weight:600}
+  .fcols li{list-style:none;margin:7px 0}
+  .legal{display:flex;justify-content:space-between;margin-top:48px;font-size:.8rem}
+  @media(max-width:900px){
+    body{font-size:16px} .wrap{padding:0 22px}
+    header .wrap{height:64px} header nav{display:none} .burger{display:block;font-weight:600;box-shadow:inset 0 -1.5px 0 var(--lum)}
+    /* the mesh runs behind the headline on mobile; the hero is one composed screen */
+    .hero{min-height:88vh} .hero .wrap{padding-bottom:48px}
+    section{padding:84px 0}
+    .intro,.careers,.ins{grid-template-columns:1fr;gap:36px}
+    .stack{height:340px}
+    .ai-flow{grid-template-columns:1fr;border:0;border-left:1px solid rgba(255,255,255,.16);margin-left:4px}
+    .ai-flow div{padding:0 0 30px 26px}
+    .ai-flow div::before{left:-5px;top:6px}
+    .stackgrid{grid-template-columns:1fr}
+    .stackgrid a{padding:32px 22px}
+    .serve-row{grid-template-columns:1fr;gap:28px}
+    .fcols{grid-template-columns:1fr 1fr} .fcols div:first-child{grid-column:1/-1}
+    .legal{flex-direction:column;gap:8px}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../../../../public/brand/cyfendry-logo-light.png" alt="Cyfendry" style="height:40px">
+  <nav><a>Services</a><a>Who We Serve</a><a>Insights</a><a>About Us</a><a>Careers</a><a>Contact Us</a></nav>
+  <span class="burger">Menu</span>
+</div></header>
+<main>
+  <!-- 1. Hero: mesh motion runs behind and around the headline -->
+  <section class="hero dark" style="padding:0"><canvas data-motion="mesh" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1 class="display">AI means <em>business</em></h1>
+      <div class="row">
+        <p class="lead">Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-lum">Explore our services →</a><a class="btn btn-ghost">Contact us</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Who we are -->
+  <section class="light"><div class="wrap intro">
+    <div>
+      <h2 class="h2">Built to get things <em>moving</em></h2>
+      <p class="lead" style="margin-top:28px">Cyfendry is a consulting company with a bias for momentum. We work with leaders to decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.</p>
+      <p style="margin-top:24px"><a class="link">About Cyfendry →</a></p>
+    </div>
+    <div class="stack">
+      <img class="a" src="../../../../public/images/architecture.jpg" alt="">
+      <img class="b" src="../../../../public/images/team-working-session.jpg" alt="">
+      <span class="chip">Layered photography: people at work over places and systems</span>
+    </div>
+  </div></section>
+
+  <!-- 3. Featured AI -->
+  <section class="ai dark"><div class="wrap">
+    <span class="tag-s">Artificial Intelligence &amp; Data</span>
+    <h2 class="h2" style="margin-top:16px;max-width:14ch">AI with a job <em>to do</em></h2>
+    <p class="lead" style="margin-top:24px">We design and build AI agents and automation around specific work in your organization, with the access controls and human oversight that let you expand them safely.</p>
+    <div class="ai-flow">
+      <div><span class="tag-s">Decide</span><b>AI strategy and readiness</b><span>Where AI will pay off first</span></div>
+      <div><span class="tag-s">Build</span><b>AI agents and automation</b><span>Designed around real workflows</span></div>
+      <div><span class="tag-s">Govern</span><b>AI governance</b><span>Review and monitoring in proportion to risk</span></div>
+      <div><span class="tag-s">Sustain</span><b>Data governance</b><span>Data that AI can depend on</span></div>
+    </div>
+    <p style="margin-top:56px"><a class="btn btn-lum">Explore AI &amp; Data →</a></p>
+  </div></section>
+
+  <!-- 4. Other offerings -->
+  <section class="light"><div class="wrap">
+    <h2 class="h2">The rest of the <em>stack</em></h2>
+    <div class="stackgrid">
+      <a><span class="tag-s">Technology Consulting &amp; Modernization</span><h3>Retire the system everyone works around</h3><p>Modernization roadmaps, cloud governance and delivery oversight.</p></a>
+      <a><span class="tag-s">Cybersecurity &amp; Resilience</span><h3>Know where your security stands</h3><p>Independent assessments, authorization support and continuous monitoring.</p></a>
+      <a><span class="tag-s">Governance, Risk &amp; Compliance</span><h3>Make audit season uneventful</h3><p>Governance programs, audit readiness and fractional leadership.</p></a>
+      <a><span class="tag-s">Professional Education &amp; Workforce Development</span><h3>Give your people a head start</h3><p>Training in AI agents, AI governance and certification preparation, plus programs built around your systems.</p></a>
+    </div>
+  </div></section>
+
+  <!-- 5. Who we serve -->
+  <section class="serve light"><div class="wrap">
+    <h2 class="h2">Who we <em>serve</em></h2>
+    <div class="serve-row">
+      <div><b>Commercial &amp; Enterprise</b><p>Companies adopting AI and answering to customers, investors and regulators.</p></div>
+      <div><b>Public Sector</b><p>Federal, state and local agencies, with procurement and teaming information.</p></div>
+      <div><b>Prime Contractors &amp; Partners</b><p>Teaming, subcontracting and technology partnerships.</p></div>
+    </div>
+  </div></section>
+
+  <!-- 6. Insights -->
+  <section class="light"><div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px"><h2 class="h2">Perspectives</h2><a class="link">All insights →</a></div>
+    <div class="ins">
+      <article class="dark"><span class="tag-s">AI &amp; Data</span><h3>Applying the NIST AI Risk Management Framework to government AI use cases</h3></article>
+      <article><span class="tag-s">Cybersecurity</span><h3>Preparing a system for RMF assessment: what program offices can do early</h3></article>
+    </div>
+  </div></section>
+
+  <!-- 7. Purpose -->
+  <section class="purpose"><div class="wrap">
+    <h2 class="h2">Initiative is a <em>habit</em></h2>
+    <p>We look for the next problem while it is still small and cheap to solve. That habit shapes everything from the first conversation to the training we leave behind.</p>
+  </div></section>
+
+  <!-- 8. Careers -->
+  <section class="light"><div class="wrap careers">
+    <h2 class="h2">Bring your <em>initiative</em></h2>
+    <div><p class="lead">We hire people who see what needs doing and get on with it. Join our talent network to hear about upcoming roles.</p><p style="margin-top:20px"><a class="link">Careers at Cyfendry →</a></p></div>
+  </div></section>
+
+  <!-- 9. Contact -->
+  <section class="contact dark"><div class="wrap">
+    <h2 class="h2" style="max-width:14ch">Where should we <em>start?</em></h2>
+    <p class="lead" style="margin-top:24px">Tell us what you are working on. A few lines is plenty.</p>
+    <p style="margin-top:32px"><a class="btn btn-lum">Contact us →</a></p>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <img src="../../../../public/brand/cyfendry-logo-light.png" alt="Cyfendry" style="height:40px">
+  <p class="tag">Intelligence with <span>initiative</span></p>
+  <div class="fcols">
+    <div><h4>Services</h4><ul><li>Artificial Intelligence &amp; Data</li><li>Technology Consulting &amp; Modernization</li><li>Cybersecurity &amp; Resilience</li><li>Governance, Risk &amp; Compliance</li><li>Professional Education &amp; Workforce Development</li></ul></div>
+    <div><h4>Who We Serve</h4><ul><li>Commercial &amp; Enterprise</li><li>Public Sector</li><li>Prime Contractors &amp; Partners</li></ul></div>
+    <div><h4>Company</h4><ul><li>About Us</li><li>Insights</li><li>Careers</li><li>Contact Us</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Cyfendry. All rights reserved.</span><span>Privacy Policy · Accessibility Statement</span></div>
+</div></footer>
+<script src="motion.js"></script>
+</body>
+</html>

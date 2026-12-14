@@ -1,5 +1,7 @@
 # Cyfendry creative direction: three territories
 
+> **Superseded** by `docs/creative/v2/BRAND-SYSTEM.md` (round two). Kept for reference.
+
 Status: **for approval**. Only the homepage, the primary navigation and the footer are built, and only on the preview branch. No other page has been rewritten.
 
 ## Brand architecture (decided)

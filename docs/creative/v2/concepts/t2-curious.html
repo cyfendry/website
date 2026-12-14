@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept 2: Curious on purpose | Cyfendry</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{--carbon:#111313;--deep:#0B1716;--teal:#008D83;--teal-ink:#00756C;--lum:#53D5C3;--chalk:#F4F2ED;--g3:#A9AEAD;--g6:#5C6261}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Manrope,system-ui,sans-serif;background:var(--carbon);color:#fff;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+  em{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;color:var(--lum);letter-spacing:-.01em}
+  .light em{color:var(--teal-ink)}
+  .display{font-weight:300;font-size:clamp(3.4rem,2rem + 6vw,8rem);line-height:.98;letter-spacing:-.045em}
+  .h2{font-weight:300;font-size:clamp(2.2rem,1.5rem + 2.8vw,4rem);line-height:1.06;letter-spacing:-.03em}
+  .lead{font-size:clamp(1.1rem,1rem + .4vw,1.3rem);color:var(--g3);max-width:44ch}
+  .light .lead{color:var(--g6)}
+  .btn{display:inline-flex;gap:.6em;align-items:center;border-radius:999px;padding:1em 1.7em;font-weight:600;font-size:.95rem}
+  .btn-lum{background:var(--lum);color:var(--carbon)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.35)}
+  .light .btn-ghost{border-color:var(--carbon)}
+  .link{color:var(--lum);font-weight:600;display:inline-flex;gap:.5em}
+  .light .link{color:var(--teal-ink)}
+  header{position:sticky;top:0;z-index:5;background:rgba(17,19,19,.72);backdrop-filter:blur(14px)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+  header nav{display:flex;gap:30px;font-size:.92rem;color:rgba(255,255,255,.78)}
+  header nav a:last-child{background:var(--lum);color:var(--carbon);border-radius:999px;padding:.45em 1.1em;font-weight:600}
+  .burger{display:none}
+  .hero{position:relative;min-height:calc(100vh - 76px);display:flex;align-items:center;text-align:center;overflow:hidden;background:radial-gradient(80% 70% at 50% 40%,#0E2a27 0%,var(--carbon) 70%)}
+  .hero canvas{position:absolute;inset:0;width:100%;height:100%}
+  .hero .wrap{position:relative;width:100%}
+  .hero .lead{margin:32px auto 0;max-width:40ch}
+  section{padding:130px 0}
+  .q-intro{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+  .bubble{border-radius:28px;background:linear-gradient(160deg,#16302d,#111313);padding:40px;border:1px solid rgba(83,213,195,.2)}
+  .bubble p{font-family:Newsreader,serif;font-style:italic;font-weight:300;font-size:1.6rem;line-height:1.3;color:#fff}
+  .bubble p+p{margin-top:18px;color:var(--g3)}
+  .ai{background:var(--chalk);color:var(--carbon)}
+  .ai-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+  .ai-cards div{background:#fff;border-radius:22px;padding:28px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+  .ai-cards b{font-weight:600;font-size:1.1rem}
+  .ai-cards span{color:var(--g6);font-size:.95rem}
+  .ai-cards .n{font-family:Newsreader,serif;font-style:italic;color:var(--teal-ink);font-size:2rem}
+  .questions{margin-top:56px;border-top:1px solid rgba(255,255,255,.14)}
+  .questions a{display:grid;grid-template-columns:1.3fr 1fr 40px;gap:40px;align-items:center;padding:34px 0;border-bottom:1px solid rgba(255,255,255,.14);transition:padding .25s}
+  .questions a:hover{padding-left:12px}
+  .questions .q{font-family:Newsreader,serif;font-style:italic;font-weight:300;font-size:clamp(1.5rem,1.1rem + 1.2vw,2.3rem);line-height:1.15}
+  .questions .a b{display:block;font-weight:600;color:var(--lum);font-size:.9rem;margin-bottom:6px}
+  .questions .a span{color:var(--g3);font-size:.95rem}
+  .questions .arr{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center}
+  .serve{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+  .serve div{border-radius:22px;padding:32px;background:#161b1a;border:1px solid rgba(255,255,255,.08)}
+  .serve p{color:var(--g3);margin-top:10px;font-size:.95rem}
+  .ins{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+  .ins article{border-radius:22px;padding:36px;background:var(--chalk);color:var(--carbon);min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+  .ins h3{font-weight:500;font-size:1.5rem;line-height:1.25;letter-spacing:-.015em}
+  .purpose{background:linear-gradient(180deg,var(--carbon),#0c2421)}
+  .purpose .h2{max-width:20ch;margin:0 auto;text-align:center}
+  .purpose p{max-width:54ch;margin:28px auto 0;text-align:center;color:var(--g3);font-size:1.15rem}
+  .careers{background:var(--chalk);color:var(--carbon)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+  .contact{text-align:center}
+  .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:36px 0}
+  .chips span{border:1px solid rgba(83,213,195,.4);color:var(--lum);border-radius:999px;padding:.55em 1.2em;font-size:.92rem}
+  footer{border-top:1px solid rgba(255,255,255,.1);padding:64px 0 32px;color:var(--g3);font-size:.9rem}
+  .tag{font-weight:300;font-size:clamp(2rem,1.4rem + 2.6vw,3.8rem);color:#fff;letter-spacing:-.03em;margin:24px 0 48px}
+  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+  .fcols h4{color:#fff;margin-bottom:12px;font-weight:600}
+  .fcols li{list-style:none;margin:7px 0}
+  .legal{display:flex;justify-content:space-between;margin-top:48px;font-size:.8rem}
+  @media(max-width:900px){
+    body{font-size:16px} .wrap{padding:0 22px}
+    header .wrap{height:64px} header nav{display:none} .burger{display:block;background:var(--lum);color:var(--carbon);border-radius:999px;padding:.4em 1em;font-weight:600;font-size:.9rem}
+    /* motion sits behind the headline: no decorative block to scroll past */
+    .hero{min-height:78vh;text-align:left;align-items:flex-end;padding-bottom:56px}
+    .hero .lead{margin-left:0}
+    section{padding:84px 0}
+    .q-intro,.split,.ins{grid-template-columns:1fr;gap:32px}
+    .ai-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px -22px 0;padding:0 22px 8px}
+    .ai-cards div{min-width:78%;scroll-snap-align:start;min-height:190px}
+    .questions a{grid-template-columns:1fr;gap:12px;padding:26px 0}
+    .questions .arr{display:none}
+    .serve{grid-template-columns:1fr}
+    .fcols{grid-template-columns:1fr 1fr} .fcols div:first-child{grid-column:1/-1}
+    .legal{flex-direction:column;gap:8px}
+    .purpose .h2,.purpose p,.contact{text-align:left} .chips{justify-content:flex-start}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../../../../public/brand/cyfendry-logo-light.png" alt="Cyfendry" style="height:38px">
+  <nav><a>Services</a><a>Who We Serve</a><a>Insights</a><a>About Us</a><a>Careers</a><a>Contact Us</a></nav>
+  <span class="burger">Menu</span>
+</div></header>
+<main>
+  <!-- 1. Hero: field responds to the pointer -->
+  <section class="hero" style="padding-top:0"><canvas data-motion="field" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1 class="display">Let's find <em>out</em></h1>
+      <p class="lead">Cyfendry is a business and technology consulting company for organizations with good questions about AI, technology and risk.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px" class="ctas"><a class="btn btn-lum">Ask us something →</a><a class="btn btn-ghost">Our services</a></div>
+    </div>
+  </section>
+
+  <!-- 2. Who we are -->
+  <section><div class="wrap q-intro">
+    <div>
+      <h2 class="h2">Every good project starts with a <em>better question</em></h2>
+      <p class="lead" style="margin-top:28px">Before we recommend anything, we want to understand how your organization actually works. That curiosity keeps our advice specific to your systems, your people and the decisions in front of you.</p>
+      <p style="margin-top:24px"><a class="link">About Cyfendry →</a></p>
+    </div>
+    <div class="bubble">
+      <p>"What would change if this worked?"</p>
+      <p>The question we ask at the start of most conversations. The answer usually tells us where to begin.</p>
+    </div>
+  </div></section>
+
+  <!-- 3. Featured AI -->
+  <section class="ai light"><div class="wrap">
+    <h2 class="h2" style="max-width:17ch">What could AI take off your <em>plate?</em></h2>
+    <p class="lead" style="margin-top:24px">We help you find the work AI can genuinely take on, then design, build and govern the agents and automation that do it.</p>
+    <div class="ai-cards">
+      <div><span class="n">01</span><div><b>AI strategy and readiness</b><br><span>Where AI fits, and what needs to be ready first</span></div></div>
+      <div><span class="n">02</span><div><b>AI agents and automation</b><br><span>Designed around real workflows, with human oversight</span></div></div>
+      <div><span class="n">03</span><div><b>AI governance</b><br><span>Policy, intake and review in proportion to risk</span></div></div>
+      <div><span class="n">04</span><div><b>Data governance</b><br><span>Ownership and quality AI can rely on</span></div></div>
+    </div>
+    <p style="margin-top:40px"><a class="btn btn-ghost" style="border-color:var(--carbon)">Explore AI &amp; Data →</a></p>
+  </div></section>
+
+  <!-- 4. Other offerings, as the questions clients bring -->
+  <section><div class="wrap">
+    <h2 class="h2">Other questions we <em>answer well</em></h2>
+    <div class="questions">
+      <a><span class="q">How do we replace this system without disrupting everything else?</span><span class="a"><b>Technology Consulting &amp; Modernization</b><span>Roadmaps, cloud governance and delivery oversight</span></span><span class="arr">→</span></a>
+      <a><span class="q">How secure are we, really?</span><span class="a"><b>Cybersecurity &amp; Resilience</b><span>Independent assessments, authorization support and monitoring</span></span><span class="arr">→</span></a>
+      <a><span class="q">Will we be ready when the auditors arrive?</span><span class="a"><b>Governance, Risk &amp; Compliance</b><span>Governance programs, audit readiness and fractional leadership</span></span><span class="arr">→</span></a>
+      <a><span class="q">Does our team know how to use what we are buying?</span><span class="a"><b>Professional Education &amp; Workforce Development</b><span>AI, governance and certification training for teams</span></span><span class="arr">→</span></a>
+    </div>
+  </div></section>
+
+  <!-- 5. Who we serve -->
+  <section style="padding-top:0"><div class="wrap">
+    <h2 class="h2">Who we <em>serve</em></h2>
+    <div class="serve">
+      <div><b>Commercial &amp; Enterprise</b><p>Companies adopting AI and answering to customers, investors and regulators.</p></div>
+      <div><b>Public Sector</b><p>Federal, state and local agencies, with procurement and teaming information.</p></div>
+      <div><b>Prime Contractors &amp; Partners</b><p>Teaming, subcontracting and technology partnerships.</p></div>
+    </div>
+  </div></section>
+
+  <!-- 6. Insights -->
+  <section style="padding-top:0"><div class="wrap">
+    <h2 class="h2">Things we have been <em>thinking about</em></h2>
+    <div class="ins">
+      <article><span style="font-size:.85rem;color:var(--teal-ink);font-weight:600">AI &amp; Data</span><h3>Applying the NIST AI Risk Management Framework to government AI use cases</h3></article>
+      <article><span style="font-size:.85rem;color:var(--teal-ink);font-weight:600">Cybersecurity</span><h3>Preparing a system for RMF assessment: what program offices can do early</h3></article>
+    </div>
+  </div></section>
+
+  <!-- 7. Purpose -->
+  <section class="purpose"><div class="wrap">
+    <h2 class="h2">Curiosity is how we start, and how we keep <em>getting better</em></h2>
+    <p>It keeps our advice specific to the organization in front of us and keeps our people learning. It also makes the work a lot more interesting.</p>
+  </div></section>
+
+  <!-- 8. Careers -->
+  <section class="careers light"><div class="wrap split">
+    <h2 class="h2">For people who ask <em>why</em> a lot</h2>
+    <div><p class="lead">If you know your field well and still enjoy learning it, we would like to hear from you. Join our talent network for upcoming roles.</p><p style="margin-top:20px"><a class="link">Careers at Cyfendry →</a></p></div>
+  </div></section>
+
+  <!-- 9. Contact -->
+  <section class="contact"><div class="wrap">
+    <h2 class="h2">What's on your <em>mind?</em></h2>
+    <div class="chips"><span>Getting started with AI</span><span>Replacing a legacy system</span><span>Preparing for an audit</span><span>Training a team</span><span>Something else</span></div>
+    <a class="btn btn-lum">Start a conversation →</a>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <img src="../../../../public/brand/cyfendry-logo-light.png" alt="Cyfendry" style="height:38px">
+  <p class="tag">Curious on <em>purpose</em></p>
+  <div class="fcols">
+    <div><h4>Services</h4><ul><li>Artificial Intelligence &amp; Data</li><li>Technology Consulting &amp; Modernization</li><li>Cybersecurity &amp; Resilience</li><li>Governance, Risk &amp; Compliance</li><li>Professional Education &amp; Workforce Development</li></ul></div>
+    <div><h4>Who We Serve</h4><ul><li>Commercial &amp; Enterprise</li><li>Public Sector</li><li>Prime Contractors &amp; Partners</li></ul></div>
+    <div><h4>Company</h4><ul><li>About Us</li><li>Insights</li><li>Careers</li><li>Contact Us</li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Cyfendry. All rights reserved.</span><span>Privacy Policy · Accessibility Statement</span></div>
+</div></footer>
+<script src="motion.js"></script>
+</body>
+</html>
