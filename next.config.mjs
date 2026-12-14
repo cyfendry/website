@@ -20,6 +20,7 @@ const legacyRedirects = [
   ["/capabilities/ai-data-governance", "/capabilities/ai-data"],
   ["/capabilities/professional-mission-support", "/public-sector/mission-support"],
   ["/about/operating-divisions", "/about"],
+  ["/insights/what-primes-look-for-in-small-business-partners", "/insights"],
 ];
 
 const securityHeaders = [

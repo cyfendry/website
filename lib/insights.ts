@@ -64,29 +64,6 @@ export const insights: Insight[] = [
       { type: "p", text: "Agencies that operationalize the AI RMF as a lightweight, proportionate process — intake, inventory, tiered review and documented decisions — can adopt AI with confidence and answer oversight questions with evidence rather than assurances." },
     ],
   },
-  {
-    slug: "what-primes-look-for-in-small-business-partners",
-    title: "What prime contractors look for in a small business teaming partner",
-    dek: "Subcontracting goals open the door. Performance, compliance and clarity determine whether a small business stays on the team.",
-    topic: "Teaming & Partnerships",
-    date: "2026-12-03",
-    readingTime: "5 min read",
-    body: [
-      { type: "p", text: "Large prime contractors are required to establish small business subcontracting plans on many federal contracts, and agencies increasingly evaluate small business participation as part of source selection. That creates demand for small business partners — but primes are selective, because a weak subcontractor becomes the prime's performance problem." },
-      { type: "h2", text: "A capability that strengthens the solution" },
-      { type: "p", text: "The most valuable small business partners contribute something the technical approach needs: specialized expertise, qualified personnel or a relevant methodology. Partners who can only offer general labor are harder to justify in a competitive proposal." },
-      { type: "h2", text: "Clarity about what the partner actually does" },
-      { type: "p", text: "Capture managers need to describe each team member's role accurately in the proposal. A partner who presents a focused, verifiable set of capabilities — and is candid about what it does not do — is easier to position than one that claims to do everything." },
-      { type: "h2", text: "Understanding of the rules" },
-      { type: "p", text: "Teaming is governed by contract and regulation. FAR Subpart 9.6 addresses contractor team arrangements, and small business set-asides carry limitations on subcontracting under FAR 52.219-14. For services, that clause generally limits the share of the contract amount a small business prime may pay to subcontractors that are not similarly situated. Partners who understand these constraints help the team structure workshare that is compliant from the start." },
-      { type: "h2", text: "Operational discipline" },
-      { type: "ul", items: ["Timely, accurate timekeeping and invoicing", "Status reporting in the prime's format and cadence", "Adherence to flow-down clauses and security requirements", "Staffing that meets labor category qualifications", "Early escalation of risks and issues"] },
-      { type: "h2", text: "Responsiveness during capture" },
-      { type: "p", text: "Proposal schedules are compressed. Partners who return resumes, technical input and pricing on time, in the requested format, quickly become preferred partners." },
-      { type: "h2", text: "The takeaway" },
-      { type: "p", text: "For small businesses, the path to durable teaming relationships is straightforward but demanding: a focused capability, an accurate description of it, a working knowledge of the rules and the discipline to perform without adding management burden to the prime." },
-    ],
-  },
 ];
 
 export const getInsight = (slug: string) => insights.find((i) => i.slug === slug);
