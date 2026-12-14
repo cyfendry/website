@@ -1,20 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
 import { socialProfiles } from "@/lib/company";
-import { practices } from "@/lib/practices";
-import { industries } from "@/lib/nav";
+import { services, serviceHref } from "@/lib/services";
+import { audiences } from "@/lib/nav";
 
 const columns = [
   {
     title: "Services",
-    links: practices.map((p) => ({ label: p.name, href: p.href })),
+    links: services.map((s) => ({ label: s.name, href: serviceHref(s) })),
   },
   {
-    title: "Industries",
+    title: "Who We Serve",
     links: [
-      ...industries.map((i) => ({ label: i.label, href: i.href })),
-      { label: "Mission Support", href: "/public-sector/mission-support" },
-      { label: "Procurement Inquiries", href: "/government-contracting/procurement-contact" },
+      ...audiences.map((i) => ({ label: i.label, href: i.href })),
+      { label: "Procurement Inquiries", href: "/public-sector/procurement" },
     ],
   },
   {
@@ -23,7 +22,7 @@ const columns = [
       { label: "About Us", href: "/about" },
       { label: "Leadership", href: "/about/leadership" },
       { label: "Insights", href: "/insights" },
-      { label: "Partnerships", href: "/partner-with-us" },
+      { label: "Partner With Us", href: "/partner-with-us" },
       { label: "Careers", href: "/careers" },
       { label: "Contact Us", href: "/contact" },
     ],
@@ -54,15 +53,15 @@ function SocialIcon({ label }: { label: string }) {
 export default function SiteFooter() {
   const year = new Date().getFullYear();
   return (
-    <footer className="no-print bg-carbon text-graphite-300">
+    <footer className="on-dark no-print bg-carbon text-graphite-300">
       <div className="container-site pb-10 pt-16 md:pt-20">
         <div className="flex flex-col gap-10 border-b border-white/10 pb-14 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <Link href="/" aria-label="Cyfendry home" className="inline-block">
               <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} className="h-10 w-auto" />
             </Link>
-            <p className="mt-8 max-w-xl font-display text-3xl font-semibold leading-[1.1] tracking-tight text-white md:text-4xl">
-              Progress without compromise.
+            <p className="mt-8 max-w-xl font-serif text-[2.6rem] italic leading-none text-white md:text-6xl">
+              Intelligence with <span className="text-teal-400">initiative</span>
             </p>
           </div>
           <Link href="/contact" className="link-arrow-dark self-start text-base lg:self-auto">
@@ -73,7 +72,7 @@ export default function SiteFooter() {
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
           {columns.map((col) => (
             <div key={col.title} className={col.title === "Services" ? "col-span-2 md:col-span-1" : undefined}>
-              <h2 className="mb-5 font-sans text-sm font-semibold text-white">{col.title}</h2>
+              <h2 className="mb-5 font-sans text-sm font-semibold tracking-normal text-white">{col.title}</h2>
               <ul className="space-y-3 text-sm leading-snug">
                 {col.links.map((l) => (
                   <li key={l.href + l.label}>

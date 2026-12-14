@@ -18,7 +18,7 @@ export const insights: Insight[] = [
     slug: "preparing-for-rmf-assessment",
     title: "Preparing a system for RMF assessment: what program offices can do early",
     dek: "Most authorization delays trace back to decisions made long before the assessor arrives. Five steps reduce the risk.",
-    topic: "Cybersecurity & Assurance",
+    topic: "Cybersecurity & Resilience",
     date: "2026-12-03",
     readingTime: "6 min read",
     body: [

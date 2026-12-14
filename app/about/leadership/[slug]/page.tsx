@@ -51,7 +51,7 @@ export default async function LeaderPage({ params }: Props) {
           </div>
         </div>
         <div className="container-site grid gap-10 py-16 lg:grid-cols-12 lg:py-24">
-          <h2 className="type-h2 font-semibold text-white lg:col-span-4">About {first}</h2>
+          <h2 className="type-h2 text-white lg:col-span-4">About {first}</h2>
           <div className="space-y-5 text-lg leading-relaxed text-graphite-300 lg:col-span-7 lg:col-start-6">
             {l.bio.map((p) => <p key={p}>{p}</p>)}
             {l.credentials.length > 0 && (

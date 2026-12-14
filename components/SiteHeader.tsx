@@ -61,13 +61,13 @@ export default function SiteHeader() {
 
   return (
     <>
-      <header className="no-print sticky top-0 z-50 border-b border-white/10 bg-carbon">
+      <header className="on-dark no-print sticky top-0 z-50 border-b border-white/10 bg-carbon">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-carbon">
           Skip to main content
         </a>
         <div ref={navRef} onMouseLeave={() => setOpen(null)}>
           <div className="container-site flex h-16 items-center justify-between gap-6 lg:h-[72px]">
-            <Link href="/" className="flex shrink-0 items-center" aria-label="Cyfendry — home">
+            <Link href="/" className="flex shrink-0 items-center" aria-label="Cyfendry home">
               <Image src="/brand/cyfendry-logo-light.png" alt="Cyfendry" width={425} height={240} priority className="h-10 w-auto lg:h-11" />
             </Link>
 
@@ -98,7 +98,7 @@ export default function SiteHeader() {
                     aria-current={isActive(e.link.href) ? "page" : undefined}
                     className={
                       e.link.href === "/contact"
-                        ? "ml-3 rounded-[3px] border border-white/30 px-4 py-2 text-[14px] font-medium text-white transition-colors hover:border-teal-400 hover:bg-teal-400 hover:text-carbon"
+                        ? "ml-3 rounded-[2px] bg-teal-400 px-4 py-2 text-[14px] font-semibold text-carbon transition-colors hover:bg-white"
                         : `px-3 py-2 text-[14px] font-medium transition-colors ${isActive(e.link.href) ? "text-white" : "text-white/70 hover:text-white"}`
                     }
                   >
@@ -135,7 +135,7 @@ export default function SiteHeader() {
             <div id="nav-panel" className="absolute inset-x-0 top-full hidden animate-enter border-b border-white/10 bg-carbon lg:block">
               <div className="container-site grid grid-cols-12 gap-10 py-12">
                 <div className="col-span-4">
-                  <p className="font-display text-2xl font-semibold leading-tight text-white">{openGroup.intro}</p>
+                  <p className="text-[1.75rem] font-medium leading-tight tracking-tight text-white">{openGroup.intro}</p>
                   <Link href={openGroup.href} className="link-arrow-dark mt-6">
                     {openGroup.label === "About Us" ? "About Cyfendry" : `${openGroup.label} overview`}
                     <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
@@ -145,7 +145,7 @@ export default function SiteHeader() {
                   {openGroup.items.map((item) => (
                     <li key={item.href} className="border-t border-white/10">
                       <Link href={item.href} className="group block py-5" aria-current={pathname === item.href ? "page" : undefined}>
-                        <span className={`block text-[17px] font-semibold transition-colors ${pathname === item.href ? "text-teal-400" : "text-white group-hover:text-teal-400"}`}>
+                        <span className={`block text-[17px] font-medium transition-colors ${pathname === item.href ? "text-teal-400" : "text-white group-hover:text-teal-400"}`}>
                           {item.label}
                         </span>
                         {item.description && <span className="mt-1 block text-sm leading-relaxed text-graphite-300">{item.description}</span>}
@@ -161,7 +161,7 @@ export default function SiteHeader() {
 
       {/* Mobile full-screen menu */}
       {mobileOpen && (
-        <div id="mobile-nav" className="fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain bg-carbon lg:hidden">
+        <div id="mobile-nav" className="on-dark fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain bg-signature lg:hidden">
           <nav aria-label="Mobile" className="container-site flex min-h-full flex-col pb-10 pt-6">
             <ul className="border-b border-white/10">
               {entries.map((e) =>
@@ -169,7 +169,7 @@ export default function SiteHeader() {
                   <li key={e.group.label} className="border-t border-white/10">
                     <button
                       type="button"
-                      className="flex w-full items-center justify-between py-5 text-left font-display text-2xl font-semibold text-white"
+                      className="flex w-full items-center justify-between py-5 text-left text-2xl font-medium tracking-tight text-white"
                       aria-expanded={mobileGroup === e.group.label}
                       onClick={() => setMobileGroup(mobileGroup === e.group.label ? null : e.group.label)}
                     >
@@ -206,7 +206,7 @@ export default function SiteHeader() {
                   </li>
                 ) : (
                   <li key={e.link.href} className="border-t border-white/10">
-                    <Link href={e.link.href} className="block py-5 font-display text-2xl font-semibold text-white">
+                    <Link href={e.link.href} className="block py-5 text-2xl font-medium tracking-tight text-white">
                       {e.link.label}
                     </Link>
                   </li>
@@ -214,7 +214,7 @@ export default function SiteHeader() {
               )}
             </ul>
             <div className="mt-auto grid gap-3 pt-10">
-              <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
+              <Link href="/contact" className="btn-lum">
                 Contact us
               </Link>
             </div>

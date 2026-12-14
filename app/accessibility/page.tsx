@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Accessibility Statement", descriptio
 export default function AccessibilityPage() {
   return (
     <>
-      <PageHero title="Accessibility statement" intro="Cyfendry is committed to making this website usable by everyone, including people who use assistive technology." crumbs={[{ label: "Accessibility" }]} />
+      <PageHero title="Accessibility *statement*" intro="Cyfendry is committed to making this website usable by everyone, including people who use assistive technology." crumbs={[{ label: "Accessibility" }]} />
       <section className="py-14">
         <div className="container-site prose-site max-w-3xl">
           <h2>Our standard</h2>

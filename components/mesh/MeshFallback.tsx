@@ -38,9 +38,9 @@ export default function MeshFallback({ className = "", id = "mesh" }: { classNam
           <rect width={W} height={H} fill={`url(#${id}-fade)`} />
         </mask>
       </defs>
-      <g mask={`url(#${id}-mask)`} fill="none" stroke="#008F83" strokeWidth="1" vectorEffect="non-scaling-stroke">
+      <g mask={`url(#${id}-mask)`} fill="none" stroke="#53D5C3" strokeWidth="1" vectorEffect="non-scaling-stroke">
         {STRANDS.map((d, i) => (
-          <path key={i} d={d} strokeOpacity={0.18 + (i % 5 === 0 ? 0.22 : 0)} />
+          <path key={i} d={d} strokeOpacity={0.12 + (i % 5 === 0 ? 0.2 : 0)} />
         ))}
       </g>
     </svg>

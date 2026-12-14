@@ -2,7 +2,7 @@
  * Public Sector: mission support services offered to government customers.
  * Moved from the former "Professional & Mission Support" capability page.
  */
-import type { Service } from "./capabilities";
+export type Service = { name: string; detail: string; published?: boolean };
 
 export type MissionSupport = {
   slug: string;

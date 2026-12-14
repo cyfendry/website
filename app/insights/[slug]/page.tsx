@@ -29,7 +29,7 @@ export default async function InsightPage({ params }: Props) {
           <div className="container-site max-w-4xl py-14 lg:py-20">
             <Breadcrumbs dark={false} items={[{ label: "Insights", href: "/insights" }, { label: a.topic }]} />
             <p className="eyebrow mb-4">{a.topic}</p>
-            <h1 className="type-h1 font-semibold">{a.title}</h1>
+            <h1 className="type-h1">{a.title}</h1>
             <p className="mt-5 text-xl leading-relaxed text-graphite-600">{a.dek}</p>
             <p className="mt-6 text-sm text-graphite-600">Cyfendry · {new Date(a.date + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })} · {a.readingTime}</p>
           </div>
@@ -40,7 +40,7 @@ export default async function InsightPage({ params }: Props) {
               b.type === "h2" ? <h2 key={i}>{b.text}</h2> : b.type === "ul" ? <ul key={i}>{b.items.map((it) => <li key={it}>{it}</li>)}</ul> : <p key={i}>{b.text}</p>
             )}
           </div>
-          <p className="mt-10 border-t border-carbon/10 pt-6 text-sm text-graphite-500">This article is general information, not legal or contractual advice. Refer to the cited publications and your contracting officer for requirements that apply to a specific acquisition.</p>
+          <p className="mt-10 border-t border-carbon/10 pt-6 text-sm text-graphite-600">This article is general information, not legal or contractual advice. Refer to the cited publications and your contracting officer for requirements that apply to a specific acquisition.</p>
         </div>
       </article>
       <section className="border-t border-carbon/10 bg-chalk py-14">

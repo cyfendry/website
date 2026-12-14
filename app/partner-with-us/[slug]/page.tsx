@@ -40,11 +40,11 @@ export default async function PartnerPathPage({ params }: Props) {
       </section>
       <section className="border-t border-carbon/10 py-16">
         <div className="container-site">
-          <h2 className="type-h2 font-semibold">What Cyfendry brings</h2>
+          <h2 className="type-h2">What Cyfendry brings</h2>
           <div className="mt-8 grid gap-8 md:grid-cols-3">
             {p.whatWeBring.map((w) => (
               <div key={w.title} className="border-t-2 border-carbon pt-5">
-                <h3 className="text-lg font-semibold">{w.title}</h3>
+                <h3 className="text-lg font-medium">{w.title}</h3>
                 <p className="mt-2 leading-relaxed text-graphite-600">{w.detail}</p>
               </div>
             ))}
@@ -53,11 +53,11 @@ export default async function PartnerPathPage({ params }: Props) {
       </section>
       <section className="bg-carbon py-16">
         <div className="container-site">
-          <h2 className="type-h2 font-semibold text-white">Process</h2>
+          <h2 className="type-h2 text-white">Process</h2>
           <ol className="mt-8 grid gap-x-8 gap-y-8 md:grid-cols-4">
             {p.process.map((s, i) => (
               <li key={s.step} className="border-t border-white/15 pt-6">
-                <span className="font-mono text-xs text-teal-300">Step {i + 1}</span>
+                <span className="text-xs font-semibold text-teal-300">Step {i + 1}</span>
                 <h3 className="mt-2 font-semibold text-white">{s.step}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-graphite-300">{s.detail}</p>
               </li>
@@ -68,7 +68,7 @@ export default async function PartnerPathPage({ params }: Props) {
       <section className="bg-chalk py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <h2 className="type-h2 font-semibold">Start the conversation</h2>
+            <h2 className="type-h2">Start the conversation</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">Share what you can at this stage. Please do not send proprietary or source-selection information until an NDA is in place.</p>
             <h3 className="subhead mb-3 mt-10">Other ways to partner</h3>
             <ul className="space-y-2">

@@ -15,7 +15,7 @@ export default function PartnerPage() {
   return (
     <>
       <PageHero
-        title="Partner with Cyfendry"
+        title="Partner with *Cyfendry*"
         intro="Cyfendry partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance."
         crumbs={[{ label: "Partner With Us" }]}
       />
@@ -24,7 +24,7 @@ export default function PartnerPage() {
           <div className="grid gap-10 md:grid-cols-3 md:gap-8">
             {partnerPaths.map((p) => (
               <Link key={p.slug} href={`/partner-with-us/${p.slug}`} className="group flex flex-col border-t-2 border-carbon pt-6">
-                <h2 className="text-2xl font-semibold group-hover:text-teal-700">{p.name}</h2>
+                <h2 className="text-2xl font-medium group-hover:text-teal-700">{p.name}</h2>
                 <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{p.summary}</p>
                 <span className="link-arrow mt-6">Learn more <Arrow /></span>
               </Link>
@@ -35,7 +35,7 @@ export default function PartnerPage() {
       <section className="border-t border-carbon/10 bg-chalk py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <h2 className="type-h2 font-semibold">What partners can expect</h2>
+            <h2 className="type-h2">What partners can expect</h2>
             <div className="mt-6">
               <CheckList
                 items={[

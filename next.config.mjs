@@ -3,8 +3,8 @@
 // Legacy URLs from the previous site → new information architecture.
 // Permanent (308) redirects preserve any existing search equity.
 const legacyRedirects = [
-  ["/services", "/capabilities"],
-  ["/workforce", "/academy"],
+  ["/workforce", "/services/professional-education"],
+  ["/academy", "/services/professional-education"],
   ["/government", "/public-sector"],
   ["/capability-statement", "/public-sector"],
   // Registration detail pages retired.
@@ -13,12 +13,25 @@ const legacyRedirects = [
   ["/government-contracting/company-identifiers", "/public-sector"],
   ["/government-contracting/naics-codes", "/public-sector"],
   ["/government-contracting/socioeconomic-designations", "/public-sector"],
-  // Corporate repositioning (keep in sync with capabilityRedirects in lib/capabilities.ts).
+  ["/government-contracting/procurement-contact", "/public-sector/procurement"],
   ["/government-contracting", "/public-sector"],
-  ["/capabilities/cybersecurity-risk-compliance", "/capabilities/cybersecurity-assurance"],
-  ["/capabilities/it-modernization", "/capabilities/technology-modernization"],
-  ["/capabilities/ai-data-governance", "/capabilities/ai-data"],
+  // Capabilities became Services.
+  ["/capabilities", "/services"],
+  ["/capabilities/ai-data", "/services/ai-data"],
+  ["/capabilities/ai-data-governance", "/services/ai-data"],
+  ["/capabilities/technology-modernization", "/services/technology-modernization"],
+  ["/capabilities/it-modernization", "/services/technology-modernization"],
+  ["/capabilities/cybersecurity-assurance", "/services/cybersecurity-resilience"],
+  ["/capabilities/cybersecurity-risk-compliance", "/services/cybersecurity-resilience"],
+  ["/capabilities/governance-risk-compliance", "/services/governance-risk-compliance"],
   ["/capabilities/professional-mission-support", "/public-sector/mission-support"],
+  // Markets became Who We Serve; government markets sit under Public Sector.
+  ["/markets", "/who-we-serve"],
+  ["/markets/commercial-enterprise", "/who-we-serve/commercial-enterprise"],
+  ["/markets/prime-contractors", "/who-we-serve/prime-contractors"],
+  ["/markets/federal-civilian", "/public-sector/federal-civilian"],
+  ["/markets/defense-national-security", "/public-sector/defense-national-security"],
+  ["/markets/state-local-government", "/public-sector/state-local-government"],
   ["/about/operating-divisions", "/about"],
   ["/insights/what-primes-look-for-in-small-business-partners", "/insights"],
 ];

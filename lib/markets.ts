@@ -20,22 +20,23 @@ export const markets: Market[] = [
     slug: "commercial-enterprise",
     name: "Commercial & Enterprise",
     sector: "commercial",
-    summary: "Growing companies and established enterprises adopting new technology under rising security, compliance and AI expectations.",
+    summary: "Growing companies and established enterprises putting AI and modern technology to work while customers, investors and regulators ask harder questions.",
     intro: [
-      "Customers, investors and regulators now ask harder questions about security, data and AI. Commercial organizations need answers that are accurate, documented and sized to the business.",
-      "Cyfendry works with leadership, security and technology teams to put the right governance and controls in place, prepare for audits and customer reviews, and adopt AI with oversight they can stand behind.",
+      "Commercial organizations are being asked to move quickly on AI and modernization while answering more detailed questions about security, data and risk. Doing both at once is where most plans get stuck.",
+      "Cyfendry works with leadership, technology and security teams to choose where AI and automation will pay off, build them, and put the governance and controls in place that let the business keep moving.",
     ],
     priorities: [
       { title: "Customer and investor due diligence", detail: "Answering security questionnaires and reviews with evidence, not assurances." },
       { title: "Audit and certification readiness", detail: "Preparing for SOC 2, ISO/IEC 27001 or ISO/IEC 42001 with one control set across frameworks." },
-      { title: "Responsible AI adoption", detail: "Using AI assistants, agents and automation with clear policy, oversight and security." },
+      { title: "AI that does real work", detail: "Agents and automation built around specific processes, with clear policy, oversight and security." },
       { title: "Fractional leadership", detail: "A part-time GRC or AI governance lead while the internal team is built." },
     ],
     howWeHelp: [
       { capability: "Governance, Risk & Compliance", detail: "GRC program design, compliance readiness and fractional GRC leadership." },
       { capability: "Artificial Intelligence & Data", detail: "AI readiness, governance program build, agents and automation, vendor AI risk." },
-      { capability: "Cybersecurity & Assurance", detail: "Security program and AI security assessments, third-party risk." },
-      { capability: "Technology & Modernization", detail: "Cloud governance, process improvement and automation." },
+      { capability: "Cybersecurity & Resilience", detail: "Security program and AI security assessments, third-party risk." },
+      { capability: "Technology Consulting & Modernization", detail: "Cloud governance, process improvement and automation." },
+      { capability: "Professional Education & Workforce Development", detail: "AI agent and AI governance training, certification preparation and corporate programs." },
     ],
     considerations: ["Customer contract security terms", "State privacy laws", "EU AI Act obligations where applicable", "Cyber insurance requirements"],
   },
@@ -55,9 +56,9 @@ export const markets: Market[] = [
       { title: "Audit readiness", detail: "Responding to IG and GAO reviews with organized evidence and tracked corrective actions." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity & Assurance", detail: "RMF support, control assessments, POA&M management and continuous monitoring." },
+      { capability: "Cybersecurity & Resilience", detail: "RMF support, control assessments, POA&M management and continuous monitoring." },
       { capability: "Artificial Intelligence & Data", detail: "AI governance frameworks, use-case risk assessments and inventory support." },
-      { capability: "Technology & Modernization", detail: "Cloud governance, IT controls and program support for modernization efforts." },
+      { capability: "Technology Consulting & Modernization", detail: "Cloud governance, IT controls and program support for modernization efforts." },
       { capability: "Mission Support", detail: "Program management, policy development and process improvement." },
     ],
     considerations: ["FISMA and OMB reporting requirements", "Section 508 accessibility requirements", "Privacy Act and PIA obligations", "Agency-specific security overlays"],
@@ -78,7 +79,7 @@ export const markets: Market[] = [
       { title: "AI assurance", detail: "Applying governance and testing discipline to AI-enabled capabilities." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity & Assurance", detail: "NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support." },
+      { capability: "Cybersecurity & Resilience", detail: "NIST SP 800-171 gap assessments, SSP and POA&M development, RMF package support." },
       { capability: "Artificial Intelligence & Data", detail: "AI risk assessments and governance documentation for AI-enabled programs." },
       { capability: "Mission Support", detail: "Program management and technical documentation for defense programs." },
     ],
@@ -100,7 +101,7 @@ export const markets: Market[] = [
       { title: "AI policy", detail: "Setting acceptable-use and review policies as staff adopt AI tools." },
     ],
     howWeHelp: [
-      { capability: "Cybersecurity & Assurance", detail: "Program assessments against NIST CSF 2.0, policy development and vendor risk management." },
+      { capability: "Cybersecurity & Resilience", detail: "Program assessments against NIST CSF 2.0, policy development and vendor risk management." },
       { capability: "Artificial Intelligence & Data", detail: "AI acceptable-use policies, inventories and data governance." },
       { capability: "Mission Support", detail: "Policy and procedure development, process improvement and training." },
     ],
@@ -131,4 +132,6 @@ export const markets: Market[] = [
 ];
 
 export const publicMarkets = () => markets.filter((m) => m.sector === "public");
+/** Government markets live under Public Sector; everyone else under Who We Serve. */
+export const marketHref = (m: Market) => (m.sector === "public" ? `/public-sector/${m.slug}` : `/who-we-serve/${m.slug}`);
 export const getMarket = (slug: string) => markets.find((m) => m.slug === slug);

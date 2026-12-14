@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
-import { publishedServices } from "@/lib/capabilities";
 import { missionSupport as m } from "@/lib/public-sector";
 
 export const metadata: Metadata = {
@@ -13,8 +12,8 @@ export const metadata: Metadata = {
 export default function MissionSupportPage() {
   return (
     <>
-      <PageHero title="Mission support" intro={m.summary} crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
-        <Link href="/government-contracting/procurement-contact" className="btn bg-teal text-carbon hover:bg-teal-400">Procurement inquiry <Arrow /></Link>
+      <PageHero title="Mission *support*" intro={m.summary} crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
+        <Link href="/public-sector/procurement" className="btn-lum">Procurement inquiry <Arrow /></Link>
       </PageHero>
       <section className="bg-chalk py-20 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12">
@@ -29,13 +28,13 @@ export default function MissionSupportPage() {
       </section>
       <section className="py-20 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12">
-          <h2 className="type-h2 font-semibold lg:col-span-4">What we deliver</h2>
+          <h2 className="type-h2 lg:col-span-4">What we deliver</h2>
           <ol className="lg:col-span-7 lg:col-start-6">
-            {publishedServices(m).map((s, i) => (
+            {m.services.filter((s) => s.published !== false).map((s, i) => (
               <li key={s.name} className="grid gap-2 border-t border-carbon/15 py-7 sm:grid-cols-12 sm:gap-6">
-                <span className="font-mono text-sm text-graphite-500 sm:col-span-1" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-sm font-semibold text-teal-700 sm:col-span-1" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                 <div className="sm:col-span-11">
-                  <h3 className="text-xl font-semibold leading-snug">{s.name}</h3>
+                  <h3 className="text-xl font-medium leading-snug">{s.name}</h3>
                   <p className="mt-2 leading-relaxed text-graphite-600">{s.detail}</p>
                 </div>
               </li>
@@ -55,7 +54,7 @@ export default function MissionSupportPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Have a requirement or sources-sought notice?" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Send a procurement inquiry", href: "/government-contracting/procurement-contact" }} />
+      <CtaBand title="Have a *requirement?*" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
     </>
   );
 }

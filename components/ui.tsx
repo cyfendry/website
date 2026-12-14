@@ -1,6 +1,24 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { SITE_URL } from "@/lib/company";
+import MeshFallback from "@/components/mesh/MeshFallback";
+
+/**
+ * Headline text with signature emphasis: wrap one word or phrase in *asterisks*
+ * to set it in the italic serif. Colour follows the surrounding ground
+ * (teal ink on light, luminous teal inside `.on-dark`).
+ */
+export function Rich({ text }: { text: string }) {
+  const parts = text.split(/\*([^*]+)\*/g);
+  return (
+    <>
+      {parts.map((p, i) => (i % 2 === 1 ? <em key={i} className="hl">{p}</em> : p))}
+    </>
+  );
+}
+
+/** Plain text version of a Rich string, for metadata and aria labels. */
+export const plain = (text: string) => text.replace(/\*/g, "");
 
 export function Arrow({ className = "h-3.5 w-3.5" }: { className?: string }) {
   return (
@@ -46,8 +64,8 @@ export function Breadcrumbs({ items, dark = true }: { items: Crumb[]; dark?: boo
 }
 
 /**
- * Interior page hero. The breadcrumb already says where you are, so there is
- * no eyebrow label above the title.
+ * Interior page hero, on the signature gradient with a quiet still of the mesh.
+ * Titles accept *emphasis*.
  */
 export function PageHero({
   title,
@@ -61,12 +79,14 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="bg-carbon">
+    <section className="on-dark relative isolate overflow-hidden bg-signature">
+      <MeshFallback id="page-hero-mesh" className="pointer-events-none absolute inset-y-0 right-0 -z-10 h-full w-full opacity-40 sm:w-3/4" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.92)_25%,rgba(17,19,19,0.2)_80%)]" aria-hidden="true" />
       <div className="container-site pb-16 pt-10 sm:pb-20 lg:pb-28 lg:pt-14">
         <Breadcrumbs items={crumbs} />
-        <h1 className="type-display mt-10 max-w-[18ch] font-semibold text-white lg:mt-16">{title}</h1>
-        {intro && <p className="mt-6 max-w-[60ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">{intro}</p>}
-        {children && <div className="mt-8 flex flex-col gap-3 sm:flex-row">{children}</div>}
+        <h1 className="type-display mt-12 max-w-[16ch] text-white lg:mt-20"><Rich text={title} /></h1>
+        {intro && <p className="mt-7 max-w-[56ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">{intro}</p>}
+        {children && <div className="mt-9 flex flex-col gap-3 sm:flex-row">{children}</div>}
       </div>
     </section>
   );
@@ -84,17 +104,17 @@ export function SectionHeading({
   className?: string;
 }) {
   return (
-    <div className={`max-w-3xl ${className}`}>
-      <h2 className={`type-h2 font-semibold ${dark ? "text-white" : ""}`}>{title}</h2>
-      {intro && <p className={`mt-4 max-w-[60ch] text-lg leading-relaxed ${dark ? "text-graphite-300" : "text-graphite-600"}`}>{intro}</p>}
+    <div className={`max-w-3xl ${dark ? "on-dark" : ""} ${className}`}>
+      <h2 className={`type-h2 ${dark ? "text-white" : ""}`}><Rich text={title} /></h2>
+      {intro && <p className={`mt-5 max-w-[58ch] text-lg leading-relaxed ${dark ? "text-graphite-300" : "text-graphite-600"}`}>{intro}</p>}
     </div>
   );
 }
 
 export function CtaBand({
-  title = "Tell us what needs to hold up.",
-  body = "Share the system, deadline or review you are preparing for. We aim to reply within two business days.",
-  primary = { label: "Talk to us", href: "/contact" },
+  title = "Where should we *start?*",
+  body = "Tell us what you are working on. A few lines is plenty, and the right person will get back to you.",
+  primary = { label: "Contact us", href: "/contact" },
   secondary = null,
 }: {
   title?: string;
@@ -103,18 +123,18 @@ export function CtaBand({
   secondary?: { label: string; href: string } | null;
 }) {
   return (
-    <section className="bg-teal">
-      <div className="container-site grid gap-8 py-16 lg:grid-cols-12 lg:items-end lg:py-24">
+    <section className="on-dark bg-signature-soft">
+      <div className="container-site grid gap-10 py-20 lg:grid-cols-12 lg:items-end lg:py-28">
         <div className="lg:col-span-8">
-          <h2 className="type-h2 max-w-[20ch] font-semibold text-carbon">{title}</h2>
-          <p className="mt-4 max-w-2xl text-lg text-carbon">{body}</p>
+          <h2 className="type-display max-w-[16ch] text-white"><Rich text={title} /></h2>
+          <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-graphite-300">{body}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row lg:col-span-4 lg:justify-end">
-          <Link href={primary.href} className="btn-carbon">
+          <Link href={primary.href} className="btn-lum">
             {primary.label} <Arrow />
           </Link>
           {secondary && (
-            <Link href={secondary.href} className="btn border border-carbon/40 text-carbon hover:border-carbon hover:bg-carbon hover:text-white">
+            <Link href={secondary.href} className="btn-outline-light">
               {secondary.label}
             </Link>
           )}
@@ -128,7 +148,7 @@ export function LinkCard({ href, title, body, meta }: { href: string; title: str
   return (
     <Link href={href} className="group flex h-full flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal">
       {meta && <span className="eyebrow mb-3">{meta}</span>}
-      <h3 className="text-xl font-semibold leading-snug transition-colors group-hover:text-teal-700">{title}</h3>
+      <h3 className="text-xl font-medium leading-snug transition-colors group-hover:text-teal-700">{title}</h3>
       <p className="mt-3 flex-1 text-[15px] leading-relaxed text-graphite-600">{body}</p>
       <span className="link-arrow mt-5">
         Learn more <Arrow />
@@ -142,7 +162,7 @@ export function CheckList({ items, dark = false }: { items: string[]; dark?: boo
     <ul className="space-y-3">
       {items.map((it) => (
         <li key={it} className={`flex gap-3 text-[15px] leading-relaxed ${dark ? "text-graphite-300" : "text-graphite"}`}>
-          <span className={`mt-2 h-1.5 w-1.5 shrink-0 ${dark ? "bg-teal-300" : "bg-teal"}`} aria-hidden="true" />
+          <span className={`mt-[0.6rem] h-1.5 w-1.5 shrink-0 rounded-full ${dark ? "bg-teal-400" : "bg-teal"}`} aria-hidden="true" />
           {it}
         </li>
       ))}

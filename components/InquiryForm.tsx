@@ -53,7 +53,7 @@ export default function InquiryForm({ type, title }: { type: FormType; title?: s
           <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" strokeOpacity="0.25" strokeWidth="1.5" />
           <path d="M13 20.5l4.5 4.5 9.5-10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="24" className="animate-draw" />
         </svg>
-        <p className="mt-5 font-display text-xl font-semibold text-carbon">Thank you. Your inquiry has been received.</p>
+        <p className="mt-5 text-xl font-medium text-carbon">Thank you. Your inquiry has been received.</p>
         <p className="mt-2 max-w-[48ch] text-[15px] leading-relaxed text-graphite-600">A member of the Cyfendry team will be in touch shortly.</p>
       </div>
     );
@@ -62,7 +62,7 @@ export default function InquiryForm({ type, title }: { type: FormType; title?: s
   if (status === "fallback") {
     return (
       <div ref={resultRef} tabIndex={-1} role="alert" className="animate-fade-up py-4 outline-none">
-        <p className="font-display text-xl font-semibold text-carbon">We couldn&apos;t submit the form automatically.</p>
+        <p className="text-xl font-medium text-carbon">We couldn&apos;t submit the form automatically.</p>
         <p className="mt-2 max-w-[48ch] text-[15px] leading-relaxed text-graphite-600">Your details are ready to send by email. Nothing has been lost.</p>
         <a href={mailto} className="btn-carbon mt-5">
           Send by email
@@ -73,7 +73,7 @@ export default function InquiryForm({ type, title }: { type: FormType; title?: s
 
   return (
     <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2" aria-busy={status === "sending"}>
-      {title && <h2 className="text-2xl font-semibold sm:col-span-2">{title}</h2>}
+      {title && <h2 className="text-2xl font-medium sm:col-span-2">{title}</h2>}
       <div className="hidden" aria-hidden="true">
         <label>
           Leave blank <input type="text" name="company_url" tabIndex={-1} autoComplete="off" />

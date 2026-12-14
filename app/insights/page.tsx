@@ -14,7 +14,7 @@ const fmt = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US"
 export default function InsightsPage() {
   return (
     <>
-      <PageHero title="Insights" intro="Practical perspectives on security, risk, AI governance and modernization from the Cyfendry team." crumbs={[{ label: "Insights" }]} />
+      <PageHero title="*Perspectives*" intro="Practical thinking on AI, security, governance and modernization from the Cyfendry team." crumbs={[{ label: "Insights" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site">
           <ul className="divide-y divide-carbon/10 border-y border-carbon/10">
@@ -23,10 +23,10 @@ export default function InsightsPage() {
                 <Link href={`/insights/${a.slug}`} className="group grid gap-3 py-8 md:grid-cols-12">
                   <div className="md:col-span-3">
                     <span className="eyebrow">{a.topic}</span>
-                    <p className="mt-2 text-sm text-graphite-500">{fmt(a.date)} · {a.readingTime}</p>
+                    <p className="mt-2 text-sm text-graphite-600">{fmt(a.date)} · {a.readingTime}</p>
                   </div>
                   <div className="md:col-span-8">
-                    <h2 className="text-2xl font-semibold leading-snug group-hover:text-teal-700">{a.title}</h2>
+                    <h2 className="text-2xl font-medium leading-snug group-hover:text-teal-700">{a.title}</h2>
                     <p className="mt-2 leading-relaxed text-graphite-600">{a.dek}</p>
                   </div>
                 </Link>

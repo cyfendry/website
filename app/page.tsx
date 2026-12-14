@@ -1,45 +1,46 @@
 import Link from "next/link";
-import { Arrow } from "@/components/ui";
+import Image from "next/image";
+import { Arrow, Rich } from "@/components/ui";
 import IntelligenceMesh from "@/components/mesh/IntelligenceMesh";
-import MeshFallback from "@/components/mesh/MeshFallback";
-import { flagship, practices } from "@/lib/practices";
-import { industries } from "@/lib/nav";
+import { flagship, serviceHref, services } from "@/lib/services";
+import { audiences } from "@/lib/nav";
 import { insights } from "@/lib/insights";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-const formatDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+const formatDate = (d: string) =>
+  new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
-/** Hero headline, set word by word so each word can rise in turn. */
-const HEADLINE = ["AI", "means", "business."];
+/** The four stages of the AI & Data service, as shown on the homepage. */
+const aiFlow = [
+  { stage: "Decide", name: "AI strategy and readiness", line: "Where AI will pay off first" },
+  { stage: "Build", name: "AI agents and automation", line: "Designed around real workflows" },
+  { stage: "Govern", name: "AI governance", line: "Review and monitoring in proportion to risk" },
+  { stage: "Sustain", name: "Data governance", line: "Data that AI can depend on" },
+];
 
 export default function HomePage() {
-  const others = practices.filter((p) => p.key !== flagship.key);
-  const [lead, ...rest] = [...insights].sort((a, b) => b.date.localeCompare(a.date));
+  const rest = services.filter((s) => s.slug !== flagship.slug);
+  const latest = [...insights].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2);
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative isolate flex min-h-[calc(100svh-4rem)] items-end overflow-hidden bg-carbon lg:min-h-[calc(100svh-72px)]">
-        <IntelligenceMesh className="-z-10" controlLabel="background animation" />
+      {/* 1. Hero: motion sits behind the headline at every size */}
+      <section className="on-dark relative isolate flex min-h-[calc(100svh-4rem)] items-end overflow-hidden bg-signature lg:min-h-[calc(100svh-72px)]">
+        <IntelligenceMesh className="-z-10" color="#008D83" highlight="#53D5C3" controlLabel="background animation" />
         <div
-          className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.88)_0%,rgba(16,16,16,0.4)_50%,transparent_75%)] max-md:bg-[linear-gradient(0deg,rgba(16,16,16,0.95)_35%,rgba(16,16,16,0.2)_80%)]"
+          className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.9)_0%,rgba(17,19,19,0.35)_55%,transparent_80%)] max-md:bg-[linear-gradient(0deg,rgba(17,19,19,0.92)_30%,rgba(17,19,19,0.15)_85%)]"
           aria-hidden="true"
         />
         <div className="container-site pb-20 pt-40 sm:pb-24 lg:pb-32">
-          <h1 className="type-hero max-w-[9ch] font-semibold text-white" aria-label={HEADLINE.join(" ")}>
-            {HEADLINE.map((w, i) => (
-              <span key={w} aria-hidden="true" className="inline-block animate-rise" style={{ animationDelay: `${120 + i * 110}ms` }}>
-                {i === HEADLINE.length - 1 ? <span className="text-teal-400">{w}</span> : w}
-                {i < HEADLINE.length - 1 && " "}
-              </span>
-            ))}
+          <h1 className="type-hero max-w-[10ch] animate-rise text-white">
+            AI means <em className="hl">business</em>
           </h1>
-          <p className="mt-8 max-w-[48ch] animate-rise text-lg leading-relaxed text-graphite-300 [animation-delay:520ms] sm:text-xl">
-            Cyfendry is a business and technology consulting firm. We help organizations turn AI into results, and build the data, technology, security, governance and skills to sustain them.
+          <p className="mt-8 max-w-[50ch] animate-rise text-lg leading-relaxed text-graphite-300 [animation-delay:200ms] sm:text-xl">
+            Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
           </p>
-          <div className="mt-10 flex animate-rise flex-col gap-3 [animation-delay:640ms] sm:flex-row">
-            <Link href="/capabilities" className="btn bg-teal text-carbon hover:bg-teal-400">
+          <div className="mt-10 flex animate-rise flex-col gap-3 [animation-delay:320ms] sm:flex-row">
+            <Link href="/services" className="btn-lum">
               Explore our services <Arrow />
             </Link>
             <Link href="/contact" className="btn-outline-light">
@@ -49,147 +50,145 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Perspective */}
-      <section className="bg-chalk py-24 lg:py-40">
-        <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-10">
-          <h2 className="type-display max-w-[11ch] font-semibold lg:col-span-6">The model is the easy part.</h2>
-          <div className="max-w-[54ch] space-y-5 text-lg leading-relaxed text-graphite-600 lg:col-span-5 lg:col-start-8 lg:pt-3">
-            <p>
-              What AI is worth to a business depends on everything around it: the data underneath, the systems it connects to, the controls that keep it safe and the people who use it every day.
+      {/* 2. Who we are */}
+      <section className="bg-chalk py-24 lg:py-36">
+        <div className="container-site grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-5">
+            <h2 className="type-display max-w-[12ch]">Built to get things <em className="hl">moving</em></h2>
+            <p className="mt-8 max-w-[50ch] text-lg leading-relaxed text-graphite-600">
+              Cyfendry is a consulting company with a bias for momentum. We work with leaders to decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.
             </p>
-            <p>
-              Cyfendry brings those disciplines into one firm. The team that shapes the strategy is the team that sees it through.
-            </p>
-            <Link href="/about" className="link-arrow !mt-8 text-base">
+            <Link href="/about" className="link-arrow mt-8">
               About Cyfendry <Arrow />
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section aria-labelledby="services" className="bg-white">
-        <div className="container-site flex flex-col justify-between gap-6 pb-14 pt-24 md:flex-row md:items-end lg:pb-20 lg:pt-32">
-          <h2 id="services" className="type-display font-semibold">Services</h2>
-          <p className="max-w-[42ch] text-lg leading-relaxed text-graphite-600">
-            Five practices, each with its own depth, that work as one team when the problem calls for it.
-          </p>
-        </div>
-
-        <article className="bg-teal py-20 lg:py-28">
-          <div className="container-site grid gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <p className="font-mono text-sm text-carbon">{flagship.index}</p>
-              <h3 className="type-display mt-6 max-w-[13ch] font-semibold text-carbon">{flagship.name}</h3>
+          <div className="relative lg:col-span-6 lg:col-start-7">
+            <div className="relative aspect-[4/3] w-[88%] overflow-hidden">
+              <Image src="/images/architecture.jpg" alt="" fill sizes="(min-width: 1024px) 45vw, 88vw" className="object-cover" />
             </div>
-            <div className="lg:col-span-4 lg:col-start-9 lg:self-end">
-              <p className="text-lg leading-relaxed text-carbon">{flagship.line}</p>
-              <ul className="mt-6 space-y-2 border-t border-carbon/30 pt-5 text-[15px] text-carbon">
-                {flagship.offers.map((o) => <li key={o}>{o}</li>)}
-              </ul>
-              <Link href={flagship.href} className="btn-carbon mt-8">
-                Explore AI &amp; Data <Arrow />
-              </Link>
+            <div className="relative -mt-[22%] ml-auto aspect-[4/3] w-[52%] overflow-hidden border-[6px] border-chalk">
+              <Image src="/images/team-working-session.jpg" alt="A team working together around a table" fill sizes="(min-width: 1024px) 28vw, 52vw" className="object-cover" />
             </div>
           </div>
-        </article>
-
-        <div className="container-site grid gap-x-16 pb-24 pt-6 md:grid-cols-2 lg:pb-32">
-          {others.map((p) => (
-            <Link key={p.key} href={p.href} className="group mt-14 block border-t border-carbon/15 pt-8">
-              <article>
-                <p className="font-mono text-sm text-graphite-500">{p.index}</p>
-                <h3 className="type-h2 mt-4 max-w-[16ch] font-semibold transition-colors group-hover:text-teal-700">{p.name}</h3>
-                <p className="mt-5 max-w-[46ch] text-lg leading-relaxed text-graphite-600">{p.line}</p>
-                <span className="link-arrow mt-6 text-base">
-                  Explore <span className="sr-only">{p.name}</span> <Arrow />
-                </span>
-              </article>
-            </Link>
-          ))}
         </div>
       </section>
 
-      {/* Industries */}
-      <section aria-labelledby="industries" className="bg-carbon py-24 lg:py-32">
+      {/* 3. Featured service: AI & Data */}
+      <section className="on-dark relative isolate overflow-hidden bg-carbon py-24 lg:py-36">
+        <div className="pointer-events-none absolute -right-48 -top-48 -z-10 h-[44rem] w-[44rem] rounded-full bg-[radial-gradient(circle,rgba(83,213,195,0.2),transparent_65%)]" aria-hidden="true" />
         <div className="container-site">
-          <h2 id="industries" className="type-display font-semibold text-white">Industries</h2>
-          <ul className="mt-16 grid gap-px bg-white/10 md:grid-cols-3">
-            {industries.map((ind) => (
-              <li key={ind.href} className="bg-carbon md:pl-8 md:first:pl-0">
-                <Link href={ind.href} className="group flex h-full flex-col pb-10 pt-8 md:pr-8">
-                  <h3 className="type-h3 font-semibold text-white transition-colors group-hover:text-teal-400">{ind.label}</h3>
-                  <p className="mt-4 max-w-[40ch] leading-relaxed text-graphite-300">{ind.description}</p>
-                  <span className="link-arrow-dark mt-8 text-base">
-                    Learn more <span className="sr-only">about {ind.label}</span> <Arrow />
-                  </span>
-                </Link>
+          <p className="eyebrow">{flagship.name}</p>
+          <h2 className="type-display mt-5 max-w-[14ch] text-white"><Rich text={flagship.headline} /></h2>
+          <p className="mt-8 max-w-[56ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">
+            We design and build AI agents and automation around specific work in your organization, with the access controls and human oversight that let you expand them safely.
+          </p>
+          <ol className="mt-16 grid gap-px bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
+            {aiFlow.map((f) => (
+              <li key={f.stage} className="relative bg-carbon pb-2 pt-10 sm:pr-8 lg:pt-12">
+                <span className="absolute left-0 top-0 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-teal-400 shadow-[0_0_0_6px_rgba(83,213,195,0.15)]" aria-hidden="true" />
+                <span className="eyebrow">{f.stage}</span>
+                <span className="mt-3 block text-xl font-medium text-white">{f.name}</span>
+                <span className="mt-2 block text-[15px] leading-relaxed text-graphite-300">{f.line}</span>
               </li>
             ))}
-          </ul>
+          </ol>
+          <Link href={serviceHref(flagship)} className="btn-lum mt-14">
+            Explore AI &amp; Data <Arrow />
+          </Link>
         </div>
       </section>
 
-      {/* Insights */}
-      {lead && (
-        <section aria-labelledby="insights" className="bg-chalk py-24 lg:py-32">
-          <div className="container-site">
-            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-              <h2 id="insights" className="type-display font-semibold">Insights</h2>
-              <Link href="/insights" className="link-arrow text-base">All insights <Arrow /></Link>
-            </div>
-            <div className="mt-14 grid gap-12 lg:grid-cols-12">
-              <Link href={`/insights/${lead.slug}`} className="group lg:col-span-7">
-                <article className="border-t-2 border-carbon pt-6">
-                  <p className="text-sm text-graphite-600">{lead.topic} · <time dateTime={lead.date}>{formatDate(lead.date)}</time></p>
-                  <h3 className="type-h2 mt-4 font-semibold transition-colors group-hover:text-teal-700">{lead.title}</h3>
-                  <p className="mt-5 max-w-[58ch] text-lg leading-relaxed text-graphite-600">{lead.dek}</p>
-                </article>
-              </Link>
-              <ul className="lg:col-span-4 lg:col-start-9">
-                {rest.map((i) => (
-                  <li key={i.slug} className="border-t border-carbon/20 py-6 first:pt-6">
-                    <Link href={`/insights/${i.slug}`} className="group block">
-                      <p className="text-sm text-graphite-600">{i.topic}</p>
-                      <h3 className="mt-2 text-xl font-semibold leading-snug transition-colors group-hover:text-teal-700">{i.title}</h3>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Careers */}
-      <section aria-labelledby="careers" className="bg-white py-24 lg:py-32">
-        <div className="container-site grid gap-10 lg:grid-cols-12">
-          <h2 id="careers" className="type-display font-semibold lg:col-span-6">Careers</h2>
-          <div className="lg:col-span-5 lg:col-start-8 lg:pt-3">
-            <p className="text-lg leading-relaxed text-graphite-600">
-              We look for people with depth in AI, technology, security, governance and education, and the judgment to connect them. Join our talent network to hear about upcoming roles.
-            </p>
-            <Link href="/careers" className="link-arrow mt-7 text-base">Careers at Cyfendry <Arrow /></Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Closing */}
-      <section className="relative isolate overflow-hidden bg-carbon py-28 lg:py-40">
-        <MeshFallback id="closing-mesh" className="-z-10 opacity-70" />
-        <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.95)_20%,transparent_80%)]" aria-hidden="true" />
+      {/* 4. The other services */}
+      <section className="bg-chalk py-24 lg:py-36">
         <div className="container-site">
-          <h2 className="type-display max-w-[12ch] font-semibold text-white">
-            AI means business. <span className="text-teal-400">So do we.</span>
-          </h2>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">
-              Contact us <Arrow />
-            </Link>
-            <Link href="/capabilities" className="btn-outline-light">
-              Explore our services
-            </Link>
+          <h2 className="type-display max-w-[14ch]">The rest of the <em className="hl">stack</em></h2>
+          <div className="mt-16 grid gap-px bg-carbon/15 md:grid-cols-2">
+            {rest.map((s) => (
+              <Link key={s.slug} href={serviceHref(s)} className="group flex flex-col bg-chalk py-10 md:odd:pr-12 md:even:pl-12">
+                <span className="text-sm font-semibold text-teal-700">{s.name}</span>
+                <h3 className="type-h3 mt-4 max-w-[20ch] transition-colors group-hover:text-teal-800"><Rich text={s.headline} /></h3>
+                <p className="mt-4 flex-1 max-w-[46ch] leading-relaxed text-graphite-600">{s.line}</p>
+                <span className="link-arrow mt-6">Explore {s.short} <Arrow /></span>
+              </Link>
+            ))}
           </div>
+        </div>
+      </section>
+
+      {/* 5. Who we serve */}
+      <section className="py-24 lg:py-32">
+        <div className="container-site">
+          <h2 className="type-display">Who we <em className="hl">serve</em></h2>
+          <div className="mt-14 grid gap-10 md:grid-cols-3">
+            {audiences.map((a) => (
+              <Link key={a.href} href={a.href} className="group flex flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal">
+                <h3 className="text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">{a.label}</h3>
+                <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{a.description}</p>
+                <span className="link-arrow mt-6">Explore <span className="sr-only">{a.label}</span> <Arrow /></span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Insights */}
+      <section className="border-t border-carbon/10 py-24 lg:py-32">
+        <div className="container-site">
+          <div className="flex flex-wrap items-end justify-between gap-5">
+            <h2 className="type-display">Perspectives</h2>
+            <Link href="/insights" className="link-arrow">All insights <Arrow /></Link>
+          </div>
+          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+            {latest.map((i, n) => (
+              <Link
+                key={i.slug}
+                href={`/insights/${i.slug}`}
+                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-signature text-white" : "bg-chalk text-carbon hover:bg-chalk-200"}`}
+              >
+                <span className="eyebrow">{i.topic}</span>
+                <span>
+                  <span className={`block text-2xl font-medium leading-snug tracking-tight sm:text-3xl ${n === 0 ? "group-hover:text-teal-300" : "group-hover:text-teal-800"}`}>{i.title}</span>
+                  <span className={`mt-5 block text-sm ${n === 0 ? "text-graphite-300" : "text-graphite-600"}`}>
+                    <time dateTime={i.date}>{formatDate(i.date)}</time> · {i.readingTime}
+                  </span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 7. Purpose */}
+      <section className="on-teal bg-teal-400 py-24 lg:py-32">
+        <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
+          <h2 className="type-display max-w-[12ch] text-carbon lg:col-span-6">Initiative is a <em className="hl">habit</em></h2>
+          <p className="max-w-[48ch] text-lg leading-relaxed text-carbon sm:text-xl lg:col-span-5 lg:col-start-8">
+            We look for the next problem while it is still small and cheap to solve. That habit shapes everything from the first conversation to the training we leave behind.
+          </p>
+        </div>
+      </section>
+
+      {/* 8. Careers */}
+      <section className="py-24 lg:py-32">
+        <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
+          <h2 className="type-display max-w-[12ch] lg:col-span-6">Bring your <em className="hl">initiative</em></h2>
+          <div className="lg:col-span-5 lg:col-start-8">
+            <p className="max-w-[48ch] text-lg leading-relaxed text-graphite-600">
+              We hire people who see what needs doing and get on with it. Join our talent network to hear about upcoming roles.
+            </p>
+            <Link href="/careers" className="link-arrow mt-6">Careers at Cyfendry <Arrow /></Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 9. Contact */}
+      <section className="on-dark bg-signature-soft">
+        <div className="container-site py-24 lg:py-36">
+          <h2 className="type-display max-w-[14ch] text-white">Where should we <em className="hl">start?</em></h2>
+          <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-graphite-300">Tell us what you are working on. A few lines is plenty.</p>
+          <Link href="/contact" className="btn-lum mt-10">
+            Contact us <Arrow />
+          </Link>
         </div>
       </section>
     </>
