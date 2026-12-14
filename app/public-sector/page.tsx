@@ -47,7 +47,7 @@ export default function PublicSectorPage() {
         </div>
       </section>
 
-      <section className="on-dark bg-navy py-20 lg:py-24">
+      <section className="on-dark bg-carbon py-20 lg:py-24">
         <div className="container-site">
           <h2 className="type-h2 text-white">Federal, state and <em className="hl">local</em></h2>
           <div className="mt-12 grid gap-x-10 gap-y-10 md:grid-cols-3">

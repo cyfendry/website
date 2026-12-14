@@ -123,18 +123,18 @@ export function CtaBand({
   secondary?: { label: string; href: string } | null;
 }) {
   return (
-    <section className="on-dark bg-navy">
+    <section className="on-teal bg-teal">
       <div className="container-site grid gap-10 py-20 lg:grid-cols-12 lg:items-end lg:py-28">
         <div className="lg:col-span-8">
-          <h2 className="type-display max-w-[16ch] text-white"><Rich text={title} /></h2>
-          <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-graphite-300">{body}</p>
+          <h2 className="type-display max-w-[16ch] text-carbon"><Rich text={title} /></h2>
+          <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-carbon">{body}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row lg:col-span-4 lg:justify-end">
-          <Link href={primary.href} className="btn-lum">
+          <Link href={primary.href} className="btn-carbon">
             {primary.label} <Arrow />
           </Link>
           {secondary && (
-            <Link href={secondary.href} className="btn-outline-light">
+            <Link href={secondary.href} className="btn-outline">
               {secondary.label}
             </Link>
           )}

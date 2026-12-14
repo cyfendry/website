@@ -11,10 +11,6 @@ const config: Config = {
         paper: "#FBFAF7",
         // Signature teal #008D83 for fills and large type only. teal-700 for text on light grounds (AA);
         // teal-400 is luminous teal, for emphasis and links on carbon (AAA).
-        /** Logo navy. Used sparingly as a highlight, never as a main ground. */
-        navy: { DEFAULT: "#021A62", 700: "#0A2A8A" },
-        green: "#008E73",
-        mint: "#DCF0EA",
         teal: { DEFAULT: "#008D83", 900: "#0C2D2A", 850: "#0A4741", 800: "#005E57", 700: "#00756C", 600: "#008D83", 400: "#53D5C3", 300: "#8BE3D6", 100: "#DDF1EE" },
         graphite: { DEFAULT: "#2A2F2F", 600: "#5C6261", 500: "#5F6564", 400: "#8F9493", 300: "#A9AEAD", 200: "#E3E1DC" },
       },

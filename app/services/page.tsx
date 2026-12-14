@@ -42,12 +42,12 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-chalk py-20 lg:py-28">
+      <section className="py-20 lg:py-28">
         <div className="container-site">
           <h2 className="type-h2 max-w-[18ch]">The rest of the <em className="hl">stack</em></h2>
           <div className="mt-14 grid gap-px bg-carbon/15 md:grid-cols-2">
             {rest.map((s) => (
-              <article key={s.slug} className="flex flex-col bg-chalk py-10 md:odd:pr-10 md:even:pl-10">
+              <article key={s.slug} className="flex flex-col bg-white py-10 md:odd:pr-10 md:even:pl-10">
                 <p className="text-sm font-semibold text-teal-700">{s.index} · {s.name}</p>
                 <h3 className="type-h3 mt-4 max-w-[20ch]"><Rich text={s.headline} /></h3>
                 <p className="mt-4 flex-1 leading-relaxed text-graphite-600">{s.line}</p>

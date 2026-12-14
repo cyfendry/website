@@ -37,10 +37,9 @@ export default function HomePage() {
             AI means <em className="hl">business</em>
           </h1>
           <div className="mt-14 max-w-[34rem] animate-rise [animation-delay:200ms] sm:ml-[18%] lg:mt-20 lg:ml-[38%]">
-            <span className="block h-1.5 w-20 bg-teal-400" aria-hidden="true" />
-            <p className="mt-8 text-xl font-semibold text-white sm:text-2xl">A business and technology consulting company</p>
+            <p className="text-xl font-semibold text-white sm:text-2xl">Intelligence with initiative</p>
             <p className="mt-5 text-lg leading-relaxed text-graphite-300 sm:text-xl">
-              We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
+              Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
             </p>
             <Link href="/services" className="group mt-10 inline-flex items-center gap-5 text-lg font-semibold text-white">
               Explore our services
@@ -53,7 +52,7 @@ export default function HomePage() {
       </section>
 
       {/* 2. Who we are */}
-      <section className="bg-chalk py-24 lg:py-36">
+      <section className="bg-white py-24 lg:py-36">
         <div className="container-site grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
             <h2 className="type-display max-w-[12ch]">Built to get things <em className="hl">moving</em></h2>
@@ -100,12 +99,12 @@ export default function HomePage() {
       </section>
 
       {/* 4. The other services */}
-      <section className="bg-chalk py-24 lg:py-36">
+      <section className="bg-white py-24 lg:py-36">
         <div className="container-site">
           <h2 className="type-display max-w-[14ch]">The rest of the <em className="hl">stack</em></h2>
           <div className="mt-16 grid gap-px bg-carbon/15 md:grid-cols-2">
             {rest.map((s) => (
-              <Link key={s.slug} href={serviceHref(s)} className="group flex flex-col bg-chalk py-10 md:odd:pr-12 md:even:pl-12">
+              <Link key={s.slug} href={serviceHref(s)} className="group flex flex-col bg-white py-10 md:odd:pr-12 md:even:pl-12">
                 <span className="text-sm font-semibold text-teal-700">{s.name}</span>
                 <h3 className="type-h3 mt-4 max-w-[20ch] transition-colors group-hover:text-teal-800"><Rich text={s.headline} /></h3>
                 <p className="mt-4 flex-1 max-w-[46ch] leading-relaxed text-graphite-600">{s.line}</p>
@@ -117,7 +116,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Who we serve */}
-      <section className="bg-mint py-24 lg:py-32">
+      <section className="bg-chalk py-24 lg:py-32">
         <div className="container-site">
           <h2 className="type-display">Who we <em className="hl">serve</em></h2>
           <div className="mt-14 grid gap-10 md:grid-cols-3">
@@ -144,12 +143,12 @@ export default function HomePage() {
               <Link
                 key={i.slug}
                 href={`/insights/${i.slug}`}
-                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white" : "bg-chalk text-carbon hover:bg-chalk-200"}`}
+                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white" : "on-teal bg-teal text-carbon hover:bg-teal-400"}`}
               >
                 <span className="eyebrow">{i.topic}</span>
                 <span>
-                  <span className={`block text-2xl font-medium leading-snug tracking-tight sm:text-3xl ${n === 0 ? "group-hover:text-teal-300" : "group-hover:text-teal-800"}`}>{i.title}</span>
-                  <span className={`mt-5 block text-sm ${n === 0 ? "text-graphite-300" : "text-graphite-600"}`}>
+                  <span className={`block text-2xl font-medium leading-snug tracking-tight sm:text-3xl ${n === 0 ? "group-hover:text-teal-300" : ""}`}>{i.title}</span>
+                  <span className={`mt-5 block text-sm ${n === 0 ? "text-graphite-300" : "text-carbon"}`}>
                     <time dateTime={i.date}>{formatDate(i.date)}</time> · {i.readingTime}
                   </span>
                 </span>
@@ -160,10 +159,10 @@ export default function HomePage() {
       </section>
 
       {/* 7. Purpose */}
-      <section className="on-teal bg-green py-24 lg:py-32">
+      <section className="on-dark bg-carbon py-24 lg:py-32">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
-          <h2 className="type-display max-w-[12ch] text-carbon lg:col-span-6">Initiative is a <em className="hl">habit</em></h2>
-          <p className="max-w-[48ch] text-lg leading-relaxed text-carbon sm:text-xl lg:col-span-5 lg:col-start-8">
+          <h2 className="type-display max-w-[12ch] text-white lg:col-span-6">Initiative is a <em className="hl">habit</em></h2>
+          <p className="max-w-[48ch] text-lg leading-relaxed text-graphite-300 sm:text-xl lg:col-span-5 lg:col-start-8">
             We look for the next problem while it is still small and cheap to solve. That habit shapes everything from the first conversation to the training we leave behind.
           </p>
         </div>
@@ -183,11 +182,11 @@ export default function HomePage() {
       </section>
 
       {/* 9. Contact */}
-      <section className="on-dark bg-navy">
+      <section className="on-teal bg-teal">
         <div className="container-site py-24 lg:py-36">
-          <h2 className="type-display max-w-[14ch] text-white">Where should we <em className="hl">start?</em></h2>
-          <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-graphite-300">Tell us what you are working on. A few lines is plenty.</p>
-          <Link href="/contact" className="btn-lum mt-10">
+          <h2 className="type-display max-w-[14ch] text-carbon">Where should we <em className="hl">start?</em></h2>
+          <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-carbon">Tell us what you are working on. A few lines is plenty.</p>
+          <Link href="/contact" className="btn-carbon mt-10">
             Contact us <Arrow />
           </Link>
         </div>

@@ -7,7 +7,6 @@
   --teal: #008d83;
   --teal-700: #00756c;
   --lum: #53d5c3;
-  --navy: #021a62;
   --chalk: #f4f2ed;
   --graphite: #2a2f2f;
 }
@@ -30,6 +29,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 
 :focus-visible { outline: 2px solid var(--teal-700); outline-offset: 3px; border-radius: 2px; }
 .on-dark :focus-visible { outline-color: var(--lum); }
+.on-teal :focus-visible { outline-color: #111313; }
 
 @layer components {
   .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-10; }
@@ -72,7 +72,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
   .btn-outline-light { @apply btn border border-white/40 text-white hover:border-white hover:bg-white/[0.06]; }
   /* Primary action on dark grounds. */
   .btn-lum { @apply btn bg-teal-400 text-carbon hover:bg-white; }
-  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-navy; }
+  .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-700 transition-colors hover:text-carbon; }
   .link-arrow-dark { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-teal-400 transition-colors hover:text-white; }
   /* Signature gradient for heroes and dark bands. */
   .arrow-nudge { transition: transform 180ms cubic-bezier(0.2, 0.7, 0.2, 1); }
@@ -116,4 +116,5 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
   main { padding: 0 !important; }
 }
 
-::selection { background: var(--navy); color: #fff; }
+::selection { background: #53d5c3; color: #111313; }
+.on-teal .eyebrow { color: #111313; }
