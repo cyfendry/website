@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <section className="on-dark bg-signature py-24 lg:py-36">
+    <section className="on-dark bg-carbon py-24 lg:py-36">
       <div className="container-site max-w-3xl">
         <p className="eyebrow mb-5">404</p>
         <h1 className="type-display text-white">This page took the <em className="hl">initiative</em></h1>

@@ -63,14 +63,14 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <section className="bg-chalk py-16 lg:py-20">
-        <div className="container-site grid gap-px bg-carbon/15 md:grid-cols-2">
-          <div className="bg-chalk py-6 md:pr-10">
+      <section className="bg-mint py-16 lg:py-20">
+        <div className="container-site grid divide-y divide-carbon/15 md:grid-cols-2 md:divide-x md:divide-y-0">
+          <div className="bg-mint py-6 md:pr-10">
             <h2 className="text-xl font-medium">For commercial organizations</h2>
             <p className="mt-3 leading-relaxed text-graphite-600">{s.forCommercial}</p>
             <Link href="/who-we-serve/commercial-enterprise" className="link-arrow mt-4">Commercial &amp; Enterprise <Arrow /></Link>
           </div>
-          <div className="bg-chalk py-6 md:pl-10">
+          <div className="bg-mint py-6 md:pl-10">
             <h2 className="text-xl font-medium">For the public sector</h2>
             <p className="mt-3 leading-relaxed text-graphite-600">{s.forPublic}</p>
             <Link href="/public-sector" className="link-arrow mt-4">Public Sector <Arrow /></Link>
@@ -78,7 +78,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <section className="on-dark bg-signature py-20 lg:py-28">
+      <section className="on-dark bg-carbon py-20 lg:py-28">
         <div className="container-site">
           <h2 className="type-h2 text-white">How we <em className="hl">work</em></h2>
           <ol className="mt-12 grid gap-x-10 gap-y-10 md:grid-cols-3">

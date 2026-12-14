@@ -163,7 +163,7 @@ export default function SiteHeader() {
 
       {/* Mobile full-screen menu */}
       {mobileOpen && (
-        <div id="mobile-nav" className="on-dark fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain bg-signature lg:hidden">
+        <div id="mobile-nav" className="on-dark fixed inset-x-0 bottom-0 top-16 z-40 animate-enter overflow-y-auto overscroll-contain bg-carbon lg:hidden">
           <nav aria-label="Mobile" className="container-site flex min-h-full flex-col pb-10 pt-6">
             <ul className="border-b border-white/10">
               {entries.map((e) =>

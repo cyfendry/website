@@ -22,7 +22,6 @@ export default function ServicesPage() {
 
       {/* Flagship: AI & Data */}
       <section className="on-dark relative isolate overflow-hidden bg-carbon py-20 lg:py-28">
-        <div className="pointer-events-none absolute -right-40 -top-40 -z-10 h-[36rem] w-[36rem] rounded-full bg-[radial-gradient(circle,rgba(83,213,195,0.18),transparent_65%)]" aria-hidden="true" />
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <p className="eyebrow">{flagship.index} · {flagship.name}</p>

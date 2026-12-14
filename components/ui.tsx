@@ -79,7 +79,7 @@ export function PageHero({
   children?: ReactNode;
 }) {
   return (
-    <section className="on-dark relative isolate overflow-hidden bg-signature">
+    <section className="on-dark relative isolate overflow-hidden bg-carbon">
       <MeshFallback id="page-hero-mesh" className="pointer-events-none absolute inset-y-0 right-0 -z-10 h-full w-full opacity-40 sm:w-3/4" />
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.92)_25%,rgba(17,19,19,0.2)_80%)]" aria-hidden="true" />
       <div className="container-site pb-16 pt-10 sm:pb-20 lg:pb-28 lg:pt-14">
@@ -123,7 +123,7 @@ export function CtaBand({
   secondary?: { label: string; href: string } | null;
 }) {
   return (
-    <section className="on-dark bg-signature-soft">
+    <section className="on-dark bg-navy">
       <div className="container-site grid gap-10 py-20 lg:grid-cols-12 lg:items-end lg:py-28">
         <div className="lg:col-span-8">
           <h2 className="type-display max-w-[16ch] text-white"><Rich text={title} /></h2>

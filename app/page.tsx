@@ -26,8 +26,7 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Hero: motion sits behind the headline at every size */}
-      <section className="on-dark relative isolate flex -mt-16 min-h-[100svh] items-end overflow-hidden bg-signature lg:-mt-[72px]">
-        <div className="pointer-events-none absolute -bottom-1/3 -left-1/4 -z-10 h-[60rem] w-[60rem] max-w-none rounded-full bg-[radial-gradient(circle,rgba(2,26,98,0.55),transparent_62%)]" aria-hidden="true" />
+      <section className="on-dark relative isolate flex -mt-16 min-h-[100svh] items-end overflow-hidden bg-carbon lg:-mt-[72px]">
         <IntelligenceMesh className="-z-10" color="#008D83" highlight="#53D5C3" controlLabel="background animation" />
         <div
           className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.9)_0%,rgba(17,19,19,0.35)_55%,transparent_80%)] max-md:bg-[linear-gradient(0deg,rgba(17,19,19,0.92)_30%,rgba(17,19,19,0.15)_85%)]"
@@ -78,7 +77,6 @@ export default function HomePage() {
 
       {/* 3. Featured service: AI & Data */}
       <section className="on-dark relative isolate overflow-hidden bg-carbon py-24 lg:py-36">
-        <div className="pointer-events-none absolute -right-48 -top-48 -z-10 h-[44rem] w-[44rem] rounded-full bg-[radial-gradient(circle,rgba(83,213,195,0.2),transparent_65%)]" aria-hidden="true" />
         <div className="container-site">
           <p className="eyebrow">{flagship.name}</p>
           <h2 className="type-display mt-5 max-w-[14ch] text-white"><Rich text={flagship.headline} /></h2>
@@ -119,7 +117,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Who we serve */}
-      <section className="py-24 lg:py-32">
+      <section className="bg-mint py-24 lg:py-32">
         <div className="container-site">
           <h2 className="type-display">Who we <em className="hl">serve</em></h2>
           <div className="mt-14 grid gap-10 md:grid-cols-3">
@@ -146,7 +144,7 @@ export default function HomePage() {
               <Link
                 key={i.slug}
                 href={`/insights/${i.slug}`}
-                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-signature text-white" : "bg-chalk text-carbon hover:bg-chalk-200"}`}
+                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white" : "bg-chalk text-carbon hover:bg-chalk-200"}`}
               >
                 <span className="eyebrow">{i.topic}</span>
                 <span>
@@ -162,7 +160,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. Purpose */}
-      <section className="on-teal bg-teal-400 py-24 lg:py-32">
+      <section className="on-teal bg-green py-24 lg:py-32">
         <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
           <h2 className="type-display max-w-[12ch] text-carbon lg:col-span-6">Initiative is a <em className="hl">habit</em></h2>
           <p className="max-w-[48ch] text-lg leading-relaxed text-carbon sm:text-xl lg:col-span-5 lg:col-start-8">
@@ -185,7 +183,7 @@ export default function HomePage() {
       </section>
 
       {/* 9. Contact */}
-      <section className="on-dark bg-signature-soft">
+      <section className="on-dark bg-navy">
         <div className="container-site py-24 lg:py-36">
           <h2 className="type-display max-w-[14ch] text-white">Where should we <em className="hl">start?</em></h2>
           <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-graphite-300">Tell us what you are working on. A few lines is plenty.</p>
