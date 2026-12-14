@@ -7,7 +7,7 @@ Implements the creative director's revision brief on the preview branch. Brand a
 | Section | Headline | Treatment |
 |---|---|---|
 | Hero | AI means business | Campaign line, one italic serif word. Supporting headline "Change worth making", narrative paragraph, "See what we do" |
-| Company introduction | A consulting company with an appetite for better | Large sans headline, standard descriptor in the body, "More about us" |
+| Company introduction | A company with an appetite for better | Large sans headline, standard descriptor in the body, "More about us" |
 | Featured AI | AI with a job to do | Four feature cards, each with its own computational graphic and a link to that offer on the AI & Data page |
 | Other services | Good ideas need good company | Editorial index of the four services with their official names and headlines |
 | Who we serve | Who we serve | Unchanged structure |
@@ -37,7 +37,7 @@ Italic serif is reserved for the campaign headline, the brand philosophy stateme
 | AI means business | No slogan match found (earlier check) |
 | Change worth making | No exact match. Nearest: McKinsey "Change that Matters" |
 | Business as unusual | Existing US trademark owned by Beazley plc (printed publications, filed 2013) and a well-known book title by Anita Roddick. Not recommended as a permanent line |
-| A consulting company with an appetite for better | No match. "Appetite" is the name of an unrelated design consultancy |
+| A company with an appetite for better | No match. "Appetite" is the name of an unrelated design consultancy |
 | Good ideas need good company / Good work takes curious minds / Make resilience second nature | No exact matches |
 
 Campaign headlines are working copy, not cleared taglines. A trademark attorney should clear any line before permanent use.

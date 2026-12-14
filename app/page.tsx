@@ -61,7 +61,7 @@ export default function HomePage() {
           <div className="lg:col-span-7">
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-teal-700">About Cyfendry</p>
             <h2 className="mt-6 max-w-[15ch] text-[clamp(2.6rem,1.6rem+3.6vw,4.75rem)] font-medium leading-[1] tracking-[-0.045em]">
-              A consulting company with an appetite for better
+              A company with an appetite for better
             </h2>
           </div>
           <div className="flex flex-col justify-end lg:col-span-4 lg:col-start-9">
