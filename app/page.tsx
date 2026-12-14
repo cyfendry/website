@@ -26,25 +26,27 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Hero: motion sits behind the headline at every size */}
-      <section className="on-dark relative isolate flex min-h-[calc(100svh-4rem)] items-end overflow-hidden bg-signature lg:min-h-[calc(100svh-72px)]">
+      <section className="on-dark relative isolate flex -mt-16 min-h-[100svh] items-end overflow-hidden bg-signature lg:-mt-[72px]">
         <IntelligenceMesh className="-z-10" color="#008D83" highlight="#53D5C3" controlLabel="background animation" />
         <div
           className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.9)_0%,rgba(17,19,19,0.35)_55%,transparent_80%)] max-md:bg-[linear-gradient(0deg,rgba(17,19,19,0.92)_30%,rgba(17,19,19,0.15)_85%)]"
           aria-hidden="true"
         />
-        <div className="container-site pb-20 pt-40 sm:pb-24 lg:pb-32">
+        <div className="container-site pb-20 pt-40 sm:pb-24 sm:pt-48 lg:pb-32 lg:pt-56">
           <h1 className="type-hero max-w-[10ch] animate-rise text-white">
             AI means <em className="hl">business</em>
           </h1>
-          <p className="mt-8 max-w-[50ch] animate-rise text-lg leading-relaxed text-graphite-300 [animation-delay:200ms] sm:text-xl">
-            Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
-          </p>
-          <div className="mt-10 flex animate-rise flex-col gap-3 [animation-delay:320ms] sm:flex-row">
-            <Link href="/services" className="btn-lum">
-              Explore our services <Arrow />
-            </Link>
-            <Link href="/contact" className="btn-outline-light">
-              Contact us
+          <div className="mt-14 max-w-[34rem] animate-rise [animation-delay:200ms] sm:ml-[18%] lg:mt-20 lg:ml-[38%]">
+            <span className="block h-1.5 w-20 bg-teal-400" aria-hidden="true" />
+            <p className="mt-8 text-xl font-semibold text-white sm:text-2xl">A business and technology consulting company</p>
+            <p className="mt-5 text-lg leading-relaxed text-graphite-300 sm:text-xl">
+              We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
+            </p>
+            <Link href="/services" className="group mt-10 inline-flex items-center gap-5 text-lg font-semibold text-white">
+              Explore our services
+              <span className="inline-flex h-12 w-12 items-center justify-center bg-teal-400 text-carbon transition-colors group-hover:bg-white">
+                <Arrow className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </span>
             </Link>
           </div>
         </div>
@@ -56,7 +58,7 @@ export default function HomePage() {
           <div className="lg:col-span-5">
             <h2 className="type-display max-w-[12ch]">Built to get things <em className="hl">moving</em></h2>
             <p className="mt-8 max-w-[50ch] text-lg leading-relaxed text-graphite-600">
-              Cyfendry is a consulting company with a bias for momentum. We work with leaders to decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.
+              We bring a bias for momentum. We work with leaders to decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.
             </p>
             <Link href="/about" className="link-arrow mt-8">
               About Cyfendry <Arrow />

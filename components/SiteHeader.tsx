@@ -52,6 +52,8 @@ export default function SiteHeader() {
   }, []);
 
   useEffect(() => {
+    // The header scrolls with the page, so bring it back into view before the menu opens below it.
+    if (mobileOpen) window.scrollTo({ top: 0 });
     document.body.style.overflow = mobileOpen ? "hidden" : "";
   }, [mobileOpen]);
 
@@ -61,7 +63,7 @@ export default function SiteHeader() {
 
   return (
     <>
-      <header className="on-dark no-print sticky top-0 z-50 border-b border-white/10 bg-carbon">
+      <header className={`on-dark no-print relative z-50 ${pathname === "/" && !mobileOpen ? "bg-transparent" : "bg-carbon"}`}>
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:text-carbon">
           Skip to main content
         </a>
