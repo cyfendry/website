@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Arrow, CtaBand, PageHero } from "@/components/ui";
 import { company } from "@/lib/company";
 import { serviceHref, services } from "@/lib/services";
-import Photo from "@/components/Photo";
+import Motif from "@/components/graphics/Motif";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -16,7 +16,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        title="Built to get things *moving*"
+        title="Built to get things moving"
         intro="Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them."
         crumbs={[{ label: "About Us" }]}
       />
@@ -46,16 +46,15 @@ export default function AboutPage() {
                 </div>
               ))}
             </dl>
-            <p className="mt-8 font-serif text-3xl italic leading-tight text-carbon">
-              Intelligence with <span className="text-teal-700">initiative</span>
-            </p>
           </aside>
         </div>
       </section>
-      <Photo src="/images/team-working-session.jpg" alt="A team working together around a table" position="50% 45%" />
+      <div className="relative h-[18rem] overflow-hidden bg-carbon sm:h-[24rem]">
+        <Motif kind="connectivity" className="absolute inset-0 h-full w-full" />
+      </div>
       <section className="bg-chalk py-16 lg:py-24">
         <div className="container-site">
-          <h2 className="type-h2">What we <em className="hl">do</em></h2>
+          <h2 className="type-h2">What we do</h2>
           <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-5">
             {services.map((s) => (
               <Link key={s.slug} href={serviceHref(s)} className="group flex flex-col border-t-2 border-carbon pt-5 transition-colors hover:border-teal">

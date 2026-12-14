@@ -1,8 +1,8 @@
 import Link from "next/link";
-import Image from "next/image";
-import { Arrow, Rich } from "@/components/ui";
-import IntelligenceMesh from "@/components/mesh/IntelligenceMesh";
-import { flagship, serviceHref, services } from "@/lib/services";
+import { Arrow } from "@/components/ui";
+import HomeHero from "@/components/HomeHero";
+import Motif, { type MotifKind } from "@/components/graphics/Motif";
+import { flagship, offerId, serviceHref, services } from "@/lib/services";
 import { audiences } from "@/lib/nav";
 import { insights } from "@/lib/insights";
 
@@ -11,119 +11,141 @@ export const metadata = { alternates: { canonical: "/" } };
 const formatDate = (d: string) =>
   new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
-/** The four stages of the AI & Data service, as shown on the homepage. */
-const aiFlow = [
-  { stage: "Decide", name: "AI strategy and readiness", line: "Where AI will pay off first" },
-  { stage: "Build", name: "AI agents and automation", line: "Designed around real workflows" },
-  { stage: "Govern", name: "AI governance", line: "Review and monitoring in proportion to risk" },
-  { stage: "Sustain", name: "Data governance", line: "Data that AI can depend on" },
+/**
+ * The four parts of the AI & Data service featured on the homepage. Copy restates
+ * offers listed in lib/services.ts; each links to that offer on the service page.
+ */
+const aiFeatures: { title: string; body: string; cta: string; offer: string; motif: MotifKind }[] = [
+  {
+    title: "AI strategy and adoption",
+    body: "Find where AI will pay off first, put the data, policy and skills in place, then roll out approved tools with the training and monitoring that let adoption grow without surprises.",
+    cta: "Explore AI strategy",
+    offer: "AI strategy and readiness",
+    motif: "direction",
+  },
+  {
+    title: "AI agents and automation",
+    body: "Agents and automated workflows designed around specific processes in your business, with people in the loop where it matters.",
+    cta: "Explore agents and automation",
+    offer: "AI agents and automation",
+    motif: "agents",
+  },
+  {
+    title: "AI governance and responsible adoption",
+    body: "Policy, roles, intake and review built on the NIST AI RMF and ISO/IEC 42001, with oversight sized to the risk of each use.",
+    cta: "Explore AI governance",
+    offer: "AI governance programs",
+    motif: "governance",
+  },
+  {
+    title: "Data governance",
+    body: "Ownership, quality, classification and lifecycle practices that analytics and AI can rely on.",
+    cta: "Explore data governance",
+    offer: "Data governance",
+    motif: "data",
+  },
 ];
 
 export default function HomePage() {
-  const rest = services.filter((s) => s.slug !== flagship.slug);
+  const others = services.filter((s) => s.slug !== flagship.slug);
   const latest = [...insights].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2);
 
   return (
     <>
-      {/* 1. Hero: motion sits behind the headline at every size */}
-      <section className="on-dark relative isolate flex -mt-16 min-h-[100svh] items-end overflow-hidden bg-carbon lg:-mt-[72px]">
-        <IntelligenceMesh className="-z-10" color="#008D83" highlight="#53D5C3" controlLabel="background animation" />
-        <div
-          className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(17,19,19,0.9)_0%,rgba(17,19,19,0.35)_55%,transparent_80%)] max-md:bg-[linear-gradient(0deg,rgba(17,19,19,0.92)_30%,rgba(17,19,19,0.15)_85%)]"
-          aria-hidden="true"
-        />
-        <div className="container-site pb-20 pt-40 sm:pb-24 sm:pt-48 lg:pb-32 lg:pt-56">
-          <h1 className="type-hero max-w-[10ch] animate-rise text-white">
-            AI means <em className="hl">business</em>
-          </h1>
-          <div className="mt-14 max-w-[34rem] animate-rise [animation-delay:200ms] sm:ml-[18%] lg:mt-20 lg:ml-[38%]">
-            <p className="text-xl font-semibold text-white sm:text-2xl">Intelligence with initiative</p>
-            <p className="mt-5 text-lg leading-relaxed text-graphite-300 sm:text-xl">
-              Cyfendry is a business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them.
+      {/* 1. Hero: campaign line, point of view, narrative */}
+      <HomeHero headline={<>AI means <em className="hl">business</em></>} />
+
+      {/* 2. Company introduction */}
+      <section className="py-24 lg:py-36">
+        <div className="container-site grid gap-14 lg:grid-cols-12 lg:gap-10" data-reveal>
+          <div className="lg:col-span-7">
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-teal-700">About Cyfendry</p>
+            <h2 className="mt-6 max-w-[15ch] text-[clamp(2.6rem,1.6rem+3.6vw,4.75rem)] font-medium leading-[1] tracking-[-0.045em]">
+              A consulting company with an appetite for better
+            </h2>
+          </div>
+          <div className="flex flex-col justify-end lg:col-span-4 lg:col-start-9">
+            <p className="text-xl leading-relaxed text-graphite sm:text-[1.375rem]">
+              Cyfendry is a business and technology consulting company bringing together curious minds and specialist expertise to help organizations solve problems, explore possibilities and improve the way they work.
             </p>
-            <Link href="/services" className="group mt-10 inline-flex items-center gap-5 text-lg font-semibold text-white">
-              Explore our services
-              <span className="inline-flex h-12 w-12 items-center justify-center bg-teal-400 text-carbon transition-colors group-hover:bg-white">
-                <Arrow className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </span>
+            <Link href="/about" className="btn-carbon mt-9 self-start">
+              More about us <Arrow />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* 2. Who we are */}
-      <section className="bg-white py-24 lg:py-36">
-        <div className="container-site grid items-center gap-16 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-5">
-            <h2 className="type-display max-w-[12ch]">Built to get things <em className="hl">moving</em></h2>
-            <p className="mt-8 max-w-[50ch] text-lg leading-relaxed text-graphite-600">
-              We bring a bias for momentum. We work with leaders to decide what matters most, then take on the delivery: the roadmap, the build, the controls and the training that make a change stick.
+      {/* 3. Featured: AI & Data */}
+      <section className="on-dark bg-carbon py-24 lg:py-36">
+        <div className="container-site">
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-end" data-reveal>
+            <div className="lg:col-span-7">
+              <p className="eyebrow">{flagship.name}</p>
+              <h2 className="type-display mt-5 max-w-[13ch] text-white">AI with a job to do</h2>
+            </div>
+            <p className="max-w-[44ch] text-xl leading-relaxed text-graphite-200 lg:col-span-4 lg:col-start-9">
+              There&rsquo;s plenty of conversation about AI. We&rsquo;re interested in what it can actually do for your business.
             </p>
-            <Link href="/about" className="link-arrow mt-8">
-              About Cyfendry <Arrow />
-            </Link>
           </div>
-          <div className="relative lg:col-span-6 lg:col-start-7">
-            <div className="relative aspect-[4/3] w-[88%] overflow-hidden">
-              <Image src="/images/architecture.jpg" alt="" fill sizes="(min-width: 1024px) 45vw, 88vw" className="object-cover" />
-            </div>
-            <div className="relative -mt-[22%] ml-auto aspect-[4/3] w-[52%] overflow-hidden border-[6px] border-chalk">
-              <Image src="/images/team-working-session.jpg" alt="A team working together around a table" fill sizes="(min-width: 1024px) 28vw, 52vw" className="object-cover" />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 3. Featured service: AI & Data */}
-      <section className="on-dark relative isolate overflow-hidden bg-carbon py-24 lg:py-36">
-        <div className="container-site">
-          <p className="eyebrow">{flagship.name}</p>
-          <h2 className="type-display mt-5 max-w-[14ch] text-white"><Rich text={flagship.headline} /></h2>
-          <p className="mt-8 max-w-[56ch] text-lg leading-relaxed text-graphite-300 sm:text-xl">
-            We design and build AI agents and automation around specific work in your organization, with the access controls and human oversight that let you expand them safely.
-          </p>
-          <ol className="mt-16 grid gap-px bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
-            {aiFlow.map((f) => (
-              <li key={f.stage} className="relative bg-carbon pb-2 pt-10 sm:pr-8 lg:pt-12">
-                <span className="absolute left-0 top-0 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-teal-400 shadow-[0_0_0_6px_rgba(83,213,195,0.15)]" aria-hidden="true" />
-                <span className="eyebrow">{f.stage}</span>
-                <span className="mt-3 block text-xl font-medium text-white">{f.name}</span>
-                <span className="mt-2 block text-[15px] leading-relaxed text-graphite-300">{f.line}</span>
-              </li>
-            ))}
-          </ol>
-          <Link href={serviceHref(flagship)} className="btn-lum mt-14">
-            Explore AI &amp; Data <Arrow />
-          </Link>
-        </div>
-      </section>
-
-      {/* 4. The other services */}
-      <section className="bg-white py-24 lg:py-36">
-        <div className="container-site">
-          <h2 className="type-display max-w-[14ch]">The rest of the <em className="hl">stack</em></h2>
-          <div className="mt-16 grid gap-px bg-carbon/15 md:grid-cols-2">
-            {rest.map((s) => (
-              <Link key={s.slug} href={serviceHref(s)} className="group flex flex-col bg-white py-10 md:odd:pr-12 md:even:pl-12">
-                <span className="text-sm font-semibold text-teal-700">{s.name}</span>
-                <h3 className="type-h3 mt-4 max-w-[20ch] transition-colors group-hover:text-teal-800"><Rich text={s.headline} /></h3>
-                <p className="mt-4 flex-1 max-w-[46ch] leading-relaxed text-graphite-600">{s.line}</p>
-                <span className="link-arrow mt-6">Explore {s.short} <Arrow /></span>
+          <div className="mt-16 grid gap-6 lg:mt-20 lg:grid-cols-3">
+            {aiFeatures.map((a, i) => (
+              <Link
+                key={a.title}
+                href={`${serviceHref(flagship)}#${offerId(a.offer)}`}
+                className={`group flex flex-col overflow-hidden border border-white/10 bg-carbon-800 transition-colors hover:border-teal-400/60 ${i === 0 ? "lg:col-span-3 lg:flex-row" : ""}`}
+                data-reveal
+              >
+                <div className={`relative overflow-hidden bg-carbon-900 ${i === 0 ? "aspect-[16/10] lg:aspect-auto lg:min-h-[26rem] lg:w-3/5" : "aspect-[16/10]"}`}>
+                  <Motif kind={a.motif} className="absolute inset-0 h-full w-full transition-transform duration-700 group-hover:scale-[1.03]" />
+                </div>
+                <div className={`flex flex-1 flex-col p-7 sm:p-9 ${i === 0 ? "lg:justify-end lg:p-12" : ""}`}>
+                  <h3 className={`font-medium tracking-tight text-white ${i === 0 ? "text-3xl sm:text-4xl" : "text-2xl"}`}>{a.title}</h3>
+                  <p className="mt-4 flex-1 text-lg leading-relaxed text-graphite-300">{a.body}</p>
+                  <span className="link-arrow-dark mt-7 text-base">{a.cta} <Arrow /></span>
+                </div>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
+      {/* 4. The other four services */}
+      <section className="py-24 lg:py-36">
+        <div className="container-site">
+          <div className="grid gap-6 lg:grid-cols-12 lg:items-end" data-reveal>
+            <h2 className="type-display max-w-[14ch] lg:col-span-7">Good ideas need good company</h2>
+            <p className="max-w-[40ch] text-xl leading-relaxed text-graphite-600 lg:col-span-4 lg:col-start-9">
+              Different challenges call for different expertise. Here&rsquo;s where we can help.
+            </p>
+          </div>
+          <ol className="mt-16 border-t-2 border-carbon lg:mt-20">
+            {others.map((s) => (
+              <li key={s.slug} className="border-b border-carbon/15" data-reveal>
+                <Link href={serviceHref(s)} className="group grid gap-3 py-9 lg:grid-cols-12 lg:items-baseline lg:gap-10 lg:py-11">
+                  <span className="text-sm font-semibold text-teal-700 lg:col-span-3">{s.name}</span>
+                  <span className="text-[clamp(1.6rem,1.2rem+1.4vw,2.5rem)] font-medium leading-tight tracking-[-0.03em] transition-colors group-hover:text-teal-700 lg:col-span-6">
+                    {s.headline}
+                  </span>
+                  <span className="flex items-start justify-between gap-6 text-lg leading-relaxed text-graphite-600 lg:col-span-3">
+                    {s.line}
+                    <Arrow className="arrow-nudge mt-2 h-5 w-5 shrink-0 text-carbon transition-colors group-hover:text-teal-700" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* 5. Who we serve */}
       <section className="bg-chalk py-24 lg:py-32">
         <div className="container-site">
-          <h2 className="type-display">Who we <em className="hl">serve</em></h2>
-          <div className="mt-14 grid gap-10 md:grid-cols-3">
+          <h2 className="type-h2" data-reveal>Who we serve</h2>
+          <div className="mt-12 grid gap-10 md:grid-cols-3">
             {audiences.map((a) => (
-              <Link key={a.href} href={a.href} className="group flex flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal">
+              <Link key={a.href} href={a.href} className="group flex flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal" data-reveal>
                 <h3 className="text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">{a.label}</h3>
-                <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{a.description}</p>
+                <p className="mt-3 flex-1 text-lg leading-relaxed text-graphite-600">{a.description}</p>
                 <span className="link-arrow mt-6">Explore <span className="sr-only">{a.label}</span> <Arrow /></span>
               </Link>
             ))}
@@ -132,22 +154,23 @@ export default function HomePage() {
       </section>
 
       {/* 6. Insights */}
-      <section className="border-t border-carbon/10 py-24 lg:py-32">
+      <section className="py-24 lg:py-32">
         <div className="container-site">
-          <div className="flex flex-wrap items-end justify-between gap-5">
-            <h2 className="type-display">Perspectives</h2>
+          <div className="flex flex-wrap items-end justify-between gap-5" data-reveal>
+            <h2 className="type-h2">Perspectives</h2>
             <Link href="/insights" className="link-arrow">All insights <Arrow /></Link>
           </div>
-          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+          <div className="mt-12 grid gap-5 lg:grid-cols-2">
             {latest.map((i, n) => (
               <Link
                 key={i.slug}
                 href={`/insights/${i.slug}`}
-                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white" : "on-teal bg-teal text-carbon hover:bg-teal-400"}`}
+                className={`group flex min-h-[20rem] flex-col justify-between p-8 transition-colors lg:p-10 ${n === 0 ? "on-dark bg-carbon text-white hover:bg-carbon-800" : "on-teal bg-teal text-carbon hover:bg-teal-400"}`}
+                data-reveal
               >
                 <span className="eyebrow">{i.topic}</span>
                 <span>
-                  <span className={`block text-2xl font-medium leading-snug tracking-tight sm:text-3xl ${n === 0 ? "group-hover:text-teal-300" : ""}`}>{i.title}</span>
+                  <span className="block text-2xl font-medium leading-snug tracking-tight sm:text-3xl">{i.title}</span>
                   <span className={`mt-5 block text-sm ${n === 0 ? "text-graphite-300" : "text-carbon"}`}>
                     <time dateTime={i.date}>{formatDate(i.date)}</time> · {i.readingTime}
                   </span>
@@ -158,37 +181,51 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. Purpose */}
-      <section className="on-dark bg-carbon py-24 lg:py-32">
-        <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
-          <h2 className="type-display max-w-[12ch] text-white lg:col-span-6">Initiative is a <em className="hl">habit</em></h2>
-          <p className="max-w-[48ch] text-lg leading-relaxed text-graphite-300 sm:text-xl lg:col-span-5 lg:col-start-8">
-            We look for the next problem while it is still small and cheap to solve. That habit shapes everything from the first conversation to the training we leave behind.
-          </p>
+      {/* 7. Brand philosophy */}
+      <section className="on-dark relative isolate overflow-hidden bg-carbon">
+        <Motif kind="connectivity" className="absolute inset-y-0 right-0 -z-10 h-full w-full opacity-25 lg:w-[38%] lg:opacity-60" />
+        <div className="container-site py-28 lg:py-44" data-reveal>
+          <h2 className="max-w-[18ch] font-serif lg:max-w-[60%] text-[clamp(2.5rem,1.4rem+4.2vw,5.5rem)] font-normal leading-[1.02] tracking-[-0.02em] text-white">
+            We believe the best technology conversations begin with <em className="text-teal-400">a little curiosity</em>
+          </h2>
+          <div className="mt-12 max-w-[46ch] lg:ml-[8%]">
+            <p className="text-xl leading-relaxed text-graphite-200">
+              Understanding how your business works, asking better questions and being willing to challenge familiar ways of thinking are all part of finding a better answer.
+            </p>
+            <Link href="/about" className="btn-lum mt-9">
+              Get to know Cyfendry <Arrow />
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* 8. Careers */}
       <section className="py-24 lg:py-32">
-        <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end">
-          <h2 className="type-display max-w-[12ch] lg:col-span-6">Bring your <em className="hl">initiative</em></h2>
+        <div className="container-site grid gap-10 lg:grid-cols-12 lg:items-end" data-reveal>
+          <h2 className="type-h2 max-w-[14ch] lg:col-span-6">Good work takes curious minds</h2>
           <div className="lg:col-span-5 lg:col-start-8">
-            <p className="max-w-[48ch] text-lg leading-relaxed text-graphite-600">
-              We hire people who see what needs doing and get on with it. Join our talent network to hear about upcoming roles.
+            <p className="max-w-[48ch] text-xl leading-relaxed text-graphite-600">
+              We&rsquo;re interested in people who ask good questions, enjoy solving difficult problems and care about the quality of their work. Join our talent network to hear about upcoming roles.
             </p>
-            <Link href="/careers" className="link-arrow mt-6">Careers at Cyfendry <Arrow /></Link>
+            <Link href="/careers" className="link-arrow mt-7 text-base">Find your place at Cyfendry <Arrow /></Link>
           </div>
         </div>
       </section>
 
-      {/* 9. Contact */}
+      {/* 9. Closing call to action */}
       <section className="on-teal bg-teal">
-        <div className="container-site py-24 lg:py-36">
-          <h2 className="type-display max-w-[14ch] text-carbon">Where should we <em className="hl">start?</em></h2>
-          <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-carbon">Tell us what you are working on. A few lines is plenty.</p>
-          <Link href="/contact" className="btn-carbon mt-10">
-            Contact us <Arrow />
-          </Link>
+        <div className="container-site grid gap-10 py-24 lg:grid-cols-12 lg:items-end lg:py-32" data-reveal>
+          <div className="lg:col-span-8">
+            <h2 className="type-display max-w-[14ch] text-carbon">What&rsquo;s on your mind?</h2>
+            <p className="mt-6 max-w-[46ch] text-xl leading-relaxed text-carbon">
+              A business challenge, a big idea or something you&rsquo;re still figuring out. We&rsquo;d love to hear about it.
+            </p>
+          </div>
+          <div className="lg:col-span-4 lg:flex lg:justify-end">
+            <Link href="/contact" className="btn-carbon">
+              Let&rsquo;s talk <Arrow />
+            </Link>
+          </div>
         </div>
       </section>
     </>

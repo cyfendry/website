@@ -15,7 +15,7 @@ export default function PartnerPage() {
   return (
     <>
       <PageHero
-        title="Partner with *Cyfendry*"
+        title="Partner with Cyfendry"
         intro="Cyfendry partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance."
         crumbs={[{ label: "Partner With Us" }]}
       />

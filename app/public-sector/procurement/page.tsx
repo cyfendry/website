@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function ProcurementPage() {
   return (
     <>
-      <PageHero title="Procurement *inquiries*" intro="For contracting officers, contract specialists and program offices. Send RFIs, sources-sought notices and solicitations to our public-sector team." crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Procurement Inquiries" }]} />
+      <PageHero title="Procurement inquiries" intro="For contracting officers, contract specialists and program offices. Send RFIs, sources-sought notices and solicitations to our public-sector team." crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Procurement Inquiries" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <aside className="lg:col-span-4">

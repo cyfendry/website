@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function CareersPage() {
   return (
     <>
-      <PageHero title="Bring your *initiative*" intro="We hire people who see what needs doing and get on with it: practitioners in AI, technology, security, governance and education who take pride in rigorous, standards-based work. Join our talent network to be considered for current and upcoming roles." crumbs={[{ label: "Careers" }]} />
+      <PageHero title="Find your place at Cyfendry" intro="We're interested in people who ask good questions, enjoy solving difficult problems and care about the quality of their work. Join our talent network to be considered for current and upcoming roles." crumbs={[{ label: "Careers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">

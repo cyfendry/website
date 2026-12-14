@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Arrow, CheckList, CtaBand, PageHero, Rich } from "@/components/ui";
-import { getService, publishedOffers, serviceHref, services } from "@/lib/services";
+import { getService, offerId, publishedOffers, serviceHref, services } from "@/lib/services";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -47,11 +47,11 @@ export default async function ServicePage({ params }: Props) {
       <section className="py-20 lg:py-28">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <h2 className="type-h2 lg:sticky lg:top-28">What we <em className="hl">offer</em></h2>
+            <h2 className="type-h2 lg:sticky lg:top-28">What we offer</h2>
           </div>
           <ol className="lg:col-span-7 lg:col-start-6">
             {publishedOffers(s).map((o, i) => (
-              <li key={o.name} className="grid gap-2 border-t border-carbon/15 py-7 sm:grid-cols-12 sm:gap-6">
+              <li key={o.name} id={offerId(o.name)} className="grid scroll-mt-8 gap-2 border-t border-carbon/15 py-7 sm:grid-cols-12 sm:gap-6">
                 <span className="text-sm font-semibold text-teal-700 sm:col-span-1" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
                 <div className="sm:col-span-11">
                   <h3 className="text-xl font-medium leading-snug">{o.name}</h3>
@@ -80,7 +80,7 @@ export default async function ServicePage({ params }: Props) {
 
       <section className="on-dark bg-carbon py-20 lg:py-28">
         <div className="container-site">
-          <h2 className="type-h2 text-white">How we <em className="hl">work</em></h2>
+          <h2 className="type-h2 text-white">How we work</h2>
           <ol className="mt-12 grid gap-x-10 gap-y-10 md:grid-cols-3">
             {s.approach.map((a, i) => (
               <li key={a.title} className="border-t border-white/20 pt-6">

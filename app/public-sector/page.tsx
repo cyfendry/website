@@ -20,7 +20,7 @@ export default function PublicSectorPage() {
   return (
     <>
       <PageHero
-        title="Public *Sector*"
+        title="Public Sector"
         intro="AI, technology, cybersecurity, governance and training for federal, state and local agencies, delivered directly and as a teaming partner to prime contractors."
         crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector" }]}
       >
@@ -30,7 +30,7 @@ export default function PublicSectorPage() {
 
       <section className="py-20 lg:py-28">
         <div className="container-site">
-          <h2 className="type-h2 max-w-[22ch]">What we do for <em className="hl">government</em></h2>
+          <h2 className="type-h2 max-w-[22ch]">What we do for government</h2>
           <ul className="mt-12 grid gap-x-12 md:grid-cols-2">
             {offers.map((c) => (
               <li key={c.href} className="border-t border-carbon/15">
@@ -49,7 +49,7 @@ export default function PublicSectorPage() {
 
       <section className="on-dark bg-carbon py-20 lg:py-24">
         <div className="container-site">
-          <h2 className="type-h2 text-white">Federal, state and <em className="hl">local</em></h2>
+          <h2 className="type-h2 text-white">Federal, state and local</h2>
           <div className="mt-12 grid gap-x-10 gap-y-10 md:grid-cols-3">
             {publicMarkets().map((m) => (
               <Link key={m.slug} href={marketHref(m)} className="group border-t-2 border-white/25 pt-6 transition-colors hover:border-teal-400">
@@ -83,7 +83,7 @@ export default function PublicSectorPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Have a *requirement?*" body="Send a sources-sought notice, RFI or upcoming requirement and the right person will review it." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
+      <CtaBand title="Have a requirement?" body="Send a sources-sought notice, RFI or upcoming requirement and the right person will review it." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
     </>
   );
 }

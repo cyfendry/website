@@ -14,7 +14,7 @@ const fmt = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US"
 export default function InsightsPage() {
   return (
     <>
-      <PageHero title="*Perspectives*" intro="Practical thinking on AI, security, governance and modernization from the Cyfendry team." crumbs={[{ label: "Insights" }]} />
+      <PageHero title="Perspectives" intro="Practical thinking from the Cyfendry team on AI agents, enterprise AI adoption, workforce readiness, technology modernization, cybersecurity and governance." crumbs={[{ label: "Insights" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site">
           <ul className="divide-y divide-carbon/10 border-y border-carbon/10">

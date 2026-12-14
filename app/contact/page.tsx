@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <PageHero title="Where should we *start?*" intro="Tell us what you are working on. A few lines is plenty, and the right person at Cyfendry will be in touch." crumbs={[{ label: "Contact" }]} />
+      <PageHero title="What's on your mind?" intro="A business challenge, a big idea or something you're still figuring out. We'd love to hear about it." crumbs={[{ label: "Contact" }]} />
       <section className="py-16 lg:py-24">
         <div className="container-site grid gap-14 lg:grid-cols-12">
           <aside className="lg:col-span-4">

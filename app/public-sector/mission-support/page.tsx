@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function MissionSupportPage() {
   return (
     <>
-      <PageHero title="Mission *support*" intro={m.summary} crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
+      <PageHero title="Mission support" intro={m.summary} crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: "Mission Support" }]}>
         <Link href="/public-sector/procurement" className="btn-lum">Procurement inquiry <Arrow /></Link>
       </PageHero>
       <section className="bg-chalk py-20 lg:py-24">
@@ -54,7 +54,7 @@ export default function MissionSupportPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Have a *requirement?*" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
+      <CtaBand title="Have a requirement?" body="Contracting officers, program managers and prime contractors can reach our team directly." primary={{ label: "Send a procurement inquiry", href: "/public-sector/procurement" }} />
     </>
   );
 }

@@ -112,9 +112,9 @@ export function SectionHeading({
 }
 
 export function CtaBand({
-  title = "Where should we *start?*",
-  body = "Tell us what you are working on. A few lines is plenty, and the right person will get back to you.",
-  primary = { label: "Contact us", href: "/contact" },
+  title = "What's on your mind?",
+  body = "A business challenge, a big idea or something you're still figuring out. We'd love to hear about it.",
+  primary = { label: "Let's talk", href: "/contact" },
   secondary = null,
 }: {
   title?: string;

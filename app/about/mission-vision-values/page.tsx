@@ -24,7 +24,7 @@ const principles = [
 export default function MissionPage() {
   return (
     <>
-      <PageHero title="Mission, vision & *values*" crumbs={[{ label: "About Us", href: "/about" }, { label: "Mission, Vision & Values" }]} />
+      <PageHero title="Mission, vision & values" crumbs={[{ label: "About Us", href: "/about" }, { label: "Mission, Vision & Values" }]} />
       <section className="py-16 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-2">
           <div className="border-t-2 border-carbon pt-6">

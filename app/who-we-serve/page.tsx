@@ -14,7 +14,7 @@ export default function WhoWeServePage() {
   return (
     <>
       <PageHero
-        title="Who we *serve*"
+        title="Who we serve"
         intro="Companies and agencies answer to different rules, but they bring us similar questions: where should AI do real work, is this system secure, and can we show it? We shape the work to the requirements each one carries."
         crumbs={[{ label: "Who We Serve" }]}
       />

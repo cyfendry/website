@@ -14,7 +14,7 @@ export default function LeadershipPage() {
   const leaders = publishedLeaders();
   return (
     <>
-      <PageHero title="Our *leadership*" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement, from the accuracy of the proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
+      <PageHero title="Our leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement, from the accuracy of the proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
 
       {leaders.length > 0 && (
         <section className="bg-carbon pb-20 lg:pb-28">
@@ -82,7 +82,7 @@ export default function LeadershipPage() {
           </div>
         </div>
       </section>
-      <CtaBand title="Ask who would *lead* your engagement" body="We share the proposed team and their qualifications when we scope the work." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
+      <CtaBand title="Ask who would lead your engagement" body="We share the proposed team and their qualifications when we scope the work." primary={{ label: "Contact Us", href: "/contact" }} secondary={null} />
     </>
   );
 }

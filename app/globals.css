@@ -34,8 +34,8 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 @layer components {
   .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-10; }
   /* Small uppercase label. Reserved for metadata (e.g. an article's topic), not section headings. */
-  .eyebrow { @apply text-[0.8rem] font-semibold text-teal-700; }
-  .eyebrow-dark { @apply text-[0.8rem] font-semibold text-teal-400; }
+  .eyebrow { @apply text-sm font-semibold text-teal-700; }
+  .eyebrow-dark { @apply text-sm font-semibold text-teal-400; }
   .on-dark .eyebrow { @apply text-teal-400; }
   /* Quiet sub-section heading for sidebars and lists. */
   .subhead { @apply font-display text-base font-semibold text-carbon; }
@@ -118,3 +118,16 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 
 ::selection { background: #53d5c3; color: #111313; }
 .on-teal .eyebrow { color: #111313; }
+
+/* Computational graphics: one moving element per motif, still for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .motif-flow { stroke-dasharray: 6 10; animation: motif-flow 2.4s linear infinite; }
+  .motif-pulse { transform-box: fill-box; transform-origin: center; animation: motif-pulse 2.8s ease-out infinite; }
+  .motif-spin { animation: motif-spin 60s linear infinite; }
+  /* Sections ease in as they arrive. Only applied once JavaScript has marked the page ready. */
+  .reveal-ready [data-reveal] { opacity: 0; transform: translateY(18px); transition: opacity 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 700ms cubic-bezier(0.16, 1, 0.3, 1); }
+  .reveal-ready [data-reveal].is-in { opacity: 1; transform: none; }
+}
+@keyframes motif-flow { to { stroke-dashoffset: -64; } }
+@keyframes motif-pulse { 0% { transform: scale(0.6); opacity: 0.8; } 100% { transform: scale(2.2); opacity: 0; } }
+@keyframes motif-spin { to { transform: rotate(360deg); } }

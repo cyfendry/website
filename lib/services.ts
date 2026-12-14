@@ -41,7 +41,7 @@ export const services: Service[] = [
     index: "01",
     name: "Artificial Intelligence & Data",
     short: "AI & Data",
-    headline: "AI with a job *to do*",
+    headline: "AI with a job to do",
     line: "Strategy, agents, automation and governance for AI that does real work, and the data it depends on.",
     summary:
       "Cyfendry helps organizations decide where AI will pay off, then designs, builds and governs the AI agents and automation that do the work.",
@@ -74,7 +74,7 @@ export const services: Service[] = [
     index: "02",
     name: "Technology Consulting & Modernization",
     short: "Technology & Modernization",
-    headline: "Retire the system everyone *works around*",
+    headline: "Retire the system everyone works around",
     line: "Roadmaps, cloud governance and delivery oversight for organizations replacing legacy systems and moving to the cloud.",
     summary:
       "Cyfendry plans and oversees modernization: roadmaps, cloud governance, process automation and delivery oversight that keep change on schedule and inside your security baseline.",
@@ -106,7 +106,7 @@ export const services: Service[] = [
     index: "03",
     name: "Cybersecurity & Resilience",
     short: "Cybersecurity",
-    headline: "Know where your security *stands*",
+    headline: "Make resilience second nature",
     line: "Independent assessments, authorization support and security program work that show where risk sits and what to fix first.",
     summary:
       "Cyfendry assesses security programs and controls, supports authorization and continuous monitoring, and helps leaders decide what to fix first.",
@@ -138,7 +138,7 @@ export const services: Service[] = [
     index: "04",
     name: "Governance, Risk & Compliance",
     short: "Governance, Risk & Compliance",
-    headline: "Make audit season *uneventful*",
+    headline: "Make audit season uneventful",
     line: "Governance programs, audit readiness and fractional leadership, built for your own team to run.",
     summary:
       "Cyfendry designs governance and compliance programs, prepares organizations for audits, and provides fractional GRC leadership that leaves a program your team can run.",
@@ -170,7 +170,7 @@ export const services: Service[] = [
     index: "05",
     name: "Professional Education & Workforce Development",
     short: "Professional Education",
-    headline: "Give your people a *head start*",
+    headline: "Give your people a head start",
     line: "Training in AI, governance and security for individuals and whole teams, built around the work they actually do.",
     summary:
       "Cyfendry trains teams on AI agents and AI governance, prepares professionals for certifications including CISSP, CISM, CISA and CDPSE, and builds corporate training around your systems and policies.",
@@ -202,3 +202,6 @@ export const flagship = services[0];
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 export const publishedOffers = (s: Service) => s.offers.filter((o) => o.published !== false);
 export const serviceHref = (s: Service) => `/services/${s.slug}`;
+
+/** Anchor id for an offer on its service page, e.g. "AI agents and automation" -> "ai-agents-and-automation". */
+export const offerId = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");

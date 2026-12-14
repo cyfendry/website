@@ -42,7 +42,7 @@ export default function MarketDetail({ m }: { m: Market }) {
       </section>
       <section className="bg-chalk py-16 lg:py-24">
         <div className="container-site">
-          <h2 className="type-h2">{isPrime ? <>What primes need from <em className="hl">partners</em></> : <>Common <em className="hl">priorities</em></>}</h2>
+          <h2 className="type-h2">{isPrime ? <>What primes need from partners</> : <>Common priorities</>}</h2>
           <div className="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
             {m.priorities.map((p) => (
               <div key={p.title} className="border-t border-carbon/20 pt-5">
@@ -55,7 +55,7 @@ export default function MarketDetail({ m }: { m: Market }) {
       </section>
       <section className="py-16 lg:py-24">
         <div className="container-site">
-          <h2 className="type-h2">How we <em className="hl">help</em></h2>
+          <h2 className="type-h2">How we help</h2>
           <ul className="mt-10 divide-y divide-carbon/10 border-y border-carbon/10">
             {m.howWeHelp.map((h) => {
               const href = linkFor(h.capability);

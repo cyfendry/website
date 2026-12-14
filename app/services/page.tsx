@@ -15,7 +15,7 @@ export default function ServicesPage() {
   return (
     <>
       <PageHero
-        title="What we *do*"
+        title="What we do"
         intro="Consulting, delivery and training for organizations that want their technology to do more of the work. AI comes first, and the rest of the stack comes with it."
         crumbs={[{ label: "Services" }]}
       />
@@ -44,7 +44,7 @@ export default function ServicesPage() {
 
       <section className="py-20 lg:py-28">
         <div className="container-site">
-          <h2 className="type-h2 max-w-[18ch]">The rest of the <em className="hl">stack</em></h2>
+          <h2 className="type-h2 max-w-[18ch]">Good ideas need good company</h2>
           <div className="mt-14 grid gap-px bg-carbon/15 md:grid-cols-2">
             {rest.map((s) => (
               <article key={s.slug} className="flex flex-col bg-white py-10 md:odd:pr-10 md:even:pl-10">
