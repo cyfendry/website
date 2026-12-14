@@ -2,7 +2,7 @@
 
 This repositions Cyfendry from a government-contracting site to a technology and professional services firm.
 
-- **Branch:** `claude/cyfendry-crestwell-build-dvpau1`. Vercel builds a preview from it. Nothing is merged to `main` or published.
+- **Branch:** a preview branch that Vercel builds. Nothing is merged to `main` or published.
 - **Production:** unchanged until approved.
 
 ## 1. Audit (before)
@@ -16,19 +16,13 @@ This repositions Cyfendry from a government-contracting site to a technology and
 - **Capabilities:** four government-framed areas.
 - **Workforce:** the earlier workforce page (commit f1f5f8f) listed training programs.
 
-### Revoya
+### Hero animation reference
 
-Revoya was read only; nothing was changed.
-
-- **Hero:** a Three.js glass sphere (`LiquidBlob.tsx`): noise-displaced, with a fresnel rim in lime, purple, teal and pink.
-  - Pauses offscreen, with a still frame under reduced motion.
-  - Has no tab-visibility pause, pause control, WebGL fallback or adaptive quality.
-- **Services:** the catalog (`lib/services.ts`) holds four primary and six specialist AI services under the rule "no prices, no guaranteed timelines, no client examples".
-- **Founder:** an approved founder bio exists (`lib/founder.ts`).
+- The earlier reference hero was a Three.js noise-displaced glass sphere. It paused offscreen and had a still frame under reduced motion, but had no tab-visibility pause, pause control, WebGL fallback or adaptive quality.
 
 ### Not received
 
-The screen recording referenced in the brief did not arrive in this conversation. The mesh is based on the brief's written direction and on the Revoya source.
+The screen recording referenced in the brief did not arrive in this conversation. The mesh is based on the brief's written direction and the reference hero code.
 
 ## 2. Positioning and messaging
 
@@ -45,6 +39,7 @@ Guardrails, all kept:
 
 - No size, client, past-performance, certification or global-reach claims.
 - Founder experience is not presented as company past performance.
+- No other brand is named on the site.
 - The AI pages state: "We do not certify AI systems or provide legal advice."
 
 ## 3. Information architecture
@@ -86,6 +81,7 @@ The homepage and footer no longer show the UEI, CAGE or NAICS codes. They live o
 | `/capabilities/professional-mission-support` | `/public-sector/mission-support` |
 | `/workforce` | `/academy` (previously pointed at mission support) |
 | `/government` | `/public-sector` |
+| `/about/operating-divisions` | `/about` |
 
 **Kept:**
 
@@ -94,7 +90,7 @@ The homepage and footer no longer show the UEI, CAGE or NAICS codes. They live o
 - `/insights/*`
 - `/partner-with-us/*`
 
-**No pages were deleted.** The former hub moved to `/public-sector` and is redirected.
+The former contracting hub moved to `/public-sector`, and the operating divisions page was retired. Both redirect.
 
 **Metadata:**
 
@@ -109,33 +105,25 @@ The homepage and footer no longer show the UEI, CAGE or NAICS codes. They live o
 - Watch the Coverage report for 404s.
 - Check that SAM.gov and DSBS profiles link to `https://www.cyfendry.com/public-sector`, or keep the old URL, which redirects.
 
-## 5. Commercial migration plan (Revoya to Cyfendry)
+## 5. Commercial services
 
-Revoya services now on Cyfendry capability pages. They are marked `origin: "revoya"` in `lib/capabilities.ts`.
+Commercial AI and GRC advisory services now sit on the Cyfendry capability pages:
 
-| Revoya service | Cyfendry page |
+| Service | Cyfendry page |
 |---|---|
-| AI Readiness Assessment, AI Adoption & Readiness | AI & Data: AI strategy and readiness assessment |
-| AI Governance Program Build, AI Governance & Advisory | AI & Data: AI governance program build |
-| Governed AI Adoption Program | AI & Data: Governed AI adoption |
-| AI Agents & Automation, AI Agent Governance Review | AI & Data: AI agents and automation |
-| Vendor AI Risk Assessment | AI & Data: Vendor AI risk assessment |
-| Managed AI Governance | AI & Data: Managed AI governance |
-| Fractional AI Leadership | AI & Data: Fractional AI governance leadership |
-| Responsible AI | AI & Data: Responsible AI and use-case risk assessment |
-| AI security (OWASP LLM) | Cybersecurity & Assurance: AI security assessment |
-| Fractional GRC leadership | GRC: Fractional GRC leadership |
-| Technology risk management | GRC: Technology risk management |
+| AI strategy and readiness assessment | AI & Data |
+| AI governance program build | AI & Data |
+| Governed AI adoption | AI & Data |
+| AI agents and automation | AI & Data |
+| Responsible AI and use-case risk assessment | AI & Data |
+| Vendor AI risk assessment | AI & Data |
+| Managed AI governance | AI & Data |
+| Fractional AI governance leadership | AI & Data |
+| AI security assessment | Cybersecurity & Assurance |
+| Fractional GRC leadership | Governance, Risk & Compliance |
+| Technology risk management | Governance, Risk & Compliance |
 
-What does not change:
-
-- **Revoya site, domain, code and IP:** untouched.
-- **Revoya on Cyfendry:** the site does not mention Revoya. Revoya is not presented as a product.
-
-Next steps, once approved:
-
-1. Decide whether Revoya pages link to or redirect to Cyfendry.
-2. Then update Revoya separately.
+The site names only Cyfendry. No other brand or operating name appears.
 
 ## 6. Results
 
@@ -155,14 +143,20 @@ Next steps, once approved:
 
 The inquiry API and the contact form are unchanged.
 
-## 7. Staging and approval checklist
+## 7. Decisions
 
-- [ ] Review the Vercel preview for this branch.
-- [ ] Approve or adjust the positioning and homepage copy.
-- [ ] Choose a logo direction (A, B, C or keep current). The current logo stays until you decide.
-- [ ] Approve the palette and typography.
-- [ ] Decide on photography.
-- [ ] Confirm the current Academy programs.
-- [ ] Decide on Leadership (founder bio) and social profiles.
-- [ ] Decide whether Crestwell stays on the Operating Divisions page and in the JSON-LD (it is factual: a DBA of Cyfendry Group LLC).
+| Decision | Outcome |
+|---|---|
+| Logo | Keep the current logo. Concepts stay in `docs/brand/logo-concepts/` for later. |
+| Photography | Abstract graphics plus licensed stock (Unsplash licence), shown in black and white. |
+| Academy programs | AI agents, AI governance, certification preparation, corporate training. |
+| Leadership | List and profile pages with black-and-white portraits. Founder profile published. |
+| Social | @cyfendry on LinkedIn and Instagram, linked in the footer. |
+| Other brands | No other brand is named anywhere on the site. |
+
+## 8. Approval checklist
+
+- [ ] Review the Vercel preview.
+- [ ] Confirm the founder's title on the Leadership page (currently "Founder").
+- [ ] Confirm the LinkedIn and Instagram URLs resolve to the @cyfendry profiles.
 - [ ] Approve the merge to `main`, which publishes to cyfendry.com.

@@ -3,7 +3,7 @@
 This repository stays connected to the **existing** Vercel project and domain. Nothing here changes the project, domain or DNS.
 
 ## Release
-1. Review the Preview deployment Vercel builds for branch `claude/cyfendry-crestwell-build-dvpau1`.
+1. Review the Preview deployment Vercel builds for the preview branch.
 2. Merge to `main` (production branch) to release.
 3. Rollback: in Vercel → Deployments, "Promote to Production" the prior deployment, or `git revert`. Git tag `baseline/pre-transformation` marks the pre-change commit.
 

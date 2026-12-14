@@ -11,5 +11,3 @@ npm run build && npm run lint
 - **Content:** `lib/capabilities.ts`, `lib/markets.ts`, `lib/partners.ts`, `lib/insights.ts`
 - **Forms:** `lib/forms.ts`, `app/api/inquiry/route.ts`, `lib/server/deliver.ts`
 - **Docs:** `docs/VERIFICATION-CHECKLIST.md` (internal), `docs/DEPLOYMENT.md`
-
-Crestwell Services (DBA) has its own repository and Vercel project.

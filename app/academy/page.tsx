@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero } from "@/components/ui";
 import { publishedPrograms } from "@/lib/academy";
+import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "Cyfendry Academy",
-  description: "Cyfendry Academy: workforce development, professional education, corporate training and AI literacy from Cyfendry Group.",
+  description: "Cyfendry Academy: workforce training on AI agents and AI governance, professional certification preparation and corporate training.",
   alternates: { canonical: "/academy" },
 };
 
@@ -14,11 +15,12 @@ export default function AcademyPage() {
     <>
       <PageHero
         title="Cyfendry Academy"
-        intro="Workforce development, professional education and corporate training, so the people using new technology can govern and secure it too."
+        intro="Workforce training on AI agents and AI governance, certification preparation and corporate training, so the people using new technology can govern and secure it too."
         crumbs={[{ label: "About Us", href: "/about" }, { label: "Cyfendry Academy" }]}
       >
         <Link href="/contact" className="btn bg-teal text-carbon hover:bg-teal-400">Ask about training <Arrow /></Link>
       </PageHero>
+      <Photo src="/images/training-room.jpg" alt="A training session in a classroom" position="50% 55%" />
       <section className="bg-chalk py-20 lg:py-28">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <p className="type-h2 font-display font-semibold text-carbon lg:col-span-5">Technology only moves as fast as the people who use it.</p>

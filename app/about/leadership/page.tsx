@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { CheckList, CtaBand, PageHero } from "@/components/ui";
+import Image from "next/image";
+import Link from "next/link";
+import { Arrow, CheckList, CtaBand, PageHero } from "@/components/ui";
 import { publishedLeaders, teamCredentials } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Leadership",
-  description: "Leadership and delivery accountability at Cyfendry Group, and how individual professional credentials are presented.",
+  description: "Cyfendry leadership, delivery accountability and how individual professional credentials are presented.",
   alternates: { canonical: "/about/leadership" },
 };
 
@@ -15,25 +17,33 @@ export default function LeadershipPage() {
       <PageHero title="Leadership" intro="Cyfendry is led by practitioners. Leadership is accountable for every engagement — from the accuracy of a proposal to the quality of the final deliverable." crumbs={[{ label: "About Us", href: "/about" }, { label: "Leadership" }]} />
 
       {leaders.length > 0 && (
-        <section className="py-16 lg:py-20">
-          <div className="container-site grid gap-10 md:grid-cols-2">
-            {leaders.map((l) => (
-              <article key={l.name} className="border-t-2 border-carbon pt-6">
-                <h2 className="text-2xl font-semibold">{l.name}</h2>
-                <p className="mt-1 font-semibold text-teal-700">{l.title}</p>
-                <p className="mt-4 leading-relaxed text-graphite-600">{l.bio}</p>
-                {l.credentials.length > 0 && (
-                  <p className="mt-4 text-sm text-graphite-500">
-                    <span className="font-semibold text-carbon">Individual credentials:</span> {l.credentials.join(", ")}
-                  </p>
-                )}
-              </article>
-            ))}
+        <section className="bg-carbon pb-20 lg:pb-28">
+          <div className="container-site">
+            <div className="flex flex-wrap items-end justify-between gap-6 border-t border-white/10 pt-12">
+              <h2 className="type-h2 font-semibold text-white">Our leaders</h2>
+              <Link href="/contact" className="link-arrow-dark text-base">Contact us <Arrow /></Link>
+            </div>
+            <ul className="mt-12 grid gap-x-10 gap-y-12 lg:grid-cols-2">
+              {leaders.map((l) => (
+                <li key={l.slug}>
+                  <Link href={`/about/leadership/${l.slug}`} className="group grid grid-cols-[minmax(0,10rem)_1fr] gap-6 sm:grid-cols-[minmax(0,15rem)_1fr]">
+                    <span className="relative block aspect-[3/4] overflow-hidden bg-carbon-700">
+                      <Image src={l.photo} alt={`Portrait of ${l.name}`} fill sizes="(min-width: 640px) 240px, 160px" className="object-cover object-top grayscale transition-transform duration-slow group-hover:scale-[1.02]" />
+                    </span>
+                    <span className="flex flex-col py-1">
+                      <span className="text-2xl font-semibold text-white sm:text-[1.75rem]">{l.name}</span>
+                      <span className="mt-3 text-graphite-300">{l.title}</span>
+                      <span className="link-arrow-dark mt-auto pt-6 text-base">View profile <Arrow /></span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}
 
-      <section className={leaders.length ? "border-t border-carbon/10 bg-chalk py-16 lg:py-20" : "py-16 lg:py-20"}>
+      <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h2 className="type-h2 font-semibold">How leadership is involved in delivery</h2>

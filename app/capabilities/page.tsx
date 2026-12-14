@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero, SectionHeading } from "@/components/ui";
 import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
+import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "What We Do",
@@ -18,6 +19,7 @@ export default function CapabilitiesPage() {
         intro="Four capabilities at the intersection of technology, security and intelligence, delivered by one team for commercial and public-sector organizations."
         crumbs={[{ label: "What We Do" }]}
       />
+      <Photo src="/images/engineers-at-work.jpg" alt="Two engineers reviewing code on a laptop" position="50% 40%" />
       <section className="py-20">
         <div className="container-site space-y-20">
           {caps.map((c) => (

@@ -2,7 +2,7 @@
 
 The single source for colors, type, motion and approved assets. Use it on the website, in proposals and in AI design tools such as Claude and Muse. One identity covers commercial and public-sector work.
 
-Status: **proposed, pending approval.** The existing logo (`public/brand/cyfendry-logo-*.png`) is unchanged and remains the approved logo.
+Status: palette, type and photography approved for the preview. The existing logo (`public/brand/cyfendry-logo-*.png`) stays; the concepts are on hold.
 
 ## Color
 
@@ -79,7 +79,7 @@ The signature graphic is the hero animation. Its source:
 | `components/mesh/MeshFallback.tsx` | Static SVG |
 | `components/mesh/glsl.ts` | Noise shader |
 
-It evolves the Revoya hero (`LiquidBlob.tsx`): the same Three.js and simplex-noise approach, turned from a glass sphere into an open filament sheet.
+It is built with Three.js and 3D simplex noise, rendered as an open filament sheet rather than a solid form.
 
 What it draws:
 
@@ -105,11 +105,22 @@ To reuse it: `<IntelligenceMesh />` inside a `relative` container, or `createMes
 | Asset | Location | Status |
 |---|---|---|
 | Logo, color and light PNG | `public/brand/` | Approved (current) |
-| Logo concepts A, B and C | `docs/brand/logo-concepts/` | For review, not approved |
+| Logo concepts A, B and C | `docs/brand/logo-concepts/` | On hold; current logo kept |
+| Photography | `public/images/`, `public/people/` | Approved approach |
 | Mesh (live and static) | `components/mesh/` | Proposed |
 | Intersection graphic | `components/Intersection.tsx` | Proposed |
 | Color and type tokens | `tailwind.config.ts`, `app/globals.css` | Proposed |
 
-Photography: none is in use yet. Approved sources and subjects are pending a decision. Do not use stock "people pointing at screens" images.
+### Photography
+
+Abstract graphics plus licensed stock, always shown in black and white (the `Photo` component applies it) so teal stays the only accent. No stock "people pointing at screens" images.
+
+| File | Source (Unsplash licence: free commercial use, no attribution required) |
+|---|---|
+| `public/images/architecture.jpg` | https://images.unsplash.com/photo-1486406146926-c627a92ad1ab |
+| `public/images/training-room.jpg` | https://images.unsplash.com/photo-1524178232363-1fb2b075b655 |
+| `public/images/engineers-at-work.jpg` | https://images.unsplash.com/photo-1531482615713-2afd69097998 |
+| `public/images/team-working-session.jpg` | https://images.unsplash.com/photo-1521737604893-d14cc237f11d |
+| `public/people/mary-ajayi.jpg` | Supplied by Cyfendry (leadership portrait) |
 
 LinkedIn, Instagram and templates extend from this system only after the identity is approved.

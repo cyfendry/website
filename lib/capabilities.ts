@@ -1,12 +1,11 @@
 /**
  * What we do: four capability areas, each serving commercial and public-sector
  * organizations. Copy describes what Cyfendry supports and how it delivers. It makes
- * no claims about prior contract awards, customers or results. Services marked
- * `origin: "revoya"` were migrated from the Revoya commercial catalog.
+ * no claims about prior contract awards, customers or results. 
  * Set `published: false` on an area or a service if delivery readiness is not confirmed.
  */
 
-export type Service = { name: string; detail: string; published?: boolean; origin?: "revoya" };
+export type Service = { name: string; detail: string; published?: boolean };
 
 export type Capability = {
   slug: string;
@@ -50,7 +49,7 @@ export const capabilities: Capability[] = [
       { name: "Security program assessment", detail: "A structured review of your security program against a recognized framework, with prioritized findings and a remediation roadmap." },
       { name: "Security control assessment", detail: "Independent and internal testing of controls using NIST SP 800-53A procedures or the equivalent for your framework, with clear evidence trails." },
       { name: "Authorization and RMF support", detail: "Support across the NIST SP 800-37 steps, from categorization and control selection to authorization packages and ongoing monitoring." },
-      { name: "AI security assessment", detail: "Review of AI-enabled systems for prompt injection, data leakage, access and model supply-chain risk, referencing the OWASP Top 10 for LLM Applications.", origin: "revoya" },
+      { name: "AI security assessment", detail: "Review of AI-enabled systems for prompt injection, data leakage, access and model supply-chain risk, referencing the OWASP Top 10 for LLM Applications." },
       { name: "Cloud security governance", detail: "Shared-responsibility mapping, configuration baselines and control inheritance for cloud services." },
       { name: "Third-party and supply chain risk", detail: "Supplier security due diligence, questionnaires, evidence review and ongoing monitoring." },
       { name: "Continuous monitoring", detail: "Monitoring strategy, control cadences, metrics and reporting that keep assurance current between audits." },
@@ -90,7 +89,7 @@ export const capabilities: Capability[] = [
       { name: "IT controls and audit readiness", detail: "IT general controls design and testing, access and change reviews, and organized evidence for auditors." },
       { name: "Policy and procedure development", detail: "Policies and procedures written to be followed and audited, and kept consistent as requirements change." },
       { name: "Third-party risk management", detail: "Vendor tiering, due diligence and ongoing oversight proportionate to each vendor's access and impact." },
-      { name: "Fractional GRC leadership", detail: "Part-time senior leadership that owns your GRC program, reports to leadership and builds internal capability.", origin: "revoya" },
+      { name: "Fractional GRC leadership", detail: "Part-time senior leadership that owns your GRC program, reports to leadership and builds internal capability." },
     ],
     approach: [
       { title: "Map once, comply many times", detail: "A single control set mapped to each framework you answer to, so evidence is collected once." },
@@ -120,14 +119,14 @@ export const capabilities: Capability[] = [
     publicSector:
       "For agencies standing up AI inventories, use-case risk reviews and governance aligned to federal AI policy.",
     services: [
-      { name: "AI strategy and readiness assessment", detail: "Where AI can help, what is already in use, and what governance, data and skills need to be in place first.", origin: "revoya" },
-      { name: "AI governance program build", detail: "Policies, roles, intake and review processes structured around the NIST AI RMF and ISO/IEC 42001.", origin: "revoya" },
-      { name: "Governed AI adoption", detail: "A structured rollout of approved AI tools with usage policy, training and monitoring.", origin: "revoya" },
-      { name: "AI agents and automation", detail: "Design and implementation of AI agents and automated workflows with human oversight, access controls and audit trails built in.", origin: "revoya" },
-      { name: "Responsible AI and use-case risk assessment", detail: "Assessment of performance, bias, privacy, security and impact for individual AI use cases, with documented mitigations.", origin: "revoya" },
-      { name: "Vendor AI risk assessment", detail: "Due diligence on AI products and providers: documentation, data use terms, testing evidence and ongoing monitoring.", origin: "revoya" },
-      { name: "Managed AI governance", detail: "Ongoing operation of your AI governance program: inventory, reviews, monitoring and reporting.", origin: "revoya" },
-      { name: "Fractional AI governance leadership", detail: "A part-time senior lead who owns AI governance and reports to leadership while your team builds capability.", origin: "revoya" },
+      { name: "AI strategy and readiness assessment", detail: "Where AI can help, what is already in use, and what governance, data and skills need to be in place first." },
+      { name: "AI governance program build", detail: "Policies, roles, intake and review processes structured around the NIST AI RMF and ISO/IEC 42001." },
+      { name: "Governed AI adoption", detail: "A structured rollout of approved AI tools with usage policy, training and monitoring." },
+      { name: "AI agents and automation", detail: "Design and implementation of AI agents and automated workflows with human oversight, access controls and audit trails built in." },
+      { name: "Responsible AI and use-case risk assessment", detail: "Assessment of performance, bias, privacy, security and impact for individual AI use cases, with documented mitigations." },
+      { name: "Vendor AI risk assessment", detail: "Due diligence on AI products and providers: documentation, data use terms, testing evidence and ongoing monitoring." },
+      { name: "Managed AI governance", detail: "Ongoing operation of your AI governance program: inventory, reviews, monitoring and reporting." },
+      { name: "Fractional AI governance leadership", detail: "A part-time senior lead who owns AI governance and reports to leadership while your team builds capability." },
       { name: "Data governance", detail: "Data ownership, quality, classification and lifecycle practices that analytics and AI depend on." },
     ],
     approach: [

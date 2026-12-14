@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero } from "@/components/ui";
-import { company, divisions } from "@/lib/company";
+import { company } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
+import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -30,7 +31,6 @@ export default function AboutPage() {
               {[
                 ["Legal entity", company.legalName],
                 ["Headquarters", company.headquarters],
-                ["Brands", `Cyfendry · ${divisions.crestwell.name}`],
                 ["Focus", "Cybersecurity, governance, AI and technology modernization"],
                 ["Serving", "Commercial and public sector"],
                 ["Tagline", company.tagline],
@@ -44,6 +44,7 @@ export default function AboutPage() {
           </aside>
         </div>
       </section>
+      <Photo src="/images/team-working-session.jpg" alt="A team working together around a table" position="50% 45%" />
       <section className="border-t border-carbon/10 bg-chalk py-16 lg:py-20">
         <div className="container-site">
           <h2 className="type-h2 font-semibold">What we do</h2>
@@ -63,7 +64,6 @@ export default function AboutPage() {
             ["/about/leadership", "Leadership", "How engagements are led and how we keep individual credentials distinct from company qualifications."],
             ["/academy", "Cyfendry Academy", "Workforce development, professional education and corporate training."],
             ["/about/mission-vision-values", "Mission, Vision & Values", "The principles that guide how we work with clients and partners."],
-            ["/about/operating-divisions", "Operating Divisions", "Cyfendry Group LLC operates the Cyfendry and Crestwell Services brands."],
           ].map(([href, t, d]) => (
             <Link key={href} href={href} className="group border-t border-carbon/15 py-6 transition-colors hover:border-carbon/40">
               <h2 className="text-xl font-semibold transition-colors group-hover:text-teal-700">{t}</h2>

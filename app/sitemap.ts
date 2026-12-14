@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL, publishedDesignations, capabilityStatement } from "@/lib/company";
+import { SITE_URL, publishedDesignations, capabilityStatement, publishedLeaders } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
 import { markets } from "@/lib/markets";
 import { partnerPaths } from "@/lib/partners";
@@ -22,8 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/government-contracting/procurement-contact",
     "/about",
     "/about/leadership",
+    ...publishedLeaders().map((l) => `/about/leadership/${l.slug}`),
     "/about/mission-vision-values",
-    "/about/operating-divisions",
     "/academy",
     "/partner-with-us",
     ...partnerPaths.map((p) => `/partner-with-us/${p.slug}`),

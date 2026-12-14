@@ -1,6 +1,5 @@
 /**
- * GLSL shared by the Intelligence Mesh. 3D simplex noise by Ian McEwan, Ashima Arts (MIT),
- * the same implementation used in the Revoya hero.
+ * GLSL shared by the Intelligence Mesh. 3D simplex noise by Ian McEwan, Ashima Arts (MIT).
  */
 export const NOISE_GLSL = /* glsl */ `
 vec3 mod289(vec3 x){return x-floor(x*(1./289.))*289.;}

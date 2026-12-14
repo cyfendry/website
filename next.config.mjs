@@ -13,6 +13,7 @@ const legacyRedirects = [
   ["/capabilities/it-modernization", "/capabilities/technology-modernization"],
   ["/capabilities/ai-data-governance", "/capabilities/ai-data"],
   ["/capabilities/professional-mission-support", "/public-sector/mission-support"],
+  ["/about/operating-divisions", "/about"],
 ];
 
 const securityHeaders = [

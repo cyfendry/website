@@ -7,7 +7,6 @@ stay hidden or qualified until verified. Update the config, then redeploy.
 | Item | Current value | Status | Action |
 |---|---|---|---|
 | Legal name | Cyfendry Group LLC | From brief | Confirm matches SAM.gov exactly |
-| DBA | Crestwell Services | From brief | Confirm assumed-name certificate on file (Texas SOS / county) and that the DBA is listed on the SAM.gov entity record |
 | UEI | HSM1K7XBW6M5 | Published (previously on site) | Confirm in SAM.gov; set `identifiers[].lastVerified` |
 | CAGE | 1MZS1 | Published (previously on site) | Confirm in SAM.gov; set `lastVerified` |
 | SAM.gov status | "Registered" shown | Not verified | Confirm Active + expiration date; set `samRegistration.lastVerified` / `expires`. Calendar the annual renewal |
@@ -17,7 +16,6 @@ Published (were listed on the previous site): 541512 (primary), 541511, 541611, 
 - [ ] Confirm each is listed in SAM.gov (Reps & Certs) and 541512 is primary.
 - [ ] **541519** — candidate from brief; hidden until confirmed registered.
 - [ ] 541513, 541330, 561311, 561320 — previously listed, removed from public view (not aligned with positioning). Decide whether to keep in SAM.
-- [ ] 561720 Janitorial — shown on Crestwell site only. Confirm registered.
 
 ## Socioeconomic designations (all hidden)
 - [ ] WOSB / EDWOSB — previous site claimed WOSB. Since Oct 2020 WOSB requires SBA certification (certify.sba.gov). Publish only with a current certification letter.
@@ -47,5 +45,3 @@ Each area/service has a `published` flag in `lib/capabilities.ts`. Confirm you c
 ## Contacts & forms
 - [ ] Optional dedicated procurement inbox (`company.procurementEmail`).
 - [ ] Configure form delivery env vars in Vercel (see DEPLOYMENT.md). Without them, forms fall back to a pre-filled email.
-
-## Crestwell link

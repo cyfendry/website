@@ -30,7 +30,7 @@ export default function CapabilityStatementPage() {
           <div className="lg:col-span-5">
             <h2 className="type-h2 font-semibold">What it includes</h2>
             <div className="mt-6">
-              <CheckList items={["Corporate overview", "Core competencies across four capability areas", "Differentiators", "NAICS codes, with primary code identified", "UEI, CAGE code, legal name and DBA", "Contracting contact information", "Verified past performance, where available"]} />
+              <CheckList items={["Corporate overview", "Core competencies across four capability areas", "Differentiators", "NAICS codes, with primary code identified", "UEI, CAGE code and legal name", "Contracting contact information", "Verified past performance, where available"]} />
             </div>
             <p className="mt-8 text-sm leading-relaxed text-graphite-500">
               Requirement-specific versions — highlighting the capabilities, NAICS codes and experience most relevant to a particular solicitation — are available on request.

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero } from "@/components/ui";
-import { company, publishedIdentifiers, publishedNaics, publishedDesignations, samRegistration, divisions } from "@/lib/company";
+import { company, publishedIdentifiers, publishedNaics, publishedDesignations, samRegistration } from "@/lib/company";
 import { publishedCapabilities } from "@/lib/capabilities";
 import { publicMarkets } from "@/lib/markets";
 import { missionSupport } from "@/lib/public-sector";
@@ -16,7 +16,7 @@ export default function PublicSectorPage() {
   const ids = publishedIdentifiers();
   const designations = publishedDesignations();
   const sections = [
-    { href: "/government-contracting/company-identifiers", title: "Company identifiers", body: "Legal name, DBA, UEI, CAGE code and SAM.gov registration details." },
+    { href: "/government-contracting/company-identifiers", title: "Company identifiers", body: "Legal name, UEI, CAGE code and SAM.gov registration details." },
     { href: "/government-contracting/naics-codes", title: "NAICS codes", body: "Primary and supporting NAICS codes mapped to our capability areas." },
     ...(designations.length ? [{ href: "/government-contracting/socioeconomic-designations", title: "Socioeconomic designations", body: "Verified socioeconomic status and certifications." }] : []),
     { href: "/government-contracting/capability-statement", title: "Capability statement", body: "A one-page summary of competencies, identifiers and contacts." },
@@ -76,13 +76,12 @@ export default function PublicSectorPage() {
           <div className="lg:col-span-5">
             <h2 className="type-h2 font-semibold">Contracting information</h2>
             <p className="mt-4 leading-relaxed text-graphite-600">
-              {company.legalName} is a {company.stateOfOrganization} limited liability company headquartered in {company.headquarters}. It operates two brands: Cyfendry, for technology and professional services, and Crestwell Services, a registered DBA for commercial cleaning and facility services. Both operate under the same legal entity and SAM.gov registration.
+              {company.legalName} is a {company.stateOfOrganization} limited liability company headquartered in {company.headquarters}. It contracts, invoices and is registered in SAM.gov under its legal name.
             </p>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
             <dl className="divide-y divide-carbon/10 border-y border-carbon/10 text-[15px]">
               <Row k="Legal business name" v={company.legalName} />
-              <Row k="DBA" v={divisions.crestwell.name} />
               {ids.map((i) => <Row key={i.label} k={i.label} v={i.value} mono />)}
               <Row k="SAM.gov registration" v={samRegistration.lastVerified ? `${samRegistration.status} (verified ${samRegistration.lastVerified})` : "Registered — confirm current status at SAM.gov using the UEI"} />
               <Row k="NAICS codes" v={publishedNaics().map((n) => n.code).join(", ")} mono />

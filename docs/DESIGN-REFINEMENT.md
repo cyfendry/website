@@ -1,6 +1,6 @@
 # Cyfendry website: design refinement, de-AI simplification and hardening
 
-This mirrors the audit-and-implement pass done on the Revoya site, adapted to Cyfendry's
+An audit-and-implement pass adapted to Cyfendry's
 government contracting audience. Brand identity, copy, positioning and functionality are unchanged.
 
 ## 1. Audit findings

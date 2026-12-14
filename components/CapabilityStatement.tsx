@@ -3,7 +3,6 @@ import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
 import {
   capabilityStatement,
   company,
-  divisions,
   pastPerformance,
   procurementEmail,
   publishedDesignations,
@@ -127,7 +126,6 @@ export default function CapabilityStatement() {
             <h2 className="mb-1.5 font-display text-[12px] font-semibold uppercase tracking-[0.14em] text-teal-700">Company data</h2>
             <dl className="space-y-1.5">
               <div><dt className="text-[9px] uppercase tracking-wider text-graphite-500">Legal name</dt><dd className="font-semibold text-carbon">{company.legalName}</dd></div>
-              <div><dt className="text-[9px] uppercase tracking-wider text-graphite-500">DBA</dt><dd className="text-carbon">{divisions.crestwell.name}</dd></div>
               {ids.map((i) => (
                 <div key={i.label}><dt className="text-[9px] uppercase tracking-wider text-graphite-500">{i.label}</dt><dd className="font-mono text-carbon">{i.value}</dd></div>
               ))}

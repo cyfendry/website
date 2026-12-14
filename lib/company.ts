@@ -100,11 +100,6 @@ export const naicsCodes: Naics[] = [
   { code: "561320", title: "Temporary Help Services", supports: "—", published: false, note: "Previously listed; not part of current capability focus." },
 ];
 
-/** Facility-services code, presented on the Crestwell Services site. */
-export const divisionNaics: Naics[] = [
-  { code: "561720", title: "Janitorial Services", supports: "Crestwell Services operating brand", published: true },
-];
-
 export type Designation = {
   name: string;
   /** "sba-certified" | "self-represented" | "third-party" */
@@ -126,16 +121,37 @@ export const designations: Designation[] = [
 ];
 
 export type Leader = {
+  slug: string;
   name: string;
   title: string;
-  bio: string;
+  /** Portrait in /public/people; shown in black and white. */
+  photo: string;
+  bio: string[];
   /** Individual credentials — never presented as company certifications. */
   credentials: string[];
   published: boolean;
 };
 
-/** Add verified leadership profiles here. Nothing is shown until published. */
-export const leadership: Leader[] = [];
+/**
+ * Verified leadership profiles. Nothing is shown until published.
+ * Individual experience is never presented as company past performance.
+ */
+export const leadership: Leader[] = [
+  {
+    slug: "mary-ajayi",
+    name: "Mary Ajayi",
+    title: "Founder",
+    photo: "/people/mary-ajayi.jpg",
+    bio: [
+      "Mary Ajayi is the founder of Cyfendry. She brings more than 14 years of professional experience across cybersecurity, governance, risk, compliance and technology in highly regulated industries, including financial services, healthcare, technology and manufacturing.",
+      "Throughout her career, Mary has built governance programs from the ground up, established enterprise control environments, and helped organizations translate complex regulatory, risk and technology requirements into operating models that work in practice. She brings that same builder's approach to Cyfendry: practical strategy and delivery, with the oversight to stand up to executive, regulatory, customer and audit scrutiny.",
+      "Mary brings deep working knowledge of the NIST AI RMF, ISO/IEC 42001, the EU AI Act and SOC 2. She is also an author and an instructor who has trained more than 1,500 professionals in cybersecurity and GRC.",
+      "She holds an M.Eng in Cybersecurity from George Washington University, a BS in Cybersecurity Management and Policy from the University of Maryland, and an Executive CISO credential from Carnegie Mellon. She also holds the AWS Solutions Architect Associate certification.",
+    ],
+    credentials: ["CISM", "CISA", "CDPSE"],
+    published: true,
+  },
+];
 
 /**
  * Individual professional credentials held by members of the delivery team
@@ -156,23 +172,19 @@ export const capabilityStatement = {
   lastReviewed: null as string | null,
 };
 
-export const divisions = {
-  crestwell: {
-    name: "Crestwell Services",
-    description:
-      "Crestwell Services is the commercial cleaning and facility services operating brand of Cyfendry Group LLC, serving commercial, construction and public-sector facilities.",
-  },
-};
-
 export const publishedIdentifiers = () => identifiers.filter((i) => i.published);
 export const publishedNaics = () => naicsCodes.filter((n) => n.published);
 export const primaryNaics = () => naicsCodes.find((n) => n.primary && n.published) ?? null;
 export const publishedDesignations = () => designations.filter((d) => d.published && d.evidence);
 export const publishedLeaders = () => leadership.filter((l) => l.published);
+export const getLeader = (slug: string) => publishedLeaders().find((l) => l.slug === slug);
 export const procurementEmail = () => company.procurementEmail ?? company.email;
 
 /**
- * Official social profiles. Left empty until confirmed: Revoya's LinkedIn is not Cyfendry's.
+ * Official social profiles. Handles are @cyfendry; confirm the URLs resolve before launch.
  * Add entries like { label: "LinkedIn", href: "https://www.linkedin.com/company/..." }.
  */
-export const socialProfiles: { label: string; href: string }[] = [];
+export const socialProfiles: { label: string; href: string }[] = [
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/cyfendry" },
+  { label: "Instagram", href: "https://www.instagram.com/cyfendry" },
+];

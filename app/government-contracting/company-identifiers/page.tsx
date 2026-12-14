@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand, PageHero } from "@/components/ui";
-import { company, divisions, publishedIdentifiers, samRegistration, primaryNaics } from "@/lib/company";
+import { company, publishedIdentifiers, samRegistration, primaryNaics } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Company Identifiers",
-  description: "Cyfendry Group LLC company identifiers: legal name, DBA, Unique Entity ID (UEI), CAGE code and SAM.gov registration.",
+  description: "Cyfendry Group LLC company identifiers: legal name, Unique Entity ID (UEI), CAGE code and SAM.gov registration.",
   alternates: { canonical: "/government-contracting/company-identifiers" },
 };
 
@@ -14,7 +14,6 @@ export default function IdentifiersPage() {
   const naics = primaryNaics();
   const rows: [string, string, string, boolean?][] = [
     ["Legal business name", company.legalName, "The legal entity that contracts, invoices and is registered in SAM.gov."],
-    ["Doing business as (DBA)", divisions.crestwell.name, "Registered DBA of Cyfendry Group LLC for commercial cleaning and facility services. Crestwell is not a separate company."],
     ["Brand", company.brand, "Brand used for technology and professional services."],
     ...ids.map((i): [string, string, string, boolean] => [i.label, i.value, i.label.includes("UEI") ? "The SAM.gov-issued identifier used across federal award systems." : "Commercial and Government Entity code assigned by the Defense Logistics Agency.", true]),
     ["SAM.gov registration", samRegistration.lastVerified ? `${samRegistration.status} — verified ${samRegistration.lastVerified}` : "Registered", "Registration status can be confirmed at any time in SAM.gov's entity search using the UEI above."],
@@ -24,7 +23,7 @@ export default function IdentifiersPage() {
   ];
   return (
     <>
-      <PageHero title="Company identifiers" intro="Identifiers for Cyfendry Group LLC, the legal entity behind the Cyfendry and Crestwell Services brands." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Company Identifiers" }]} />
+      <PageHero title="Company identifiers" intro="Identifiers for Cyfendry Group LLC, the legal entity behind the Cyfendry brand." crumbs={[{ label: "Public Sector", href: "/public-sector" }, { label: "Company Identifiers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8">
@@ -45,9 +44,9 @@ export default function IdentifiersPage() {
           </div>
           <aside className="lg:col-span-3 lg:col-start-10">
             <div className="border-t border-carbon/15 pt-6 text-[15px] leading-relaxed text-graphite-600">
-              <h2 className="subhead mb-3">One entity, two brands</h2>
-              <p>Cyfendry and Crestwell Services share a single legal entity, UEI and CAGE code. Awards to either brand are made to {company.legalName}.</p>
-              <Link href="/about/operating-divisions" className="link-arrow mt-4">Operating divisions</Link>
+              <h2 className="subhead mb-3">Contracting entity</h2>
+              <p>Awards, invoices and registrations are made to {company.legalName}.</p>
+              <Link href="/government-contracting/procurement-contact" className="link-arrow mt-4">Procurement contact</Link>
             </div>
           </aside>
         </div>

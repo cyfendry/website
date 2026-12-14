@@ -3,6 +3,7 @@ import { Arrow } from "@/components/ui";
 import IntelligenceMesh from "@/components/mesh/IntelligenceMesh";
 import MeshFallback from "@/components/mesh/MeshFallback";
 import Intersection from "@/components/Intersection";
+import Photo from "@/components/Photo";
 import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
 import { insights } from "@/lib/insights";
 
@@ -136,6 +137,8 @@ export default function HomePage() {
         })}
       </section>
 
+      <Photo src="/images/architecture.jpg" alt="Glass office towers seen from street level" position="50% 40%" className="aspect-[4/3] sm:aspect-[16/9] lg:aspect-[3/1]" />
+
       {/* 4. Who we serve */}
       <section aria-labelledby="who-we-serve" className="bg-carbon py-24 lg:py-32">
         <div className="container-site">
@@ -198,11 +201,12 @@ export default function HomePage() {
 
       {/* 6. Cyfendry Academy */}
       <section aria-labelledby="academy" className="bg-white py-24 lg:py-32">
-        <div className="container-site grid gap-10 lg:grid-cols-12">
-          <h2 id="academy" className="type-h2 font-semibold lg:col-span-5">Cyfendry Academy</h2>
-          <div className="lg:col-span-6 lg:col-start-7">
-            <p className="text-lg leading-relaxed text-graphite-600">
-              Technology only moves as fast as the people who use it. Cyfendry Academy is our workforce development practice: professional education, corporate training and AI literacy for teams adopting new technology and the governance that comes with it.
+        <div className="container-site grid items-center gap-12 lg:grid-cols-12">
+          <Photo src="/images/training-room.jpg" alt="A training session in a classroom" className="aspect-[4/3] lg:col-span-6" sizes="(min-width: 1024px) 50vw, 100vw" />
+          <div className="lg:col-span-5 lg:col-start-8">
+            <h2 id="academy" className="type-h2 font-semibold">Cyfendry Academy</h2>
+            <p className="mt-6 text-lg leading-relaxed text-graphite-600">
+              Technology only moves as fast as the people who use it. Cyfendry Academy is our workforce development practice: training on AI agents and AI governance, certification preparation and corporate training for teams adopting new technology and the governance that comes with it.
             </p>
             <Link href="/academy" className="link-arrow mt-7 text-base">About Cyfendry Academy <Arrow /></Link>
           </div>

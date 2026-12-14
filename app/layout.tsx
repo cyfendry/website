@@ -40,7 +40,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     address: { "@type": "PostalAddress", addressLocality: "Dallas", addressRegion: "TX", addressCountry: "US" },
     naics: publishedNaics().map((n) => n.code).join(", "),
     identifier: ids.map((i) => ({ "@type": "PropertyValue", name: i.label, value: i.value })),
-    department: { "@type": "Organization", name: "Crestwell Services", description: "Commercial cleaning and facility services operating brand of Cyfendry Group LLC" },
   };
   return (
     <html lang="en" className={`${body.variable} ${display.variable}`}>
