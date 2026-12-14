@@ -144,9 +144,9 @@ export const leadership: Leader[] = [
     title: "Chief Executive Officer",
     photo: "/people/mary-ajayi.jpg",
     bio: [
-      "Mary Ajayi is the founder and Chief Executive Officer of Cyfendry. She brings more than 14 years of professional experience across cybersecurity, governance, risk, compliance and technology in highly regulated industries, including financial services, healthcare, technology and manufacturing.",
+      "Mary Ajayi is the founder and Chief Executive Officer of Cyfendry. She brings more than a decade of professional experience across cybersecurity, governance, risk, compliance and technology in highly regulated industries, including financial services, healthcare, technology and manufacturing.",
       "Throughout her career, Mary has built governance programs from the ground up, established enterprise control environments, and helped organizations translate complex regulatory, risk and technology requirements into operating models that work in practice. She brings that same builder's approach to Cyfendry: practical strategy and delivery, with the oversight to stand up to executive, regulatory, customer and audit scrutiny.",
-      "Mary brings deep working knowledge of the NIST AI RMF, ISO/IEC 42001, the EU AI Act and SOC 2. She is also an author and an instructor who has trained more than 1,500 professionals in cybersecurity and GRC.",
+      "Mary brings deep working knowledge of the NIST AI RMF, ISO/IEC 42001, the EU AI Act and SOC 2. She is also an author and an instructor who has trained more than a thousand professionals in cybersecurity and GRC.",
       "She holds an M.Eng in Cybersecurity from George Washington University, a BS in Cybersecurity Management and Policy from the University of Maryland, and an Executive CISO credential from Carnegie Mellon. She also holds the AWS Solutions Architect Associate certification.",
     ],
     credentials: ["CISM", "CISA", "CDPSE"],
