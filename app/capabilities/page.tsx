@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Arrow, CtaBand, PageHero, SectionHeading } from "@/components/ui";
 import { publishedCapabilities, publishedServices } from "@/lib/capabilities";
-import Photo from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "What We Do",
@@ -19,7 +18,11 @@ export default function CapabilitiesPage() {
         intro="Four capabilities at the intersection of technology, security and intelligence, delivered by one team for commercial and public-sector organizations."
         crumbs={[{ label: "What We Do" }]}
       />
-      <Photo src="/images/data-center.jpg" alt="A technology professional working on a laptop in a data center" position="58% 40%" />
+      <div className="relative aspect-[4/3] overflow-hidden bg-carbon sm:aspect-[16/9] lg:aspect-[21/9]">
+        {/* Original brand graphic: four capability strands converging into one. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/convergence.svg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+      </div>
       <section className="py-20">
         <div className="container-site space-y-20">
           {caps.map((c) => (
