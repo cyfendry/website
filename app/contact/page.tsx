@@ -2,49 +2,44 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/ui";
 import InquiryForm from "@/components/InquiryForm";
-import { company, publishedIdentifiers } from "@/lib/company";
+import { company } from "@/lib/company";
+
+const routes = [
+  { label: "Public sector procurement", body: "RFIs, sources-sought notices, solicitations and vendor documentation.", href: "/government-contracting/procurement-contact" },
+  { label: "Teaming and partnerships", body: "Prime contractors and complementary firms pursuing a requirement together.", href: "/partner-with-us" },
+  { label: "Cyfendry Academy", body: "AI agents, AI governance, certification preparation and corporate training.", href: "/academy" },
+  { label: "Careers", body: "Join our talent network for current and upcoming roles.", href: "/careers" },
+];
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact Cyfendry about government requirements, capability briefings, teaming and partnerships.",
+  description: "Contact Cyfendry about cybersecurity, governance, AI and technology modernization for commercial and public-sector organizations.",
   alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
   return (
     <>
-      <PageHero title="Contact Cyfendry" intro="We welcome inquiries from contracting officers, program managers, procurement teams, prime contractors and prospective teaming partners." crumbs={[{ label: "Contact" }]} />
-      <section className="py-16 lg:py-20">
-        <div className="container-site grid gap-12 lg:grid-cols-12">
-          <aside className="space-y-8 lg:col-span-4">
-            <div>
-              <h2 className="mb-1.5 text-sm font-medium text-graphite-500">Email</h2>
-              <a href={`mailto:${company.email}`} className="text-lg font-semibold text-carbon hover:text-teal-700">{company.email}</a>
-            </div>
-            <div>
-              <h2 className="mb-1.5 text-sm font-medium text-graphite-500">Phone</h2>
-              <a href={company.phoneHref} className="text-lg font-semibold text-carbon hover:text-teal-700">{company.phone}</a>
-            </div>
-            <div>
-              <h2 className="mb-1.5 text-sm font-medium text-graphite-500">Headquarters</h2>
-              <p className="text-lg text-carbon">{company.headquarters}</p>
-            </div>
-            <div className="border-t border-carbon/10 pt-6">
-              <h2 className="mb-1.5 text-sm font-medium text-graphite-500">Direct routes</h2>
-              <ul className="space-y-2 text-[15px]">
-                <li><Link href="/government-contracting/procurement-contact" className="text-carbon hover:text-teal-700">Procurement inquiries &amp; RFIs</Link></li>
-                <li><Link href="/partner-with-us/teaming" className="text-carbon hover:text-teal-700">Teaming opportunities</Link></li>
-                <li><Link href="/government-contracting/capability-statement" className="text-carbon hover:text-teal-700">Capability statement</Link></li>
-                <li><Link href="/careers" className="text-carbon hover:text-teal-700">Careers</Link></li>
-              </ul>
-            </div>
-            <dl className="space-y-1 border-t border-carbon/10 pt-6 text-sm">
-              {publishedIdentifiers().map((i) => (
-                <div key={i.label} className="flex gap-2"><dt className="text-graphite-500">{i.label}:</dt><dd className="font-mono text-carbon">{i.value}</dd></div>
+      <PageHero title="How can we help?" intro="Tell us what you are working on, and the right person at Cyfendry will be in touch. We aim to respond within two business days." crumbs={[{ label: "Contact" }]} />
+      <section className="py-16 lg:py-24">
+        <div className="container-site grid gap-14 lg:grid-cols-12">
+          <aside className="lg:col-span-4">
+            <h2 className="type-h3">Find the right team</h2>
+            <ul className="mt-8 border-t border-carbon/10">
+              {routes.map((r) => (
+                <li key={r.href} className="border-b border-carbon/10">
+                  <Link href={r.href} className="group block py-5">
+                    <span className="flex items-center justify-between gap-4 font-semibold text-carbon group-hover:text-teal-700">
+                      {r.label}
+                      <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">&rarr;</span>
+                    </span>
+                    <span className="mt-1 block text-sm leading-relaxed text-graphite-500">{r.body}</span>
+                  </Link>
+                </li>
               ))}
-            </dl>
+            </ul>
           </aside>
-          <div className="bg-chalk p-6 sm:p-8 lg:col-span-7 lg:col-start-6">
+          <div className="bg-chalk p-6 sm:p-10 lg:col-span-7 lg:col-start-6">
             <InquiryForm type="contact" fallbackEmail={company.email} title="Send an inquiry" />
           </div>
         </div>

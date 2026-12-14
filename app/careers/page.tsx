@@ -5,14 +5,14 @@ import { company } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Careers at Cyfendry: cybersecurity, risk and compliance, IT, AI governance and program management roles supporting government programs.",
+  description: "Careers at Cyfendry: cybersecurity, risk and compliance, IT, AI governance and program management roles supporting commercial and public-sector clients.",
   alternates: { canonical: "/careers" },
 };
 
 export default function CareersPage() {
   return (
     <>
-      <PageHero title="Do mission-focused work with a disciplined team" intro="Cyfendry staffs government programs with practitioners who take pride in rigorous, standards-based work. Join our talent network to be considered for current and upcoming requirements." crumbs={[{ label: "Careers" }]} />
+      <PageHero title="Do work that holds up to scrutiny" intro="Cyfendry brings together practitioners in security, governance, AI and technology who take pride in rigorous, standards-based work for commercial and public-sector clients. Join our talent network to be considered for current and upcoming roles." crumbs={[{ label: "Careers" }]} />
       <section className="py-16 lg:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">

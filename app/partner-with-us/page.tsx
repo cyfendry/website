@@ -15,19 +15,21 @@ export default function PartnerPage() {
   return (
     <>
       <PageHero
-        title="Teaming and partnership for government requirements"
+        title="Partner with Cyfendry"
         intro="Cyfendry partners with prime contractors and complementary firms where our capabilities strengthen the solution and our capacity supports performance."
         crumbs={[{ label: "Partner With Us" }]}
       />
       <section className="py-16 lg:py-20">
-        <div className="container-site grid gap-px bg-carbon/10 md:grid-cols-3">
-          {partnerPaths.map((p) => (
-            <Link key={p.slug} href={`/partner-with-us/${p.slug}`} className="group flex flex-col bg-white p-8">
-              <h2 className="text-2xl font-semibold group-hover:text-teal-700">{p.name}</h2>
-              <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{p.summary}</p>
-              <span className="link-arrow mt-6">Learn more <Arrow /></span>
-            </Link>
-          ))}
+        <div className="container-site">
+          <div className="grid gap-10 md:grid-cols-3 md:gap-8">
+            {partnerPaths.map((p) => (
+              <Link key={p.slug} href={`/partner-with-us/${p.slug}`} className="group flex flex-col border-t-2 border-carbon pt-6">
+                <h2 className="text-2xl font-semibold group-hover:text-teal-700">{p.name}</h2>
+                <p className="mt-3 flex-1 leading-relaxed text-graphite-600">{p.summary}</p>
+                <span className="link-arrow mt-6">Learn more <Arrow /></span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
       <section className="border-t border-carbon/10 bg-chalk py-16 lg:py-20">
