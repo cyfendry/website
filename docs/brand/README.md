@@ -131,6 +131,12 @@ Abstract graphics plus licensed stock, always shown in black and white (the `Pho
 | `public/images/insights/living-ai-policy.jpg` | https://images.unsplash.com/photo-1558494949-ef010cbdcc31 |
 | `public/images/insights/ai-literacy-leadership.jpg` | https://images.unsplash.com/photo-1553877522-43269d4ea984 |
 | `public/images/insights/data-before-automation.jpg` | https://images.unsplash.com/photo-1550751827-4bd374c3f58b |
+| `public/images/industries/financial-services.jpg` | https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3 |
+| `public/images/industries/healthcare.jpg` | https://images.unsplash.com/photo-1576091160399-112ba8d25d1d |
+| `public/images/industries/higher-education.jpg` | https://images.unsplash.com/photo-1562774053-701939374585 |
+| `public/images/industries/manufacturing.jpg` | https://images.unsplash.com/photo-1581091226825-a6a2a5aee158 |
+| `public/images/industries/technology.jpg` | https://images.unsplash.com/photo-1496171367470-9ed9a91ea931 |
+| `public/images/industries/professional-services.jpg` | https://images.unsplash.com/photo-1532622785990-d2c36a76f5a6 |
 | `public/og-image.jpg` | Rendered from the live homepage hero (Intelligence Mesh); original |
 | `public/people/mary-ajayi.jpg` | Supplied by Cyfendry (leadership portrait) |
 
