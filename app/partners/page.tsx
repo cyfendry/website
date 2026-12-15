@@ -70,7 +70,6 @@ export default function PartnersPage() {
             <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-graphite-600">
               No single firm does everything well. We build partnerships where each side brings something the other doesn&rsquo;t, so clients get the full picture: readiness and assurance, tools and the expertise to use them, and teams sized to the mission.
             </p>
-            <p className="mt-6 max-w-[46ch] text-sm text-graphite-600">We name partners here once agreements are in place.</p>
           </div>
           <ul className="grid gap-px self-end bg-carbon/10 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
             {partnerTracks.map((t) => (

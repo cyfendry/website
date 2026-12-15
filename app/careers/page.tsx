@@ -128,8 +128,8 @@ export default function CareersPage() {
               We hire around the work in front of us, so we often talk with people before a role is posted. Joining the talent network puts you in that conversation.
             </p>
             <div className="mt-10 border-l-2 border-teal bg-chalk p-6">
-              <p className="font-medium text-carbon">Current openings</p>
-              <p className="mt-2 leading-relaxed text-graphite-600">There are no open positions posted at this time. Submissions are kept on file for future roles.</p>
+              <p className="font-medium text-carbon">Always open to great people</p>
+              <p className="mt-2 leading-relaxed text-graphite-600">Tell us what you do best. When the right role opens, you&rsquo;ll be the first to hear about it.</p>
             </div>
             <p className="mt-10 text-sm leading-relaxed text-graphite-600">
               {company.shortName} is an equal opportunity employer. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other protected characteristic.

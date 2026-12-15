@@ -62,7 +62,6 @@ export default async function IndustryPage({ params }: Props) {
               </figure>
             ))}
           </div>
-          <p className="mt-6 max-w-3xl text-sm text-graphite-600">Figures are published by the organizations named and describe the industry as a whole, not Cyfendry clients.</p>
         </div>
       </section>
 

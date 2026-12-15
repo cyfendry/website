@@ -43,7 +43,6 @@ export default function ReadinessPage() {
               </li>
             ))}
           </ol>
-          <p className="mt-12 max-w-3xl text-sm text-graphite-600">Readiness assessments prepare you for an audit, certification or authorization. Independent auditors and assessors perform the attestation itself.</p>
         </div>
       </section>
       <CtaBand title="Not sure which one you need?" body="Tell us what you're trying to achieve and we'll suggest where to start." />
