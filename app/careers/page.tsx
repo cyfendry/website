@@ -5,7 +5,7 @@ import { company } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Careers",
-  description: "Careers at Cyfendry, an AI consulting company working across AI and data, modernization, cybersecurity, governance and professional education.",
+  description: "Careers at Cyfendry, an AI, business and technology consulting company working across AI and data, modernization, cybersecurity, governance and professional education.",
   alternates: { canonical: "/careers" },
 };
 

@@ -64,7 +64,7 @@ export default function HomePage() {
           </div>
           <div className="flex flex-col justify-end lg:col-span-4 lg:col-start-9">
             <p className="text-xl leading-relaxed text-graphite sm:text-[1.375rem]">
-              Cyfendry is an AI consulting company. We bring together curious minds and specialist expertise to help organizations put AI to work, and to get the data, systems, security and skills underneath it right.
+              Cyfendry is an AI, business and technology consulting company. We bring together curious minds and specialist expertise to help organizations put AI to work, and to get the data, systems, security and skills underneath it right.
             </p>
             <Link href="/about" className="btn-carbon mt-9 self-start">
               More about us <Arrow />

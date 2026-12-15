@@ -11,16 +11,16 @@ const body = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-body", displ
 const serif = Instrument_Serif({ subsets: ["latin"], variable: "--font-serif", display: "swap", weight: "400", style: ["normal", "italic"] });
 
 const description =
-  "Cyfendry is an AI consulting company. We help organizations turn AI into a practical business advantage, with the data, modernization, cybersecurity, governance and skills that make AI systems work.";
+  "Cyfendry is an AI, business and technology consulting company. We help organizations turn AI into a practical business advantage, with the data, modernization, cybersecurity, governance and skills that make AI systems work.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Cyfendry | AI Consulting", template: "%s | Cyfendry" },
+  title: { default: "Cyfendry | AI, Business and Technology Consulting", template: "%s | Cyfendry" },
   description,
   applicationName: "Cyfendry",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry | AI Consulting", description, images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Cyfendry, AI consulting: Business as unusual" }] },
-  twitter: { card: "summary_large_image", title: "Cyfendry | AI Consulting", description, images: ["/og-image.jpg"] },
+  openGraph: { type: "website", siteName: "Cyfendry", locale: "en_US", url: SITE_URL, title: "Cyfendry | AI, Business and Technology Consulting", description, images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Cyfendry, AI, business and technology consulting: Business as unusual" }] },
+  twitter: { card: "summary_large_image", title: "Cyfendry | AI, Business and Technology Consulting", description, images: ["/og-image.jpg"] },
   robots: { index: true, follow: true },
 };
 

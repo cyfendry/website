@@ -8,7 +8,7 @@ import Motif from "@/components/graphics/Motif";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Cyfendry is a Dallas-based AI consulting company. We help organizations turn AI plans into working systems, with expertise in data, modernization, cybersecurity, governance and professional education.",
+    "Cyfendry is a Dallas-based AI, business and technology consulting company. We help organizations turn AI plans into working systems, with expertise in data, modernization, cybersecurity, governance and professional education.",
   alternates: { canonical: "/about" },
 };
 
@@ -17,7 +17,7 @@ export default function AboutPage() {
     <>
       <PageHero
         title="Built to get things moving"
-        intro="Cyfendry is an AI consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them."
+        intro="Cyfendry is an AI, business and technology consulting company. We help organizations turn AI plans into working systems, and keep the rest of their technology moving with them."
         crumbs={[{ label: "About Us" }]}
       />
       <section className="py-16 lg:py-24">
@@ -37,7 +37,7 @@ export default function AboutPage() {
             <dl className="divide-y divide-carbon/10 border-y border-carbon/10 text-[15px]">
               {[
                 ["Headquarters", company.headquarters],
-                ["What we are", "An AI consulting company"],
+                ["What we are", "An AI, business and technology consulting company"],
                 ["Who we serve", "Commercial and public sector"],
               ].map(([k, v]) => (
                 <div key={k} className="py-3.5">

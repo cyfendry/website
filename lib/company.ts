@@ -17,7 +17,7 @@ export const company = {
   // Registered legal name. Shown only in government identifier fields so buyers can match SAM.gov.
   legalName: "Cyfendry Group LLC",
   tagline: "Intelligence with initiative",
-  positioning: "AI Consulting",
+  positioning: "AI, Business and Technology Consulting",
   // Used on the government capability statement.
   publicSectorPositioning: "Cybersecurity, Governance, AI & Mission Support",
   stateOfOrganization: "Texas",

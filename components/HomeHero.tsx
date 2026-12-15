@@ -65,7 +65,7 @@ export default function HomeHero() {
       <div className="container-site w-full pb-16 pt-28 sm:pt-36 lg:pb-24 lg:pt-36">
         <div className="max-w-[40rem]">
           <h1 className="animate-rise text-white">
-            <span className="sr-only">Cyfendry, AI consulting. Business as unusual.</span>
+            <span className="sr-only">Business as unusual.</span>
             {/* Every line sits in the same grid cell, so the block keeps the height of the longest. */}
             <span className="type-rotator grid max-w-[13ch]" aria-hidden="true">
               {lines.map((l, n) => (
@@ -82,13 +82,12 @@ export default function HomeHero() {
           </h1>
           <div className="mt-10 animate-rise [animation-delay:200ms] lg:mt-12">
             <p className="text-2xl font-semibold tracking-tight text-white sm:text-[2rem]">
-              AI consulting that ends in working systems
+              Change worth making
             </p>
             <p className="mt-5 text-lg leading-relaxed text-graphite-200 sm:text-xl">
-              Cyfendry is an AI consulting company. We help organizations decide
-              where AI is worth using, build it into the way they work, and put
-              the data, security, governance and skills around it that keep it
-              working.
+              The way we work is changing, and so is what technology can do for
+              us. We help organizations decide what&rsquo;s worth changing in
+              their business and bring the expertise to make it happen.
             </p>
             <Link href="/services" className="btn-lum mt-9">
               See what we do <Arrow />
