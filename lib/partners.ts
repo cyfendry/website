@@ -45,10 +45,10 @@ export const partnerTracks: PartnerTrack[] = [
   },
   {
     id: "channel",
-    name: "Partner with Cyfendry",
-    short: "Partner with Cyfendry",
+    name: "Cyfendry Partner Network",
+    short: "Partner Network",
     headline: "Give your clients *more* to say yes to",
-    summary: "Your clients are asking about AI, governance and compliance. Partner with us to bring that expertise to them while you keep the relationship.",
+    summary: "Your clients are asking about AI, governance and compliance. Join the Cyfendry Partner Network to bring that expertise to them while you keep the relationship.",
     who: ["Managed service and managed security providers", "IT integrators and value-added resellers", "Accounting, legal and consulting firms", "Training and education providers"],
     how: ["Referral and co-delivery arrangements agreed together", "AI readiness, governance, compliance readiness and training your clients can buy", "Shared planning so the client experience feels like one team"],
   },

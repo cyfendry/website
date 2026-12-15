@@ -130,6 +130,7 @@ export type Leader = {
   bio: string[];
   /** Individual credentials — never presented as company certifications. */
   credentials: string[];
+  linkedin?: string;
   published: boolean;
 };
 
@@ -159,6 +160,7 @@ export const leadership: Leader[] = [
       "Bachelor of Science (B.S.), Cybersecurity Management and Policy",
       "Executive Chief Information Security Officer (CISO) Program",
     ],
+    linkedin: "https://www.linkedin.com/in/mytbalo",
     published: true,
   },
 ];

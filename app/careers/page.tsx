@@ -87,6 +87,10 @@ export default function CareersPage() {
           <p className="mt-6 max-w-[60ch] text-lg leading-relaxed text-graphite-300">
             We&rsquo;re interested in people who ask good questions, enjoy solving difficult problems and care about the quality of their work.
           </p>
+          <div className="mt-10 flex max-w-3xl flex-col gap-2 border-l-2 border-teal-400 pl-6 sm:flex-row sm:items-baseline sm:gap-6">
+            <p className="shrink-0 whitespace-nowrap font-serif text-3xl italic text-white">Fully remote</p>
+            <p className="leading-relaxed text-graphite-300">We work as one remote team. Great work comes from great people, wherever they choose to do it.</p>
+          </div>
           <ul className="mt-12 grid gap-px bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
             {traits.map((t) => (
               <li key={t.title} className="bg-carbon p-7">
