@@ -150,7 +150,15 @@ export const leadership: Leader[] = [
       "Beyond her executive career, Mary is an educator who has trained more than a thousand professionals in cybersecurity and governance, contributing to the development of the next generation of technology leaders.",
       "She holds a Master of Engineering in Cybersecurity from George Washington University, a Bachelor of Science in Cybersecurity Management and Policy from the University of Maryland, and an Executive CISO education from Carnegie Mellon University.",
     ],
-    credentials: ["CISM", "CISA", "CDPSE"],
+    credentials: [
+      "Certified Information Security Manager (CISM)",
+      "Certified Information Systems Auditor (CISA)",
+      "Certified Data Privacy Solutions Engineer (CDPSE)",
+      "AWS Certified Solutions Architect – Associate",
+      "Master of Engineering (M.Eng), Cybersecurity",
+      "Bachelor of Science (B.S.), Cybersecurity Management and Policy",
+      "Executive Chief Information Security Officer (CISO) Program",
+    ],
     published: true,
   },
 ];
