@@ -29,7 +29,7 @@ export default function PublicSectorPage() {
       <PageHero
         title="Better technology for the *public good*"
         intro="The institutions we depend on have an extraordinary responsibility to get technology right. Cyfendry brings expertise in AI, modernization, cybersecurity, governance and workforce development to the challenges of public service."
-        crumbs={[{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector" }]}
+        crumbs={[{ label: "Industries", href: "/industries" }, { label: "Public Sector" }]}
         visual={
           <Photo
             src="/images/public-columns.jpg"

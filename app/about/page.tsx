@@ -71,7 +71,7 @@ export default function AboutPage() {
           {[
             ["/about/leadership", "Leadership", "Who leads Cyfendry and how leadership stays involved in client work."],
             ["/about/purpose", "Our Purpose", "What we are working toward and the standards we hold ourselves to."],
-            ["/about/partnerships", "Partnerships", "Collaboration across technology, business and education."],
+            ["/partners", "Partnerships", "Collaboration across technology, business and education."],
           ].map(([href, t, d]) => (
             <Link key={href} href={href} className="group border-t-2 border-carbon py-6 transition-colors hover:border-teal">
               <h2 className="text-xl font-medium transition-colors group-hover:text-teal-700">{t}</h2>

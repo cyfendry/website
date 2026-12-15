@@ -68,7 +68,7 @@ export default async function ServicePage({ params }: Props) {
           <div className="py-6 md:pr-10">
             <h2 className="text-xl font-medium">For businesses</h2>
             <p className="mt-3 leading-relaxed text-graphite-600">{s.forCommercial}</p>
-            <Link href="/who-we-serve/commercial" className="link-arrow mt-4">Commercial <Arrow /></Link>
+            <Link href="/industries" className="link-arrow mt-4">Industries <Arrow /></Link>
           </div>
           <div className="py-6 md:pl-10">
             <h2 className="text-xl font-medium">For government</h2>

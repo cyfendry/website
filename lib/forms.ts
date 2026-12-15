@@ -63,7 +63,7 @@ export const formTypes = {
       { name: "name", label: "Name", required: true, half: true },
       { name: "organization", label: "Company", required: true, half: true },
       { name: "email", label: "Email", type: "email", required: true, half: true },
-      { name: "partnershipType", label: "Nature of inquiry", type: "select", required: true, half: true, options: ["Technology partnership", "Strategic collaboration", "Public sector partnership", "Something else"] },
+      { name: "partnershipType", label: "Nature of inquiry", type: "select", required: true, half: true, options: ["Audit and assurance", "Technology and implementation", "Government teaming", "Referral or co-delivery", "Something else"] },
       { name: "message", label: "Message", type: "textarea", required: true },
     ] as FieldDef[],
   },

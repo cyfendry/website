@@ -10,7 +10,7 @@ export default function NotFound() {
         <div className="mt-10 flex flex-wrap gap-3">
           <Link href="/" className="btn-lum">Home</Link>
           <Link href="/services" className="btn-outline-light">Services</Link>
-          <Link href="/who-we-serve" className="btn-outline-light">Who We Serve</Link>
+          <Link href="/industries" className="btn-outline-light">Industries</Link>
         </div>
       </div>
     </section>

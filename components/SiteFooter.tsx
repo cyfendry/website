@@ -10,7 +10,7 @@ const columns = [
     links: services.map((s) => ({ label: s.name, href: serviceHref(s) })),
   },
   {
-    title: "Who We Serve",
+    title: "Industries",
     links: audiences.map((i) => ({ label: i.label, href: i.href })),
   },
   {
@@ -19,7 +19,7 @@ const columns = [
       { label: "About Us", href: "/about" },
       { label: "Leadership", href: "/about/leadership" },
       { label: "Our Purpose", href: "/about/purpose" },
-      { label: "Partnerships", href: "/about/partnerships" },
+      { label: "Partners", href: "/partners" },
       { label: "Insights", href: "/insights" },
       { label: "Careers", href: "/careers" },
       { label: "Contact Us", href: "/contact" },

@@ -117,5 +117,5 @@ export const markets: Market[] = [
 
 export const publicMarkets = () => markets.filter((m) => m.sector === "public");
 /** Government markets live under Public Sector; commercial under Who We Serve. */
-export const marketHref = (m: Market) => (m.sector === "public" ? `/public-sector/${m.slug}` : `/who-we-serve/${m.slug}`);
+export const marketHref = (m: Market) => (m.sector === "public" ? `/public-sector/${m.slug}` : "/industries");
 export const getMarket = (slug: string) => markets.find((m) => m.slug === slug);

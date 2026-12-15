@@ -3,8 +3,10 @@ import { Arrow } from "@/components/ui";
 import HomeHero from "@/components/HomeHero";
 import Motif, { type MotifKind } from "@/components/graphics/Motif";
 import { flagship, offerId, serviceHref, services } from "@/lib/services";
-import { audiences } from "@/lib/nav";
+import Image from "next/image";
+import { industries, industryHref } from "@/lib/industries";
 import { insights } from "@/lib/insights";
+import { assessments } from "@/lib/assessments";
 import InsightCard from "@/components/InsightCard";
 
 export const metadata = { alternates: { canonical: "/" } };
@@ -135,19 +137,53 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. Who we serve */}
+      {/* Readiness assessments */}
+      <section className="border-t border-carbon/10 py-24 lg:py-32">
+        <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-4" data-reveal>
+            <p className="eyebrow">Readiness assessments</p>
+            <h2 className="type-h2 mt-4">Know where you <em className="hl">stand</em></h2>
+            <p className="mt-5 text-lg leading-relaxed text-graphite-600">Start from the outcome you&rsquo;re after. We&rsquo;ll show you what&rsquo;s ready, what isn&rsquo;t and what to do first.</p>
+            <Link href="/services/readiness-assessments" className="btn-carbon mt-8">Explore assessments <Arrow /></Link>
+          </div>
+          <ul className="grid self-end sm:grid-cols-2 lg:col-span-7 lg:col-start-6" data-reveal>
+            {assessments.map((a) => (
+              <li key={a.id} className="border-t border-carbon/15">
+                <Link href={`/services/readiness-assessments#${a.id}`} className="group flex items-center justify-between gap-4 py-5 pr-4">
+                  <span className="text-lg font-medium transition-colors group-hover:text-teal-700">{a.outcome}</span>
+                  <span className="arrow-nudge text-teal-700" aria-hidden="true">&rarr;</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 5. Industries */}
       <section className="bg-chalk py-24 lg:py-32">
         <div className="container-site">
-          <h2 className="type-h2" data-reveal>Who we serve</h2>
-          <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-14">
-            {audiences.map((a) => (
-              <Link key={a.href} href={a.href} className="group flex flex-col border-t-2 border-carbon pt-6 transition-colors hover:border-teal" data-reveal>
-                <h3 className="text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">{a.label}</h3>
-                <p className="mt-3 flex-1 text-lg leading-relaxed text-graphite-600">{a.description}</p>
-                <span className="link-arrow mt-6">Explore <span className="sr-only">{a.label}</span> <Arrow /></span>
+          <div className="flex flex-wrap items-end justify-between gap-5" data-reveal>
+            <h2 className="type-h2">Industries we serve</h2>
+            <Link href="/industries" className="link-arrow">All industries <Arrow /></Link>
+          </div>
+          <div className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+            {industries.map((i) => (
+              <Link key={i.slug} href={industryHref(i)} className="group block" data-reveal>
+                <span className="relative block aspect-[3/2] overflow-hidden bg-carbon-700">
+                  <Image src={i.image} alt="" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover grayscale transition-transform duration-700 group-hover:scale-[1.03]" />
+                </span>
+                <h3 className="mt-5 text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">{i.name}</h3>
+                <p className="mt-2 leading-relaxed text-graphite-600">{i.menuLine}</p>
               </Link>
             ))}
           </div>
+          <Link href="/public-sector" className="group mt-14 flex flex-wrap items-center justify-between gap-4 border-t-2 border-carbon pt-6 transition-colors hover:border-teal" data-reveal>
+            <span>
+              <span className="block text-2xl font-medium tracking-tight transition-colors group-hover:text-teal-700">Public Sector</span>
+              <span className="mt-1 block text-graphite-600">Federal, state and local government.</span>
+            </span>
+            <span className="link-arrow">Explore Public Sector <Arrow /></span>
+          </Link>
         </div>
       </section>
 

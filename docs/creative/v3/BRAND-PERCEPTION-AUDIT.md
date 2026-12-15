@@ -113,3 +113,11 @@ Older legacy redirects now point straight to the final URLs, so no visitor passe
   - Who We Serve, the market pages, Partnerships and Public Sector now use black-and-white editorial photography (Unsplash licence, sources listed in docs/brand/README.md).
   - The signature serif italic is used once per hero, on interior pages that carry an editorial statement.
   - The Public Sector page closes on the contracting band instead of the standard CTA band.
+
+## Revision 3: Industries, Readiness Assessments, Partners
+
+- **Industries** replaces Who We Serve in the main navigation: `/industries` plus Financial Services, Healthcare, Higher Education, Manufacturing, Technology & SaaS and Professional Services, with Public Sector linked alongside. Each page has published third-party statistics with a source link, what's changing, how we work, services tailored to the industry (all mapped to existing offers) and suggested readiness assessments. No client, project or track-record claims.
+- **Statistics sources** (re-check when new editions are published): IBM Cost of a Data Breach Report 2026; IBM X-Force Threat Intelligence Index 2026; U.S. Census Bureau BTOS (May 2026); HHS Breach Report to Congress 2024; Sophos State of Ransomware in Education 2025. Figures were taken from search coverage of these reports; confirm each against the full report before relying on it in sales material.
+- **Readiness Assessments** (`/services/readiness-assessments`): seven outcome-led assessments, each packaged from a published offer in `lib/services.ts`. States that independent auditors perform attestation.
+- **Partners** is now top level (`/partners`): partner ecosystem, audit partnerships, technology and implementation, government teaming, and partner with Cyfendry, with a form. No partner names or logos until agreements are in place.
+- Redirects: `/who-we-serve` and `/who-we-serve/commercial` → `/industries`; `/about/partnerships` and older partner URLs → `/partners`.

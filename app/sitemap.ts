@@ -3,15 +3,18 @@ import { SITE_URL, publishedLeaders } from "@/lib/company";
 import { serviceHref, services } from "@/lib/services";
 import { marketHref, markets } from "@/lib/markets";
 import { insights } from "@/lib/insights";
+import { industries, industryHref } from "@/lib/industries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "/",
     "/services",
     ...services.map(serviceHref),
-    "/who-we-serve",
+    "/services/readiness-assessments",
+    "/industries",
+    ...industries.map(industryHref),
     "/public-sector",
-    ...markets.map(marketHref),
+    ...markets.filter((m) => m.sector === "public").map(marketHref),
     "/public-sector/mission-support",
     "/public-sector/procurement",
     "/public-sector/teaming",
@@ -19,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/leadership",
     ...publishedLeaders().map((l) => `/about/leadership/${l.slug}`),
     "/about/purpose",
-    "/about/partnerships",
+    "/partners",
     "/insights",
     ...insights.map((i) => `/insights/${i.slug}`),
     "/careers",

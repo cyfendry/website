@@ -14,8 +14,8 @@ export default function MarketDetail({ m }: { m: Market }) {
   };
   const crumbs =
     m.sector === "public"
-      ? [{ label: "Who We Serve", href: "/who-we-serve" }, { label: "Public Sector", href: "/public-sector" }, { label: m.name }]
-      : [{ label: "Who We Serve", href: "/who-we-serve" }, { label: m.name }];
+      ? [{ label: "Industries", href: "/industries" }, { label: "Public Sector", href: "/public-sector" }, { label: m.name }]
+      : [{ label: "Industries", href: "/industries" }, { label: m.name }];
   const cta = { label: "Talk to us", href: "/contact" };
 
   return (
