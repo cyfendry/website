@@ -2,66 +2,66 @@
 
 The single source for colors, type, motion and approved assets. Use it on the website, in proposals and in AI design tools such as Claude and Muse. One identity covers commercial and public-sector work.
 
-Status: palette, type and photography approved for the preview. The existing logo (`public/brand/cyfendry-logo-*.png`) stays; the concepts are on hold.
+Status: current as of December 2026; matches the live site. The approved logo (`public/brand/cyfendry-logo-*.png`) stays; the concepts in `logo-concepts/` are on hold. A browsable version with voice, messaging and page patterns lives in the Cyfendry brand guidelines design system (Claude artifact).
+
+## Positioning
+
+- Descriptor: **AI, business and technology consulting** (all three, never "AI consulting" alone).
+- Tagline: **Intelligence with initiative**. Campaign line: **Business as unusual**.
+- Five services: Artificial Intelligence & Data; Technology Consulting & Modernization; Cybersecurity & Resilience; Governance, Risk & Compliance; Professional Education & Workforce Development.
 
 ## Color
 
 | Token | Hex | Use |
 |---|---|---|
-| Carbon | `#101010` | Immersive heroes, editorial sections, header, footer |
-| Chalk | `#F5F3EF` | Reading sections, quiet backgrounds |
-| Signature Teal | `#008F83` | Accent, interactive color, occasional full-teal band |
+| Carbon | `#111313` | Heroes, editorial bands, header, footer, headline text |
 | White | `#FFFFFF` | Reading sections |
+| Chalk | `#F4F2ED` | Warm alternate reading sections |
+| Signature Teal | `#008D83` | Full-teal CTA band, large type, icons, borders |
+| Teal-700 | `#00756C` | Teal text on light grounds, primary buttons, highlight word |
+| Luminous Teal (lum) | `#53D5C3` | Accent on dark only: highlight word, links, primary button |
+| Graphite | `#2A2F2F` | Body text |
 
 Tonal steps (Tailwind names in `tailwind.config.ts`):
 
-- **Teal:** 800 `#005A53`, 700 `#00736A`, 400 `#2FB3A6`, 300 `#6CCBC0`, 100 `#DDEFEC`
-- **Carbon:** 900 `#0A0A0A`, 800 `#161616`, 700 `#1F1F1F`, 600 `#2B2B2B`
-- **Chalk:** 200 `#EBE8E2`, 300 `#DCD8D0`
-- **Graphite (neutral text and borders):** DEFAULT `#2E2E2E`, 600 `#4D4D4D`, 500 `#6B6B6B`, 400 `#8F8F8F`, 300 `#BDBDBD`, 200 `#E3E1DC`
+- **Teal:** 900 `#0C2D2A`, 850 `#0A4741`, 800 `#005E57`, 700 `#00756C`, 600 `#008D83`, 400 `#53D5C3`, 300 `#8BE3D6`, 100 `#DDF1EE`
+- **Carbon:** 900 `#0B0D0D`, 800 `#161A1A`, 700 `#1E2323`, 600 `#2A3030`
+- **Chalk:** 200 `#EAE7E0`, 300 `#DBD7CE`; **Paper** `#FBFAF7`
+- **Graphite:** DEFAULT `#2A2F2F`, 600 `#5C6261`, 500 `#5F6564`, 400 `#8F9493`, 300 `#A9AEAD`, 200 `#E3E1DC`
 
-No purple, lime, bright blue or gradients between hues.
+No purple, lime, bright blue or gradients between hues (the logo's swoosh is the only gradient).
 
 ### Contrast rules (WCAG 2.2 AA)
 
 | Pair | Ratio | Allowed for |
 |---|---|---|
-| Teal `#008F83` on white | 3.99:1 | Large text (24px+, or 19px+ bold), icons and borders only |
-| Teal `#008F83` on chalk | about 3.6:1 | Large text and UI only |
-| Teal-700 `#00736A` on white | about 5.7:1 | Links, small text, filled buttons with white text |
-| Teal-700 on chalk | about 5.2:1 | Links and small text |
-| Carbon text on teal `#008F83` | 4.77:1 | Buttons and copy on the full-teal band |
-| Teal-400 `#2FB3A6` on carbon | about 7.4:1 | Links and accents on dark |
-| Graphite-500 `#6B6B6B` on chalk | about 4.8:1 | Smallest secondary text allowed on chalk |
+| Teal-700 `#00756C` on white | about 5.6:1 | All text |
+| Teal `#008D83` on white | about 4:1 | Large text (24px+), icons and borders only |
+| Carbon on teal `#008D83` | about 4.8:1 | Text and buttons on the teal band |
+| Lum `#53D5C3` on carbon | about 10:1 | All text on dark |
+| Graphite-600 on white | about 6.3:1 | Secondary text |
+| Graphite-300 on carbon | about 8:1 | Secondary text on dark |
 
-Automated axe checks across all 35 pages report 0 violations.
+Automated axe checks across all 38 pages report 0 violations.
 
 ## Typography
 
-- **Display:** Inter Tight 500, 600 and 700. Headlines are set tight (-0.03em to -0.04em) and large.
-- **Body:** Inter.
-
-Why this pairing:
-
-- Both fonts are already loaded through `next/font`, so changing nothing here costs no performance and no layout shift.
-- Inter Tight's narrow, even forms hold up at 7rem hero sizes.
-
-Alternatives reviewed:
-
-- Manrope is softer and rounder, and reads friendlier than the positioning calls for.
-- Space Grotesk's quirky details date quickly and suit a startup more than an advisory firm.
+- **Hanken Grotesk** 400, 500 and 600 (`--font-body`) for all text. Headlines at 500, set tight (-0.03em to -0.05em), sentence case.
+- **Instrument Serif Italic** (`--font-serif`) for one highlight word or phrase per headline (`.hl`): teal-700 on light, lum on dark, carbon on teal. Emphasis comes from the serif, never from bold.
+- Small sentence-case section labels (`.eyebrow`) in teal sit above headlines. Uppercase with wide tracking only in on-page menus and outcome tabs.
 
 ### Scale
 
-`.type-hero`, `.type-display`, `.type-h1`, `.type-h2` and `.type-h3` live in `app/globals.css`. All sizes are fluid `clamp()` values.
+`.type-hero`, `.type-rotator`, `.type-display`, `.type-h1`, `.type-h2` and `.type-h3` live in `app/globals.css`. All sizes are fluid `clamp()` values.
 
 ## Layout and composition
 
-- Alternate dark and light sections; the site is never all dark.
-- Use asymmetric 12-column layouts and large headlines.
-- Use thin rules (`border-carbon/15`) instead of cards.
-- No eyebrows, pills, glassmorphism, gradient blobs or icon grids.
-- No statistics, testimonials or client logos unless verified.
+- Alternate white or chalk sections with carbon; one full-teal CTA band per page at most.
+- 12-column grid, max width 80rem; asymmetric layouts with large headlines.
+- Hairline rules (`border-carbon/10`) instead of boxed cards; square corners, 2px radius on buttons and fields.
+- Black-and-white photography in clean rectangles; leadership portraits framed 4:5.
+- Statistics are third-party only, with a named, linked source. No testimonials or client logos unless verified.
+- Voice: confident and plain. No hedging disclaimers; legal statements stay.
 
 ## Motion
 
